@@ -1,0 +1,28 @@
+{
+  "schulen": [
+    {
+      "id": "beispielschule",
+      "name": "Beispielschule",
+      "klassen": [
+        {
+          "id": "3a",
+          "name": "3a",
+          "schuljahr": "2026/27",
+          "faecher": [
+            {
+              "id": "sachunterricht",
+              "name": "Sachunterricht",
+              "tests": [
+                {
+                  "datum": "2026-12-03",
+                  "titel": "Beispiel: Der Wald",
+                  "datei": "quiz/beispielschule/3a/sachunterricht/2026-12-03.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

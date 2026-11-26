@@ -1,0 +1,29 @@
+{
+  "titel": "Beispiel: Der Wald",
+  "fragen": [
+    {
+      "typ": "auswahl",
+      "frage": "Welcher Baum ist ein Nadelbaum?",
+      "optionen": ["Fichte", "Buche", "Eiche", "Ahorn"],
+      "richtig": 0,
+      "erklaerung": "Fichten haben Nadeln statt Blätter."
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Der Igel hält einen Winterschlaf.",
+      "richtig": true
+    },
+    {
+      "typ": "mehrfach",
+      "frage": "Welche Tiere leben im Wald?",
+      "optionen": ["Reh", "Fuchs", "Delfin", "Specht"],
+      "richtig": [0, 1, 3]
+    },
+    {
+      "typ": "text",
+      "frage": "Wie nennt man die unterste Schicht des Waldes?",
+      "antworten": ["Bodenschicht", "Boden"],
+      "erklaerung": "Stockwerke des Waldes: Boden-, Moos-, Kraut-, Strauch- und Baumschicht."
+    }
+  ]
+}
