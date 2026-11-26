@@ -14,9 +14,16 @@
               "name": "Chemie",
               "tests": [
                 {
+                  "id": "2026-11-27-grundlagen",
                   "datum": "2026-11-27",
-                  "titel": "Säuren und Basen",
-                  "datei": "quiz/nms-sieghartskirchen/4/chemie/saeuren-und-basen.json"
+                  "titel": "Säuren und Basen – 1. Grundlagen",
+                  "datei": "quiz/nms-sieghartskirchen/4/chemie/saeuren-und-basen-grundlagen.json"
+                },
+                {
+                  "id": "2026-11-27-profis",
+                  "datum": "2026-11-27",
+                  "titel": "Säuren und Basen – 2. Für Profis",
+                  "datei": "quiz/nms-sieghartskirchen/4/chemie/saeuren-und-basen-profis.json"
                 }
               ]
             }

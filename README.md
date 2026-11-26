@@ -20,6 +20,8 @@ quiz/<schule>/<klasse>/<gegenstand>/<datum>.json   Fragen eines Tests
    ```json
    { "datum": "2026-12-10", "titel": "Atombau", "datei": "quiz/nms-sieghartskirchen/4/chemie/2026-12-10.json" }
    ```
+   Mehrere Quizze zum selben Testdatum (z. B. Grundlagen und Profis): jedem Eintrag ein eindeutiges `"id"`
+   geben (z. B. `"2026-11-27-grundlagen"`), das dann statt des Datums in der URL steht.
    Neue Schule/Klasse/Gegenstand: einfach ein weiteres Objekt mit `id` (für die URL, ohne Leerzeichen) und `name` ergänzen.
 
 ## Fragetypen

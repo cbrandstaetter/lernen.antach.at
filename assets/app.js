@@ -73,12 +73,14 @@
     })));
     path.push(fach.id); bc.push({ name: fach.name, href: path.join('/') });
 
-    const test = tId && fach.tests.find(t => t.datum === tId);
+    // Mehrere Quizze pro Testdatum möglich: optionales "id" unterscheidet sie in der URL.
+    const testId = t => t.id || t.datum;
+    const test = tId && fach.tests.find(t => testId(t) === tId);
     const tests = fach.tests.slice().sort((a, b) => b.datum.localeCompare(a.datum));
     if (!test) return showList(fach.name, bc, tests.map(t => ({
-      href: `${path.join('/')}/${t.datum}`, title: t.titel, sub: `Test am ${datumDE(t.datum)}`
+      href: `${path.join('/')}/${testId(t)}`, title: t.titel, sub: `Test am ${datumDE(t.datum)}`
     })));
-    bc.push({ name: datumDE(test.datum), href: '' });
+    bc.push({ name: test.id ? `${datumDE(test.datum)} · ${test.titel}` : datumDE(test.datum), href: '' });
     setCrumbs(bc);
     startQuiz(test);
   }

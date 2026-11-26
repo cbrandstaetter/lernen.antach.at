@@ -1,0 +1,264 @@
+{
+  "titel": "Säuren und Basen – Grundlagen",
+  "fragen": [
+    {
+      "typ": "auswahl",
+      "frage": "Welche Formel hat Natronlauge?",
+      "optionen": [
+        "NaOH",
+        "Ca(OH)₂",
+        "NH₃",
+        "NaCl"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Formel hat Calciumhydroxid?",
+      "optionen": [
+        "Ca(OH)₂",
+        "CaOH",
+        "NaOH",
+        "CaCO₃"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Base hat die Formel NH₃?",
+      "optionen": [
+        "Ammoniak",
+        "Natronlauge",
+        "Calciumhydroxid",
+        "Salpetersäure"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "mehrfach",
+      "frage": "Wofür verwendet man Natronlauge?",
+      "optionen": [
+        "Seifenherstellung",
+        "Abflussreinigung",
+        "Laugengebäck",
+        "Autobatterie"
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "In der Autobatterie ist Schwefelsäure."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Base braucht man für Kalkmörtel?",
+      "optionen": [
+        "Calciumhydroxid",
+        "Natronlauge",
+        "Ammoniak"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Base findet man in Haarfarben und Reinigungsmitteln?",
+      "optionen": [
+        "Ammoniak",
+        "Calciumhydroxid",
+        "Natronlauge"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Ammoniak (NH₃) ist eine Säure.",
+      "richtig": false,
+      "erklaerung": "Ammoniak ist eine Base."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie heißt die Säure mit der Formel H₂SO₄?",
+      "optionen": [
+        "Schwefelsäure",
+        "Salpetersäure",
+        "Salzsäure",
+        "Schwefelwasserstoff"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie heißt HNO₃?",
+      "optionen": [
+        "Salpetersäure",
+        "Salzsäure",
+        "Schwefelsäure",
+        "Kohlensäure"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Formel hat Salzsäure?",
+      "optionen": [
+        "HCl",
+        "NaCl",
+        "HClO₃",
+        "H₂S"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Formel hat Kohlensäure?",
+      "optionen": [
+        "H₂CO₃",
+        "H₂SO₄",
+        "H₃PO₄",
+        "HCN"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie heißt H₃PO₄?",
+      "optionen": [
+        "Phosphorsäure",
+        "Salpetersäure",
+        "Chlorsäure",
+        "Kohlensäure"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie heißt die Säure mit der Formel HF?",
+      "optionen": [
+        "Flusssäure",
+        "Phosphorsäure",
+        "Salzsäure"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie heißt H₂S?",
+      "optionen": [
+        "Schwefelwasserstoff",
+        "Schwefelsäure",
+        "Salzsäure"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Säure hat die Formel HCN?",
+      "optionen": [
+        "Blausäure",
+        "Chlorsäure",
+        "Kohlensäure",
+        "Salpetersäure"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie heißt HClO₃?",
+      "optionen": [
+        "Chlorsäure",
+        "Salzsäure",
+        "Blausäure"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Säure ist in der Autobatterie?",
+      "optionen": [
+        "Schwefelsäure",
+        "Salzsäure",
+        "Kohlensäure",
+        "Phosphorsäure"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Säure ist die Magensäure?",
+      "optionen": [
+        "Salzsäure",
+        "Schwefelsäure",
+        "Flusssäure",
+        "Kohlensäure"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Säure steckt in Limonaden und Mineralwasser?",
+      "optionen": [
+        "Kohlensäure",
+        "Phosphorsäure",
+        "Salpetersäure",
+        "Salzsäure"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Säure findet man in Coca Cola und Düngemitteln?",
+      "optionen": [
+        "Phosphorsäure",
+        "Kohlensäure",
+        "Schwefelsäure",
+        "Blausäure"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Säure hat mit saurem Regen und Sprengstoffen zu tun?",
+      "optionen": [
+        "Salpetersäure",
+        "Salzsäure",
+        "Kohlensäure",
+        "Flusssäure"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Säure kann bei speziellen Fluoridzahnpasten gebildet werden?",
+      "optionen": [
+        "Flusssäure",
+        "Phosphorsäure",
+        "Chlorsäure",
+        "Salzsäure"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Neutralisation: Säure + Base → …",
+      "optionen": [
+        "Salz + Wasser",
+        "Säure + Wasser",
+        "Base + Salz",
+        "nur Wasser"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welches Salz entsteht aus Salzsäure (HCl) und Natronlauge (NaOH)?",
+      "optionen": [
+        "NaCl (Natriumchlorid, Kochsalz)",
+        "NaOH",
+        "HCl",
+        "Na₂SO₄"
+      ],
+      "richtig": 0
+    }
+  ]
+}

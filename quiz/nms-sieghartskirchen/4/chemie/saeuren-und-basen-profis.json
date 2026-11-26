@@ -1,0 +1,186 @@
+{
+  "titel": "Säuren und Basen – Für Profis",
+  "fragen": [
+    {
+      "typ": "text",
+      "frage": "Wie lautet die Formel von Calciumhydroxid?",
+      "antworten": [
+        "Ca(OH)₂"
+      ],
+      "erklaerung": "Tiefgestellte Zahlen kannst du einfach normal tippen, z. B. Ca(OH)2."
+    },
+    {
+      "typ": "text",
+      "frage": "Wie heißt die Säure mit der Formel H₂SO₄?",
+      "antworten": [
+        "Schwefelsäure",
+        "Schwefelsaeure"
+      ]
+    },
+    {
+      "typ": "text",
+      "frage": "Wie lautet die Formel von Salzsäure?",
+      "antworten": [
+        "HCl"
+      ]
+    },
+    {
+      "typ": "text",
+      "frage": "Wie heißt die Säure mit der Formel HF?",
+      "antworten": [
+        "Flusssäure",
+        "Flusssaeure",
+        "Flußsäure"
+      ]
+    },
+    {
+      "typ": "text",
+      "frage": "Wie heißt der Säurerest SO₄²⁻ (von der Schwefelsäure)?",
+      "antworten": [
+        "Sulfat"
+      ]
+    },
+    {
+      "typ": "text",
+      "frage": "Wie heißt der Säurerest NO₃⁻ (von der Salpetersäure)?",
+      "antworten": [
+        "Nitrat"
+      ]
+    },
+    {
+      "typ": "text",
+      "frage": "Wie heißt der Säurerest Cl⁻ (von der Salzsäure)?",
+      "antworten": [
+        "Chlorid"
+      ]
+    },
+    {
+      "typ": "text",
+      "frage": "Wie heißt der Säurerest CO₃²⁻ (von der Kohlensäure)?",
+      "antworten": [
+        "Carbonat",
+        "Karbonat"
+      ]
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie heißt der Säurerest S²⁻ (von Schwefelwasserstoff)?",
+      "optionen": [
+        "Sulfid",
+        "Sulfat",
+        "Schwefelid"
+      ],
+      "richtig": 0,
+      "erklaerung": "Sulfid = S²⁻, Sulfat = SO₄²⁻"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie heißt der Säurerest CN⁻ (von der Blausäure)?",
+      "optionen": [
+        "Cyanid",
+        "Carbonat",
+        "Chlorid"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie heißt der Säurerest PO₄³⁻ (von der Phosphorsäure)?",
+      "optionen": [
+        "Phosphat",
+        "Phosphid",
+        "Sulfat"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie heißt der Säurerest ClO₃⁻ (von der Chlorsäure)?",
+      "optionen": [
+        "Chlorat",
+        "Chlorid",
+        "Carbonat"
+      ],
+      "richtig": 0,
+      "erklaerung": "Chlorid = Cl⁻, Chlorat = ClO₃⁻"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welcher Säurerest gehört zur Schwefelsäure H₂SO₄?",
+      "optionen": [
+        "SO₄²⁻",
+        "S²⁻",
+        "SO₃²⁻",
+        "NO₃⁻"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Nach Arrhenius geben Säuren in wässriger Lösung … ab.",
+      "optionen": [
+        "H⁺-Ionen",
+        "OH⁻-Ionen",
+        "Elektronen",
+        "Na⁺-Ionen"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Nach Arrhenius geben Basen in wässriger Lösung … ab.",
+      "optionen": [
+        "OH⁻-Ionen",
+        "H⁺-Ionen",
+        "Cl⁻-Ionen",
+        "Protonen"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Nach Brønsted und Lowry sind Säuren …",
+      "optionen": [
+        "Protonendonatoren (geben H⁺ ab)",
+        "Protonenakzeptoren (nehmen H⁺ auf)"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Nach Brønsted und Lowry nehmen Basen H⁺-Ionen auf – sie sind Protonenakzeptoren.",
+      "richtig": true
+    },
+    {
+      "typ": "text",
+      "frage": "Ein H⁺-Ion ist nichts anderes als ein „nacktes“ …",
+      "antworten": [
+        "Proton"
+      ]
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Wasser kann sich sowohl wie eine Säure als auch wie eine Base verhalten.",
+      "richtig": true,
+      "erklaerung": "Das ist die Autoprotolyse des Wassers."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Bei der Autoprotolyse des Wassers ist ein Wassermolekül Protonendonator. Was ist das zweite Wassermolekül?",
+      "optionen": [
+        "Protonenakzeptor",
+        "auch Protonendonator",
+        "ein Salz"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "text",
+      "frage": "Ergänze: HCl + NaOH → NaCl + …",
+      "antworten": [
+        "H₂O",
+        "Wasser"
+      ]
+    }
+  ]
+}
