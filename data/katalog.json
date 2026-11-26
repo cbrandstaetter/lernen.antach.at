@@ -1,22 +1,22 @@
 {
   "schulen": [
     {
-      "id": "beispielschule",
-      "name": "Beispielschule",
+      "id": "nms-sieghartskirchen",
+      "name": "NMS Sieghartskirchen",
       "klassen": [
         {
-          "id": "3a",
-          "name": "3a",
+          "id": "4",
+          "name": "4. Klasse",
           "schuljahr": "2026/27",
           "faecher": [
             {
-              "id": "sachunterricht",
-              "name": "Sachunterricht",
+              "id": "chemie",
+              "name": "Chemie",
               "tests": [
                 {
-                  "datum": "2026-12-03",
-                  "titel": "Beispiel: Der Wald",
-                  "datei": "quiz/beispielschule/3a/sachunterricht/2026-12-03.json"
+                  "datum": "2026-11-27",
+                  "titel": "Säuren und Basen",
+                  "datei": "quiz/nms-sieghartskirchen/4/chemie/saeuren-und-basen.json"
                 }
               ]
             }

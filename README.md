@@ -15,10 +15,10 @@ quiz/<schule>/<klasse>/<gegenstand>/<datum>.json   Fragen eines Tests
 
 ## Neuen Test anlegen
 
-1. Fragen-Datei anlegen, z. B. `quiz/beispielschule/3a/mathematik/2026-12-10.json`
+1. Fragen-Datei anlegen, z. B. `quiz/nms-sieghartskirchen/4/chemie/2026-12-10.json`
 2. In `data/katalog.json` beim passenden Gegenstand unter `tests` eintragen:
    ```json
-   { "datum": "2026-12-10", "titel": "Einmaleins", "datei": "quiz/beispielschule/3a/mathematik/2026-12-10.json" }
+   { "datum": "2026-12-10", "titel": "Atombau", "datei": "quiz/nms-sieghartskirchen/4/chemie/2026-12-10.json" }
    ```
    Neue Schule/Klasse/Gegenstand: einfach ein weiteres Objekt mit `id` (für die URL, ohne Leerzeichen) und `name` ergänzen.
 

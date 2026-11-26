@@ -19,7 +19,11 @@
     }
     return a;
   };
-  const norm = s => String(s).trim().replace(/\s+/g, ' ').toLowerCase();
+  // Tief-/hochgestellte Zeichen (H₂O, SO₄²⁻) wie normal getippte behandeln: H2O, SO42-
+  const SUBSUP = { '₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9',
+    '⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁺':'+','⁻':'-' };
+  const plain = s => String(s).replace(/[₀-₉⁰¹²³⁴-⁹⁺⁻]/g, c => SUBSUP[c] || c).trim().replace(/\s+/g, ' ');
+  const norm = s => plain(s).toLowerCase();
   const plural = (n, e, m) => `${n} ${n === 1 ? e : m}`;
 
   function setCrumbs(parts) {
@@ -163,7 +167,7 @@
         if (typ === 'text') {
           gegeben = input.value;
           if (!gegeben.trim()) return input.focus();
-          const cmp = q.exakt ? s => String(s).trim() : norm;
+          const cmp = q.exakt ? plain : norm;
           ok = q.antworten.some(a => cmp(a) === cmp(gegeben));
           loesung = q.antworten[0];
           input.disabled = true;
