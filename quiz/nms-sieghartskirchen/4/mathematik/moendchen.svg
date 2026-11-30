@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 330" font-family="system-ui, sans-serif" font-size="16">
+  <rect width="340" height="330" fill="#fff"/>
+  <!-- Halbkreise über den Katheten (nach außen) -->
+  <path d="M95,220 A75,75 0 0,1 95,70 Z" fill="#e08a00" fill-opacity=".45" stroke="#1d2433" stroke-width="2"/>
+  <path d="M95,220 A100,100 0 0,0 295,220 Z" fill="#e08a00" fill-opacity=".45" stroke="#1d2433" stroke-width="2"/>
+  <!-- Halbkreis über der Hypotenuse (nach innen, geht durch die Ecke mit dem rechten Winkel) -->
+  <path d="M295,220 A125,125 0 0,1 95,70 Z" fill="#fff" stroke="#1d2433" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- Dreieck -->
+  <path d="M95,220 L295,220 L95,70 Z" fill="#4f6bed" fill-opacity=".3" stroke="#1d2433" stroke-width="2.5"/>
+  <path d="M95,204 h16 v16" fill="none" stroke="#1d2433" stroke-width="1.5"/>
+  <!-- Beschriftung -->
+  <text x="38" y="150" text-anchor="middle" fill="#a35f00" font-weight="700">M₁</text>
+  <text x="195" y="300" text-anchor="middle" fill="#a35f00" font-weight="700">M₂</text>
+  <text x="145" y="190" text-anchor="middle" fill="#1d2433" font-weight="700">D</text>
+  <text x="102" y="150" text-anchor="start" fill="#1d2433">a</text>
+  <text x="195" y="240" text-anchor="middle" fill="#1d2433">b</text>
+  <text x="205" y="138" text-anchor="middle" fill="#1d2433">c</text>
+</svg>

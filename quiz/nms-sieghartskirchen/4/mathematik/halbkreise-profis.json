@@ -1,0 +1,107 @@
+{
+  "titel": "Halbkreise am rechtwinkeligen Dreieck – Für Profis",
+  "fragen": [
+    {
+      "typ": "zahl",
+      "frage": "Ein rechtwinkeliges Dreieck hat die Katheten a = 6 cm und b = 8 cm. Wie lang ist die Hypotenuse c?",
+      "wert": 10,
+      "einheit": "cm",
+      "erklaerung": "c = √(6² + 8²) = √(36 + 64) = √100 = 10 cm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Katheten a = 6 cm, b = 8 cm. Wie groß ist der Halbkreis über der Hypotenuse?",
+      "wert": 39.27,
+      "einheit": "cm²",
+      "hinweis": "Zuerst c berechnen. Auf 2 Kommastellen runden.",
+      "erklaerung": "c = 10 cm, r = 5 cm\nA₃ = π · 5² : 2 ≈ 39,27 cm²\nProbe: A₁ + A₂ ≈ 14,14 + 25,13 = 39,27 cm² ✓"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Katheten a = 5 cm, b = 12 cm. Wie groß ist der Halbkreis über der Hypotenuse?",
+      "wert": 66.37,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden.",
+      "erklaerung": "c = √(25 + 144) = √169 = 13 cm, r = 6,5 cm\nA₃ = π · 6,5² : 2 ≈ 66,37 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Halbkreis hat die Fläche 39,27 cm². Wie lang ist die Seite (der Durchmesser), über der er liegt?",
+      "wert": 10,
+      "einheit": "cm",
+      "toleranz": 0.05,
+      "erklaerung": "π · r² : 2 = 39,27 → r² = 39,27 · 2 : π = 25 → r = 5 cm → Seite = 10 cm"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Was passiert mit der Fläche eines Halbkreises, wenn man die Seite darunter verdoppelt?",
+      "optionen": ["Sie wird 4-mal so groß", "Sie wird doppelt so groß", "Sie bleibt gleich", "Sie wird 8-mal so groß"],
+      "richtig": 0,
+      "erklaerung": "Die Fläche hängt vom Quadrat der Seite ab: (2 · s)² = 4 · s²."
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "„A₁ + A₂ = A₃“ gilt nicht nur für Halbkreise, sondern z. B. auch für Quadrate oder gleichseitige Dreiecke über den drei Seiten.",
+      "richtig": true,
+      "erklaerung": "Es gilt für alle ähnlichen Figuren. Mit Quadraten ist es genau der Satz des Pythagoras: a² + b² = c²."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Gleichschenkelig-rechtwinkeliges Dreieck (a = b). Der Halbkreis über der Hypotenuse hat 50 cm². Wie groß ist ein Halbkreis über einer Kathete?",
+      "wert": 25,
+      "einheit": "cm²",
+      "erklaerung": "A₁ + A₂ = 50 und A₁ = A₂ → A₁ = 50 : 2 = 25 cm²"
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Klappt man den Halbkreis über der Hypotenuse nach innen, geht er genau durch die Ecke mit dem rechten Winkel.",
+      "bild": "quiz/nms-sieghartskirchen/4/mathematik/moendchen.svg",
+      "richtig": true,
+      "erklaerung": "Das ist der Satz von Thales: Jeder Punkt auf dem Halbkreis über c sieht c unter einem rechten Winkel."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Die beiden orangen „Möndchen des Hippokrates“ M₁ und M₂ sind zusammen genau so groß wie …",
+      "bild": "quiz/nms-sieghartskirchen/4/mathematik/moendchen.svg",
+      "optionen": ["… das Dreieck D", "… der Halbkreis über c", "… der Halbkreis über a", "… die Hälfte des Dreiecks"],
+      "richtig": 0,
+      "erklaerung": "M₁ + M₂ = A₁ + A₂ − A₃ + D, und weil A₁ + A₂ = A₃ ist, bleibt genau D übrig."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Katheten a = 6 cm, b = 8 cm. Wie groß sind die beiden Möndchen zusammen?",
+      "bild": "quiz/nms-sieghartskirchen/4/mathematik/moendchen.svg",
+      "wert": 24,
+      "einheit": "cm²",
+      "toleranz": 0.05,
+      "erklaerung": "M₁ + M₂ = Dreiecksfläche = a · b : 2 = 6 · 8 : 2 = 24 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Katheten a = 5 cm, b = 12 cm. Wie groß sind die beiden Möndchen zusammen?",
+      "wert": 30,
+      "einheit": "cm²",
+      "toleranz": 0.05,
+      "erklaerung": "M₁ + M₂ = 5 · 12 : 2 = 30 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Das Dreieck hat 24 cm². Ein Möndchen ist 10 cm² groß. Wie groß ist das andere Möndchen?",
+      "wert": 14,
+      "einheit": "cm²",
+      "toleranz": 0.05,
+      "erklaerung": "M₁ + M₂ = 24 → M₂ = 24 − 10 = 14 cm²"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Warum braucht man für die Fläche der Möndchen kein π?",
+      "optionen": [
+        "Weil sich die Halbkreisflächen wegheben (A₁ + A₂ − A₃ = 0) und nur das Dreieck übrig bleibt",
+        "Weil Möndchen keine runden Ränder haben",
+        "Weil man π immer weglassen darf",
+        "Weil die Möndchen Quadrate sind"
+      ],
+      "richtig": 0
+    }
+  ]
+}

@@ -55,6 +55,11 @@ input.answer {
   border: 2px solid var(--border); background: var(--bg); color: var(--text);
 }
 input.answer:focus { outline: none; border-color: var(--accent); }
+.zahl { display: flex; gap: 10px; align-items: center; }
+.zahl input.answer { max-width: 220px; }
+.zahl span { font-weight: 600; }
+.question img { display: block; max-height: 280px; background: #fff; padding: 6px; }
+.feedback .explain { white-space: pre-line; }
 .feedback { margin-top: 14px; padding: 12px 14px; border-radius: 12px; }
 .feedback.ok { background: var(--ok-soft); color: var(--ok); }
 .feedback.bad { background: var(--bad-soft); color: var(--bad); }

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Halbkreise am Dreieck</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../../../assets/style.css">
+  <style>
+    .figure { background: #fff; border-radius: 12px; border: 1px solid var(--border); }
+    .figure svg { display: block; width: 100%; max-width: 420px; margin: 0 auto; }
+    .controls { display: grid; gap: 10px; margin: 16px 0; }
+    .controls label { display: grid; grid-template-columns: 90px 1fr 70px; gap: 10px; align-items: center; }
+    .controls input[type=range] { width: 100%; accent-color: var(--accent); }
+    .modes { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+    .modes .btn { padding: 8px 14px; font-size: .95rem; }
+    .calc { font-variant-numeric: tabular-nums; line-height: 1.8; }
+    .calc b { white-space: nowrap; }
+    .merke { background: var(--accent-soft); border-radius: 12px; padding: 14px 16px; margin: 16px 0; }
+    .merke strong { color: var(--accent); }
+    section { margin-top: 26px; }
+    h2 { font-size: 1.25rem; margin: 0 0 8px; }
+    .formula { font-size: 1.15rem; font-weight: 600; text-align: center; margin: 10px 0; }
+    .layout { display: grid; gap: 16px; }
+    @media (min-width: 760px) { main.wide { max-width: 980px; } .layout { grid-template-columns: 1fr 1fr; align-items: start; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../../../../#/" class="logo">📚 Lernen</a>
+    <nav id="crumbs">
+      <a href="../../../../#/">Start</a><span class="sep">›</span>
+      <a href="../../../../#/nms-sieghartskirchen">NMS Sieghartskirchen</a><span class="sep">›</span>
+      <a href="../../../../#/nms-sieghartskirchen/4">4. Klasse</a><span class="sep">›</span>
+      <a href="../../../../#/nms-sieghartskirchen/4/mathematik">Mathematik</a><span class="sep">›</span>
+      <span>Erklärung</span>
+    </nav>
+  </header>
+  <main class="wide">
+    <h1>Halbkreise am rechtwinkeligen Dreieck</h1>
+
+    <div class="layout">
+      <div>
+        <div class="figure"><svg id="fig" viewBox="0 0 380 380" font-family="system-ui, sans-serif" font-size="15"></svg></div>
+        <div class="controls">
+          <label>Kathete a <input type="range" id="a" min="1" max="10" step="0.5" value="6"> <b id="aVal"></b></label>
+          <label>Kathete b <input type="range" id="b" min="1" max="10" step="0.5" value="8"> <b id="bVal"></b></label>
+          <div class="modes">
+            <button class="btn" id="m1">Halbkreise</button>
+            <button class="btn secondary" id="m2">Möndchen</button>
+          </div>
+        </div>
+      </div>
+      <div class="card calc" id="calc"></div>
+    </div>
+
+    <section>
+      <h2>1. Fläche eines Halbkreises über einer Seite</h2>
+      <p>Der Halbkreis über einer Seite <i>s</i> hat diese Seite als <strong>Durchmesser</strong>. Der Radius ist also <i>r = s : 2</i>.</p>
+      <p class="formula">A = π · r² : 2 = π · s² : 8</p>
+      <p class="muted">Beispiel: Seite 6 cm → r = 3 cm → A = 3,14 · 3² : 2 = 3,14 · 9 : 2 ≈ 14,13 cm²</p>
+    </section>
+
+    <section>
+      <h2>2. Der Satz mit den Halbkreisen</h2>
+      <p>Zeichnet man über allen drei Seiten eines rechtwinkeligen Dreiecks Halbkreise, dann gilt:</p>
+      <div class="merke"><strong>Merke:</strong> Die beiden Halbkreise über den Katheten sind zusammen genau so groß wie der Halbkreis über der Hypotenuse.
+        <p class="formula">A₁ + A₂ = A₃</p></div>
+      <p><strong>Warum?</strong> Jede Halbkreisfläche ist π : 8 mal das Quadrat der Seite. Nach dem Satz des Pythagoras gilt
+        a² + b² = c². Multipliziert man alles mit π : 8, bekommt man
+        π·a²:8 + π·b²:8 = π·c²:8, also A₁ + A₂ = A₃.</p>
+      <p>Das gilt nicht nur für Halbkreise, sondern für alle <strong>ähnlichen Figuren</strong> über den Seiten (Quadrate, gleichseitige Dreiecke, Viertelkreise …).</p>
+      <p class="muted">Achtung: Für die <em>Bogenlängen</em> (Umfang) gilt das nicht! Da a + b größer als c ist, sind die beiden kleinen Bögen zusammen länger als der große.</p>
+    </section>
+
+    <section>
+      <h2>3. Die Möndchen des Hippokrates</h2>
+      <p>Klappt man den Halbkreis über der Hypotenuse nach innen (Taste „Möndchen“), geht er genau durch die Ecke mit dem rechten Winkel (Satz von Thales). Von den beiden kleinen Halbkreisen bleiben zwei sichelförmige „Möndchen“ übrig.</p>
+      <div class="merke"><strong>Merke:</strong> Die beiden Möndchen sind zusammen genau so groß wie das Dreieck.
+        <p class="formula">M₁ + M₂ = D = a · b : 2</p></div>
+      <p><strong>Warum?</strong> M₁ + M₂ = A₁ + A₂ − (Teile, die im großen Halbkreis liegen).
+        Der große Halbkreis besteht aus dem Dreieck und genau diesen Teilen: A₃ = D + Teile.
+        Weil A₁ + A₂ = A₃ ist, bleibt für die Möndchen genau D übrig – ganz ohne π!</p>
+    </section>
+
+    <div class="actions">
+      <a class="btn" href="../../../../#/nms-sieghartskirchen/4/mathematik">Zu den Übungen</a>
+    </div>
+  </main>
+
+  <script>
+  (() => {
+    const svg = document.getElementById('fig');
+    const S = 24, OX = 130, OY = 250;            // Maßstab: 1 cm = 24 px
+    let mode = 'halb';
+    const f = n => n.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const f1 = n => n.toLocaleString('de-AT', { maximumFractionDigits: 2 });
+    const pi = Math.PI;
+
+    function draw() {
+      const a = +document.getElementById('a').value, b = +document.getElementById('b').value;
+      const c = Math.hypot(a, b);
+      document.getElementById('aVal').textContent = f1(a) + ' cm';
+      document.getElementById('bVal').textContent = f1(b) + ' cm';
+      const Cx = OX, Cy = OY, Ax = OX + b * S, Ay = OY, Bx = OX, By = OY - a * S;
+      const ra = a * S / 2, rb = b * S / 2, rc = c * S / 2;
+      const Mx = OX + b * S / 2, My = OY - a * S / 2;
+      const dx = b / c, dy = -a / c;              // Richtung nach außen (weg vom rechten Winkel)
+      const lbl = (x, y, t, col, show = true) => show
+        ? `<text x="${x}" y="${y + 5}" text-anchor="middle" fill="${col}" font-weight="700">${t}</text>` : '';
+      const legA = `M${Cx},${Cy} A${ra},${ra} 0 0,1 ${Bx},${By} Z`;
+      const legB = `M${Cx},${Cy} A${rb},${rb} 0 0,0 ${Ax},${Ay} Z`;
+      const tri = `M${Cx},${Cy} L${Ax},${Ay} L${Bx},${By} Z`;
+      const ecke = `<path d="M${Cx},${Cy - 12} h12 v12" fill="none" stroke="#1d2433" stroke-width="1.5"/>`;
+      const seiten = `<text x="${Cx + 6}" y="${Cy - a * S / 2 + 5}" text-anchor="start" fill="#1d2433" font-size="13">a</text>
+        <text x="${Cx + b * S / 2}" y="${Cy - 6}" text-anchor="middle" fill="#1d2433" font-size="13">b</text>
+        <text x="${Mx - dx * 12}" y="${My - dy * 12 + 5}" text-anchor="middle" fill="#1d2433" font-size="13">c</text>`;
+      let html = '<rect width="380" height="380" fill="#fff"/>';
+      const A1 = pi * a * a / 8, A2 = pi * b * b / 8, A3 = pi * c * c / 8, D = a * b / 2;
+      if (mode === 'halb') {
+        html += `<path d="${legA}" fill="#4f6bed" fill-opacity=".25" stroke="#4f6bed" stroke-width="2"/>
+          <path d="${legB}" fill="#1f9d55" fill-opacity=".25" stroke="#1f9d55" stroke-width="2"/>
+          <path d="M${Ax},${Ay} A${rc},${rc} 0 0,0 ${Bx},${By} Z" fill="#e08a00" fill-opacity=".25" stroke="#e08a00" stroke-width="2"/>
+          <path d="${tri}" fill="#fff" stroke="#1d2433" stroke-width="2.5"/>${ecke}${seiten}
+          ${lbl(Cx - ra * 0.55, Cy - a * S / 2, 'A₁', '#4f6bed', ra > 14)}
+          ${lbl(Cx + b * S / 2, Cy + rb * 0.55, 'A₂', '#1f9d55', rb > 14)}
+          ${lbl(Mx + dx * rc * 0.55, My + dy * rc * 0.55, 'A₃', '#e08a00')}`;
+        document.getElementById('calc').innerHTML = `
+          <div><b>c</b> = √(a² + b²) = √(${f1(a * a)} + ${f1(b * b)}) ≈ <b>${f(c)} cm</b></div>
+          <div style="color:#4f6bed"><b>A₁</b> = π · ${f1(a)}² : 8 ≈ <b>${f(A1)} cm²</b></div>
+          <div style="color:#1f9d55"><b>A₂</b> = π · ${f1(b)}² : 8 ≈ <b>${f(A2)} cm²</b></div>
+          <div style="color:#e08a00"><b>A₃</b> = π · c² : 8 ≈ <b>${f(A3)} cm²</b></div>
+          <hr style="border:0;border-top:1px solid var(--border)">
+          <div>A₁ + A₂ ≈ ${f(A1)} + ${f(A2)} = <b>${f(A1 + A2)} cm²</b> = A₃ ✓</div>`;
+      } else {
+        html += `<path d="${legA}" fill="#e08a00" fill-opacity=".45" stroke="#1d2433" stroke-width="2"/>
+          <path d="${legB}" fill="#e08a00" fill-opacity=".45" stroke="#1d2433" stroke-width="2"/>
+          <path d="M${Ax},${Ay} A${rc},${rc} 0 0,1 ${Bx},${By} Z" fill="#fff" stroke="#1d2433" stroke-width="2" stroke-dasharray="6 4"/>
+          <path d="${tri}" fill="#4f6bed" fill-opacity=".3" stroke="#1d2433" stroke-width="2.5"/>${ecke}${seiten}
+          ${lbl(Cx - ra * 0.75, Cy - a * S / 2, 'M₁', '#a35f00', ra > 18)}
+          ${lbl(Cx + b * S / 2, Cy + rb * 0.78, 'M₂', '#a35f00', rb > 18)}
+          ${lbl(Cx + b * S / 4, Cy - a * S / 4, 'D', '#1d2433', a * b > 4)}`;
+        document.getElementById('calc').innerHTML = `
+          <div><b>Dreieck</b> D = a · b : 2 = ${f1(a)} · ${f1(b)} : 2 = <b>${f(D)} cm²</b></div>
+          <div>A₁ + A₂ ≈ ${f(A1)} + ${f(A2)} = ${f(A1 + A2)} cm²</div>
+          <div>großer Halbkreis A₃ ≈ ${f(A3)} cm²</div>
+          <hr style="border:0;border-top:1px solid var(--border)">
+          <div style="color:#a35f00"><b>M₁ + M₂</b> = A₁ + A₂ − A₃ + D ≈ <b>${f(A1 + A2 - A3 + D)} cm²</b> = D ✓</div>`;
+      }
+      svg.innerHTML = html;
+    }
+    const setMode = m => {
+      mode = m;
+      document.getElementById('m1').className = 'btn' + (m === 'halb' ? '' : ' secondary');
+      document.getElementById('m2').className = 'btn' + (m === 'mond' ? '' : ' secondary');
+      draw();
+    };
+    document.getElementById('a').addEventListener('input', draw);
+    document.getElementById('b').addEventListener('input', draw);
+    document.getElementById('m1').onclick = () => setMode('halb');
+    document.getElementById('m2').onclick = () => setMode('mond');
+    draw();
+  })();
+  </script>
+</body>
+</html>

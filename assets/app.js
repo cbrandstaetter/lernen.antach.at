@@ -7,10 +7,15 @@
 
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c =>
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  // "2026-11-27" = konkreter Testtermin, "2026-12" = nur Monat (Übung ohne fixen Test)
+  const MONATE = ['Jänner', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August',
+    'September', 'Oktober', 'November', 'Dezember'];
   const datumDE = iso => {
     const [y, m, d] = String(iso).split('-');
-    return d ? `${d}.${m}.${y}` : iso;
+    if (d) return `${d}.${m}.${y}`;
+    return m ? `${MONATE[+m - 1]} ${y}` : iso;
   };
+  const nurMonat = iso => String(iso).split('-').length === 2;
   const shuffle = a => {
     a = a.slice();
     for (let i = a.length - 1; i > 0; i--) {
@@ -77,9 +82,14 @@
     const testId = t => t.id || t.datum;
     const test = tId && fach.tests.find(t => testId(t) === tId);
     const tests = fach.tests.slice().sort((a, b) => b.datum.localeCompare(a.datum));
+    // Einträge mit "seite" sind Erklär-Seiten (eigene HTML-Datei) statt Quiz.
     if (!test) return showList(fach.name, bc, tests.map(t => ({
-      href: `${path.join('/')}/${testId(t)}`, title: t.titel, sub: `Test am ${datumDE(t.datum)}`
+      href: t.seite || `${path.join('/')}/${testId(t)}`, title: t.titel,
+      sub: nurMonat(t.datum)
+        ? `${t.seite ? 'Erklärung' : 'Übung'} · ${datumDE(t.datum)}`
+        : `${t.seite ? 'Erklärung zum Test' : 'Test'} am ${datumDE(t.datum)}`
     })));
+    if (test.seite) { location.href = test.seite; return; }
     bc.push({ name: test.id ? `${datumDE(test.datum)} · ${test.titel}` : datumDE(test.datum), href: '' });
     setCrumbs(bc);
     startQuiz(test);
@@ -127,6 +137,9 @@
           `<button class="opt" data-n="${n}">${esc(o.text)}</button>`).join('')}</div>`;
       } else if (typ === 'text') {
         body = `<input class="answer" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Antwort eingeben …">`;
+      } else if (typ === 'zahl') {
+        body = `<div class="zahl"><input class="answer" type="text" inputmode="decimal" autocomplete="off" placeholder="Zahl …">${q.einheit ? `<span>${esc(q.einheit)}</span>` : ''}</div>
+          ${q.hinweis ? `<p class="muted">${esc(q.hinweis)}</p>` : ''}`;
       }
 
       app.innerHTML = `
@@ -137,7 +150,7 @@
           ${body}
           <div id="fb"></div>
           <div class="actions">
-            <button class="btn" id="check" ${typ === 'text' ? '' : 'disabled'}>Prüfen</button>
+            <button class="btn" id="check" ${typ === 'text' || typ === 'zahl' ? '' : 'disabled'}>Prüfen</button>
           </div>
         </div>`;
 
@@ -172,6 +185,18 @@
           const cmp = q.exakt ? plain : norm;
           ok = q.antworten.some(a => cmp(a) === cmp(gegeben));
           loesung = q.antworten[0];
+          input.disabled = true;
+          input.style.borderColor = ok ? 'var(--ok)' : 'var(--bad)';
+        } else if (typ === 'zahl') {
+          // Komma oder Punkt; Toleranz absolut ("toleranz") oder standardmäßig 1 % (Rundung, π ≈ 3,14)
+          gegeben = input.value.trim();
+          const x = parseFloat(gegeben.replace(/\s/g, '').replace(',', '.'));
+          if (!gegeben || isNaN(x)) return input.focus();
+          const tol = q.toleranz ?? Math.max(Math.abs(q.wert) * 0.01, 0.01);
+          ok = Math.abs(x - q.wert) <= tol;
+          const fmt = n => String(n).replace('.', ',');
+          loesung = `${fmt(q.wert)}${q.einheit ? ' ' + q.einheit : ''}`;
+          gegeben = `${gegeben}${q.einheit ? ' ' + q.einheit : ''}`;
           input.disabled = true;
           input.style.borderColor = ok ? 'var(--ok)' : 'var(--bad)';
         } else {

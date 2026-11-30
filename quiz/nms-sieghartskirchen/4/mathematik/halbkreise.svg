@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 330" font-family="system-ui, sans-serif" font-size="16">
+  <rect width="340" height="330" fill="#fff"/>
+  <!-- Halbkreise über den Seiten (nach außen) -->
+  <path d="M95,220 A75,75 0 0,1 95,70 Z" fill="#4f6bed" fill-opacity=".25" stroke="#4f6bed" stroke-width="2"/>
+  <path d="M95,220 A100,100 0 0,0 295,220 Z" fill="#1f9d55" fill-opacity=".25" stroke="#1f9d55" stroke-width="2"/>
+  <path d="M295,220 A125,125 0 0,0 95,70 Z" fill="#e08a00" fill-opacity=".25" stroke="#e08a00" stroke-width="2"/>
+  <!-- Dreieck -->
+  <path d="M95,220 L295,220 L95,70 Z" fill="#fff" stroke="#1d2433" stroke-width="2.5"/>
+  <path d="M95,204 h16 v16" fill="none" stroke="#1d2433" stroke-width="1.5"/>
+  <!-- Beschriftung -->
+  <text x="80" y="150" text-anchor="end" fill="#1d2433" font-weight="700">a</text>
+  <text x="195" y="240" text-anchor="middle" fill="#1d2433" font-weight="700">b</text>
+  <text x="205" y="138" text-anchor="middle" fill="#1d2433" font-weight="700">c</text>
+  <text x="48" y="150" text-anchor="middle" fill="#4f6bed" font-weight="700">A₁</text>
+  <text x="195" y="290" text-anchor="middle" fill="#1f9d55" font-weight="700">A₂</text>
+  <text x="255" y="110" text-anchor="middle" fill="#e08a00" font-weight="700">A₃</text>
+</svg>

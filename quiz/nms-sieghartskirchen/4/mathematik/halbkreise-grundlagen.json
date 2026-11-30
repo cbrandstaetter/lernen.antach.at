@@ -1,0 +1,111 @@
+{
+  "titel": "Halbkreise am rechtwinkeligen Dreieck – Grundlagen",
+  "fragen": [
+    {
+      "typ": "auswahl",
+      "frage": "Über einer Seite s wird ein Halbkreis gezeichnet. Wie groß ist sein Radius?",
+      "optionen": ["s : 2", "s", "2 · s", "s : 4"],
+      "richtig": 0,
+      "erklaerung": "Die Seite ist der Durchmesser des Halbkreises, der Radius ist die Hälfte davon."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Mit welcher Formel berechnet man die Fläche eines Halbkreises mit Radius r?",
+      "optionen": ["π · r² : 2", "π · r²", "2 · π · r", "π · r : 2"],
+      "richtig": 0,
+      "erklaerung": "Ein ganzer Kreis hat π · r², ein Halbkreis die Hälfte."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Über einer Seite von 6 cm wird ein Halbkreis gezeichnet. Wie groß ist seine Fläche?",
+      "wert": 14.14,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "r = 6 : 2 = 3 cm\nA = π · 3² : 2 = 3,14 · 9 : 2 ≈ 14,14 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Über einer Seite von 10 cm wird ein Halbkreis gezeichnet. Wie groß ist seine Fläche?",
+      "wert": 39.27,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "r = 10 : 2 = 5 cm\nA = π · 5² : 2 = 3,14 · 25 : 2 ≈ 39,27 cm²"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Seite eines rechtwinkeligen Dreiecks ist die Hypotenuse?",
+      "optionen": ["Die längste Seite, sie liegt gegenüber vom rechten Winkel", "Die kürzeste Seite", "Eine Seite am rechten Winkel"],
+      "richtig": 0,
+      "erklaerung": "Die beiden Seiten am rechten Winkel heißen Katheten (a und b), die Seite gegenüber heißt Hypotenuse (c)."
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Im Bild gilt: A₁ + A₂ = A₃. Die beiden Halbkreise über den Katheten sind zusammen so groß wie der Halbkreis über der Hypotenuse.",
+      "bild": "quiz/nms-sieghartskirchen/4/mathematik/halbkreise.svg",
+      "richtig": true
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welcher der drei Halbkreise ist immer der größte?",
+      "bild": "quiz/nms-sieghartskirchen/4/mathematik/halbkreise.svg",
+      "optionen": ["Der Halbkreis über der Hypotenuse c", "Der Halbkreis über a", "Der Halbkreis über b", "Alle sind gleich groß"],
+      "richtig": 0,
+      "erklaerung": "Die Hypotenuse ist die längste Seite, deshalb ist auch ihr Halbkreis der größte: A₃ = A₁ + A₂."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Die Halbkreise über den Katheten haben A₁ = 20 cm² und A₂ = 30 cm². Wie groß ist der Halbkreis über der Hypotenuse?",
+      "wert": 50,
+      "einheit": "cm²",
+      "erklaerung": "A₃ = A₁ + A₂ = 20 + 30 = 50 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Der Halbkreis über der Hypotenuse hat 80 cm², der Halbkreis über a hat 35 cm². Wie groß ist der Halbkreis über b?",
+      "wert": 45,
+      "einheit": "cm²",
+      "erklaerung": "A₂ = A₃ − A₁ = 80 − 35 = 45 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein rechtwinkeliges Dreieck hat zwei gleich lange Katheten. Jeder Halbkreis über einer Kathete hat 12,5 cm². Wie groß ist der Halbkreis über der Hypotenuse?",
+      "wert": 25,
+      "einheit": "cm²",
+      "erklaerung": "A₃ = 12,5 + 12,5 = 25 cm²"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Warum gilt A₁ + A₂ = A₃?",
+      "optionen": [
+        "Weil a² + b² = c² gilt (Satz des Pythagoras) und jede Halbkreisfläche π : 8 mal dem Quadrat der Seite ist",
+        "Weil alle drei Halbkreise gleich groß sind",
+        "Weil a + b = c gilt",
+        "Das gilt nur, wenn das Dreieck gleichschenkelig ist"
+      ],
+      "richtig": 0,
+      "erklaerung": "A = π · (s : 2)² : 2 = π · s² : 8. Aus a² + b² = c² folgt π·a²:8 + π·b²:8 = π·c²:8."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein rechtwinkeliges Dreieck hat die Katheten a = 6 cm und b = 8 cm. Wie groß ist der Halbkreis über a?",
+      "wert": 14.14,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden.",
+      "erklaerung": "r = 3 cm, A₁ = π · 3² : 2 ≈ 14,14 cm²"
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Auch die Bogenlängen addieren sich: Bogen über a + Bogen über b = Bogen über c.",
+      "richtig": false,
+      "erklaerung": "Nein! Das gilt nur für die Flächen. Die Bogenlänge ist π · s : 2, und a + b ist immer größer als c."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Wie lang ist der Halbkreisbogen über einer Seite von 10 cm?",
+      "wert": 15.71,
+      "einheit": "cm",
+      "hinweis": "Bogen eines Halbkreises = halber Kreisumfang. Auf 2 Kommastellen runden.",
+      "erklaerung": "u = π · d : 2 = 3,14 · 10 : 2 ≈ 15,71 cm"
+    }
+  ]
+}

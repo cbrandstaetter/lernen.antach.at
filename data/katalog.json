@@ -26,6 +26,30 @@
                   "datei": "quiz/nms-sieghartskirchen/4/chemie/saeuren-und-basen-profis.json"
                 }
               ]
+            },
+            {
+              "id": "mathematik",
+              "name": "Mathematik",
+              "tests": [
+                {
+                  "id": "2026-12-halbkreise-erklaerung",
+                  "datum": "2026-12",
+                  "titel": "Halbkreise am Dreieck – 0. Erklärung zum Ausprobieren",
+                  "seite": "quiz/nms-sieghartskirchen/4/mathematik/halbkreise-erklaerung.html"
+                },
+                {
+                  "id": "2026-12-halbkreise-grundlagen",
+                  "datum": "2026-12",
+                  "titel": "Halbkreise am Dreieck – 1. Grundlagen",
+                  "datei": "quiz/nms-sieghartskirchen/4/mathematik/halbkreise-grundlagen.json"
+                },
+                {
+                  "id": "2026-12-halbkreise-profis",
+                  "datum": "2026-12",
+                  "titel": "Halbkreise am Dreieck – 2. Für Profis",
+                  "datei": "quiz/nms-sieghartskirchen/4/mathematik/halbkreise-profis.json"
+                }
+              ]
             }
           ]
         }

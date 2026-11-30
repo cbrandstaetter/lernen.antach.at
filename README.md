@@ -34,10 +34,15 @@ quiz/<schule>/<klasse>/<gegenstand>/<datum>.json   Fragen eines Tests
     { "typ": "auswahl",    "frage": "…", "optionen": ["A", "B", "C"], "richtig": 0 },
     { "typ": "mehrfach",   "frage": "…", "optionen": ["A", "B", "C"], "richtig": [0, 2] },
     { "typ": "wahrfalsch", "frage": "…", "richtig": true },
-    { "typ": "text",       "frage": "…", "antworten": ["Antwort", "Alternative"], "exakt": false }
+    { "typ": "text",       "frage": "…", "antworten": ["Antwort", "Alternative"], "exakt": false },
+    { "typ": "zahl",       "frage": "…", "wert": 39.27, "einheit": "cm²", "toleranz": 0.05, "hinweis": "…" }
   ]
 }
 ```
+
+- `zahl`: Komma oder Punkt erlaubt; ohne `toleranz` gilt 1 % Abweichung (Rundung, π ≈ 3,14).
+- Erklär-Seite statt Quiz: Katalog-Eintrag mit `"seite": "quiz/…/seite.html"` statt `"datei"`
+  (eigene HTML-Datei, z. B. interaktive Zeichnung).
 
 - `richtig` zählt ab 0. Antwortoptionen werden gemischt (`"mischen": false` pro Frage schaltet das ab).
 - `text`: Vergleich ohne Groß/Klein und Leerzeichen; `"exakt": true` prüft Groß/Kleinschreibung (Rechtschreibung üben).
@@ -47,10 +52,10 @@ quiz/<schule>/<klasse>/<gegenstand>/<datum>.json   Fragen eines Tests
 ## Lokal testen
 
 ```
-python -m http.server 8765
+python -m http.server 8771
 ```
 
-Dann http://localhost:8765 öffnen (direkt per Doppelklick geht nicht, weil die JSON-Dateien per `fetch` geladen werden).
+Dann http://localhost:8771 öffnen (direkt per Doppelklick geht nicht, weil die JSON-Dateien per `fetch` geladen werden).
 
 ## Datenschutz
 
