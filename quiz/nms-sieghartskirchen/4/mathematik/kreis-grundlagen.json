@@ -1,0 +1,133 @@
+{
+  "titel": "Kreis – Umfang und Fläche",
+  "fragen": [
+    {
+      "typ": "auswahl",
+      "frage": "Wie hängen Durchmesser d und Radius r zusammen?",
+      "optionen": [
+        "d = 2 · r",
+        "r = 2 · d",
+        "d = r²",
+        "d = r · π"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Durchmesser geht einmal ganz durch den Kreis, der Radius nur vom Mittelpunkt zum Rand: d = 2 · r, r = d : 2."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Mit welcher Formel berechnet man den Umfang eines Kreises?",
+      "optionen": [
+        "u = d · π",
+        "u = r² · π",
+        "u = r · π",
+        "u = d² · π"
+      ],
+      "richtig": 0,
+      "erklaerung": "u = d · π oder gleichwertig u = 2 · r · π."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Mit welcher Formel berechnet man die Fläche eines Kreises?",
+      "optionen": [
+        "A = r² · π",
+        "A = d · π",
+        "A = 2 · r · π",
+        "A = d² · π"
+      ],
+      "richtig": 0,
+      "erklaerung": "A = r² · π = r · r · π. Achtung: immer mit dem Radius rechnen, nicht mit dem Durchmesser!"
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Man darf auch A = d² · π rechnen.",
+      "richtig": false,
+      "erklaerung": "Nein! In die Flächenformel kommt der Radius: A = r² · π. Ist d gegeben, zuerst r = d : 2 rechnen."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis hat den Radius r = 5 cm. Berechne den Umfang.",
+      "wert": 31.42,
+      "einheit": "cm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "d = 2 · 5 = 10 cm\nu = d · π = 10 · π ≈ 31,42 cm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis hat den Durchmesser d = 14 dm. Berechne den Umfang.",
+      "wert": 43.98,
+      "einheit": "dm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "u = d · π = 14 · π ≈ 43,98 dm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis hat den Radius r = 7 cm. Berechne die Fläche.",
+      "wert": 153.94,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "A = r² · π = 7² · π = 49 · π ≈ 153,94 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis hat den Durchmesser d = 68 cm. Berechne die Fläche.",
+      "wert": 3631.68,
+      "einheit": "cm²",
+      "hinweis": "Achtung, zuerst den Radius ausrechnen! Auf 2 Kommastellen runden.",
+      "erklaerung": "Zuerst den Radius: r = 68 : 2 = 34 cm\nA = r² · π = 34² · π = 1156 · π ≈ 3 631,68 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein kreisförmiges Gebiet hat den Radius r = 22 km. Wie groß ist seine Fläche?",
+      "wert": 1520.53,
+      "einheit": "km²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "A = 22² · π = 484 · π ≈ 1 520,53 km²"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "In welcher Einheit wird eine Kreisfläche angegeben, wenn der Radius in cm gegeben ist?",
+      "optionen": [
+        "cm²",
+        "cm",
+        "cm³",
+        "m"
+      ],
+      "richtig": 0,
+      "erklaerung": "Flächen haben immer Quadrat-Einheiten (cm², m², km² …). Der Umfang ist eine Länge (cm)."
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Verdoppelt man den Radius, dann verdoppelt sich auch der Umfang.",
+      "richtig": true,
+      "erklaerung": "u = 2 · r · π: doppelter Radius → doppelter Umfang. Beispiel: r = 4 cm und 8 cm, u₁ : u₂ = 1 : 2."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Verdoppelt man den Radius eines Kreises, dann wird die Fläche …",
+      "optionen": [
+        "4-mal so groß",
+        "2-mal so groß",
+        "gleich groß",
+        "8-mal so groß"
+      ],
+      "richtig": 0,
+      "erklaerung": "A = r² · π. Doppelter Radius → 2² = 4-fache Fläche. Beispiel: r = 4 cm → A ≈ 50,27 cm², r = 8 cm → A ≈ 201,06 cm², also 1 : 4."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Rad hat den Radius 10 cm. Welchen Weg legt es bei 5 Umdrehungen zurück?",
+      "wert": 314.16,
+      "einheit": "cm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "Eine Umdrehung = Umfang: u = 20 · π ≈ 62,83 cm\n5 Umdrehungen: 62,83 · 5 ≈ 314,16 cm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Rad hat den Radius 35 cm. Welchen Weg legt es bei einer Umdrehung zurück?",
+      "wert": 219.91,
+      "einheit": "cm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "Der Weg bei einer Umdrehung ist der Umfang: u = 2 · 35 · π = 70 · π ≈ 219,91 cm"
+    }
+  ]
+}

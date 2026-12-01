@@ -1,0 +1,161 @@
+{
+  "titel": "Zylinder und Kegel",
+  "fragen": [
+    {
+      "typ": "auswahl",
+      "frage": "Wie berechnet man das Volumen eines Zylinders?",
+      "optionen": [
+        "V = r² · π · h",
+        "V = 2 · r · π · h",
+        "V = r² · π · h : 3",
+        "V = r · π · h"
+      ],
+      "richtig": 0,
+      "erklaerung": "Volumen = Grundfläche · Höhe: V = G · h = r² · π · h"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie berechnet man den Mantel eines Zylinders?",
+      "optionen": [
+        "M = 2 · r · π · h",
+        "M = r² · π · h",
+        "M = r · π · s",
+        "M = 2 · r² · π"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Mantel ist ausgerollt ein Rechteck: Länge = Umfang u = 2 · r · π, Breite = Höhe h. Also M = u · h."
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Rollt man den Mantel eines Zylinders auf, entsteht ein Rechteck.",
+      "richtig": true,
+      "erklaerung": "Eine Seite ist der Umfang des Kreises, die andere die Höhe."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie berechnet man die Oberfläche eines Zylinders?",
+      "optionen": [
+        "O = 2 · G + M",
+        "O = G + M",
+        "O = G · h",
+        "O = 2 · M"
+      ],
+      "richtig": 0,
+      "erklaerung": "Zwei Kreise (Boden und Deckel) plus Mantel: O = 2 · r² · π + 2 · r · π · h"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Zylinder hat r = 4 cm und h = 10 cm. Berechne das Volumen.",
+      "wert": 502.65,
+      "einheit": "cm³",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "V = 4² · π · 10 = 160 · π ≈ 502,65 cm³"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Zylinder hat r = 4 cm und h = 10 cm. Berechne den Mantel.",
+      "wert": 251.33,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "M = 2 · 4 · π · 10 = 80 · π ≈ 251,33 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Zylinder hat r = 4 cm und h = 10 cm. Berechne die Oberfläche.",
+      "wert": 351.86,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "G = 16 · π ≈ 50,27 cm²\nO = 2 · G + M ≈ 100,53 + 251,33 = 351,86 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Eine Dose hat 8 cm Durchmesser und ist 12 cm hoch. Wie viele Liter passen hinein?",
+      "wert": 0.6,
+      "einheit": "Liter",
+      "hinweis": "1 Liter = 1000 cm³. Auf 2 Kommastellen runden.",
+      "toleranz": 0.02,
+      "erklaerung": "r = 4 cm, V = 4² · π · 12 ≈ 603,19 cm³\n1 Liter = 1 dm³ = 1000 cm³ → ≈ 0,60 Liter"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Zylinder soll 1 Liter (1000 cm³) fassen und hat den Radius 5 cm. Wie hoch muss er sein?",
+      "wert": 12.73,
+      "einheit": "cm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "V = r² · π · h  → h = V : (r² · π)\nh = 1000 : (25 · π) ≈ 12,73 cm"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie berechnet man das Volumen eines Kegels?",
+      "optionen": [
+        "V = r² · π · h : 3",
+        "V = r² · π · h",
+        "V = r · π · s",
+        "V = r² · π · h : 2"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ein Kegel ist ein Drittel eines Zylinders mit gleicher Grundfläche und Höhe: V = G · h : 3"
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Ein Kegel hat genau ein Drittel des Volumens eines Zylinders mit gleicher Grundfläche und gleicher Höhe.",
+      "richtig": true,
+      "erklaerung": "Darum steht in der Kegel-Formel „: 3“."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Beim Kegel ist h die Höhe und s die Mantellinie (schräge Seite). Wie hängen r, h und s zusammen?",
+      "optionen": [
+        "s² = r² + h²",
+        "s = r + h",
+        "h² = r² + s²",
+        "s = 2 · r"
+      ],
+      "richtig": 0,
+      "erklaerung": "Radius, Höhe und Mantellinie bilden ein rechtwinkeliges Dreieck. s ist die Hypotenuse (Pythagoras)."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kegel hat r = 3 cm und h = 4 cm. Wie lang ist die Mantellinie s?",
+      "wert": 5,
+      "einheit": "cm",
+      "erklaerung": "s² = 3² + 4² = 9 + 16 = 25\ns = √25 = 5 cm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kegel hat r = 3 cm und h = 4 cm. Berechne das Volumen.",
+      "wert": 37.7,
+      "einheit": "cm³",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "V = 3² · π · 4 : 3 = 12 · π ≈ 37,70 cm³"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie berechnet man den Mantel eines Kegels?",
+      "optionen": [
+        "M = r · π · s",
+        "M = 2 · r · π · h",
+        "M = r² · π",
+        "M = r · π · h"
+      ],
+      "richtig": 0,
+      "erklaerung": "Kegelmantel: M = r · π · s (mit der Mantellinie s, nicht mit der Höhe h!)"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kegel hat r = 3 cm und s = 5 cm. Berechne die Oberfläche (Grundfläche + Mantel).",
+      "wert": 75.4,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "G = 3² · π ≈ 28,27 cm²\nM = 3 · π · 5 ≈ 47,12 cm²\nO = G + M ≈ 75,40 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Eine Eistüte (Kegel) hat oben 5 cm Durchmesser und ist 12 cm tief. Wie viel cm³ passen hinein?",
+      "wert": 78.54,
+      "einheit": "cm³",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "r = 2,5 cm\nV = 2,5² · π · 12 : 3 = 6,25 · π · 4 ≈ 78,54 cm³"
+    }
+  ]
+}

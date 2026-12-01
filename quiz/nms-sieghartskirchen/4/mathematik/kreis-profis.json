@@ -1,0 +1,133 @@
+{
+  "titel": "Kreis, Zylinder und Kegel – Profi-Textaufgaben",
+  "fragen": [
+    {
+      "typ": "zahl",
+      "frage": "Ein Riesenrad hat 82 m Durchmesser. Welchen Weg legt eine Gondel bei einer Umdrehung zurück?",
+      "wert": 257.61,
+      "einheit": "m",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "u = d · π = 82 · π ≈ 257,61 m"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Eine kreisförmige Laufbahn ist 200 m lang. Wie groß ist ihr Radius?",
+      "wert": 31.83,
+      "einheit": "m",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "r = u : (2 · π) = 200 : (2 · π) ≈ 31,83 m"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Für einen Schmuckring braucht man einen Drahtkreis mit 40 mm Durchmesser. Wie viel Draht braucht man für 2 Ringe?",
+      "wert": 251.33,
+      "einheit": "mm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "u = 40 · π ≈ 125,66 mm\n2 Ringe: ≈ 251,33 mm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Fahrradrad hat 70 cm Durchmesser. Wie viele Umdrehungen macht es auf 1 km? (auf ganze Umdrehungen runden)",
+      "wert": 455,
+      "einheit": "Umdrehungen",
+      "hinweis": "Einheiten gleich machen: 70 cm = 0,7 m.",
+      "toleranz": 2,
+      "erklaerung": "u = 0,7 m · π ≈ 2,199 m\n1000 m : 2,199 m ≈ 454,7 → rund 455 Umdrehungen"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Der Minutenzeiger einer Uhr ist 7 cm lang. Welchen Weg legt seine Spitze an einem ganzen Tag zurück?",
+      "wert": 1055.58,
+      "einheit": "cm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "In 1 Stunde eine Runde: u = 2 · 7 · π ≈ 43,98 cm\n1 Tag = 24 Runden: ≈ 1 055,58 cm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Die Erde hat einen Radius von etwa 6370 km. Wie lang ist der Äquator?",
+      "wert": 40024,
+      "einheit": "km",
+      "hinweis": "Auf ganze km runden.",
+      "erklaerung": "u = 2 · 6370 · π ≈ 40 024 km"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein A4-Blatt ist 29,7 cm lang. Es wird zu einer Röhre gerollt (die lange Seite wird der Umfang). Welchen Durchmesser hat die Röhre? Gib das Ergebnis in mm an.",
+      "wert": 94.5,
+      "einheit": "mm",
+      "hinweis": "1 cm = 10 mm. Auf 1 Kommastelle runden.",
+      "erklaerung": "d = u : π = 29,7 : π ≈ 9,45 cm ≈ 94,5 mm"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Was ist mehr Pizza: eine große Pizza mit 32 cm Durchmesser oder zwei kleine mit je 22 cm?",
+      "optionen": [
+        "Die eine große Pizza",
+        "Die zwei kleinen Pizzen",
+        "Genau gleich viel"
+      ],
+      "richtig": 0,
+      "erklaerung": "Groß: 16² · π ≈ 804,25 cm²\nZwei kleine: 2 · 11² · π ≈ 760,27 cm²\nDie große ist mehr!"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Rasensprenger spritzt 6 m weit und dreht sich um 120°. Wie viel Rasenfläche wird bewässert?",
+      "wert": 37.7,
+      "einheit": "m²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "Kreissektor: A = 6² · π · 120 : 360 = 36 · π : 3 ≈ 37,70 m²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "In ein Quadrat mit a = 10 cm wird der größte mögliche Kreis gezeichnet. Wie groß ist die Restfläche (Quadrat ohne Kreis)?",
+      "wert": 21.46,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "Kreis: r = 10 : 2 = 5 cm, A = 25 · π ≈ 78,54 cm²\nRest: 100 − 78,54 ≈ 21,46 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "In ein Quadrat mit 30 cm Seitenlänge passen 9 Kreise mit r = 5 cm (3 Reihen zu je 3). Wie groß ist die Fläche aller 9 Kreise zusammen?",
+      "wert": 706.86,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "Ein Kreis: 5² · π ≈ 78,54 cm²\n9 Kreise: ≈ 706,86 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis soll gleich groß sein wie ein Quadrat mit 10 cm Seitenlänge. Wie groß ist sein Radius?",
+      "wert": 5.64,
+      "einheit": "cm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "A = 10 · 10 = 100 cm²\nr = √(100 : π) ≈ 5,64 cm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Eine Regentonne (Zylinder) hat 60 cm Durchmesser und ist 90 cm hoch. Wie viele Liter fasst sie?",
+      "wert": 254.47,
+      "einheit": "Liter",
+      "hinweis": "1 Liter = 1000 cm³. Auf 2 Kommastellen runden.",
+      "erklaerung": "r = 30 cm\nV = 30² · π · 90 ≈ 254 469,00 cm³ ≈ 254,47 Liter"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein kegelförmiger Sandhaufen hat unten 3 m Durchmesser und ist 1,2 m hoch. Wie viel m³ Sand sind es?",
+      "wert": 2.83,
+      "einheit": "m³",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "r = 1,5 m\nV = 1,5² · π · 1,2 : 3 ≈ 2,83 m³"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Der Radius eines Kreises wird verdreifacht. Was passiert mit der Fläche?",
+      "optionen": [
+        "Sie wird 9-mal so groß",
+        "Sie wird 3-mal so groß",
+        "Sie wird 6-mal so groß",
+        "Sie bleibt gleich"
+      ],
+      "richtig": 0,
+      "erklaerung": "A = r² · π: dreifacher Radius → 3² = 9-fache Fläche."
+    }
+  ]
+}

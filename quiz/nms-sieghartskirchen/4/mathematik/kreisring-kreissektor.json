@@ -1,0 +1,147 @@
+{
+  "titel": "Kreisring und Kreissektor",
+  "fragen": [
+    {
+      "typ": "auswahl",
+      "frage": "Wie berechnet man die Fläche eines Kreisrings mit Außenradius R und Innenradius r?",
+      "optionen": [
+        "A = (R² − r²) · π",
+        "A = (R − r)² · π",
+        "A = (R − r) · π",
+        "A = R² · π + r² · π"
+      ],
+      "richtig": 0,
+      "erklaerung": "Großer Kreis minus Loch: A = R² · π − r² · π = (R² − r²) · π"
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Man darf beim Kreisring zuerst R − r rechnen und dann quadrieren: A = (R − r)² · π.",
+      "richtig": false,
+      "erklaerung": "Nein! Erst quadrieren, dann abziehen. Beispiel R = 8, r = 5: (64 − 25) · π ≈ 122,52 cm², aber (8 − 5)² · π = 9 · π ≈ 28,27 cm² wäre falsch."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreisring hat R = 8 cm und r = 5 cm. Berechne seine Fläche.",
+      "wert": 122.52,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "A = (8² − 5²) · π = (64 − 25) · π = 39 · π ≈ 122,52 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreisring hat außen den Durchmesser 20 cm und innen den Durchmesser 12 cm. Berechne seine Fläche.",
+      "wert": 201.06,
+      "einheit": "cm²",
+      "hinweis": "Achtung, Durchmesser gegeben! Auf 2 Kommastellen runden.",
+      "erklaerung": "R = 20 : 2 = 10 cm, r = 12 : 2 = 6 cm\nA = (10² − 6²) · π = 64 · π ≈ 201,06 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Eine CD hat 12 cm Durchmesser, das Loch in der Mitte 1,5 cm. Wie groß ist die Fläche der CD (ohne Loch)?",
+      "wert": 111.33,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "R = 6 cm, r = 0,75 cm\nA = (36 − 0,5625) · π ≈ 111,33 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreisring hat den Außenradius 10 cm und ist 3 cm breit. Berechne seine Fläche.",
+      "wert": 160.22,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "Innenradius r = 10 − 3 = 7 cm\nA = (100 − 49) · π = 51 · π ≈ 160,22 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Um ein rundes Becken (Durchmesser 4 m) wird ein 1 m breiter Weg gepflastert. Wie viel m² muss gepflastert werden?",
+      "wert": 15.71,
+      "einheit": "m²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "Innen: r = 4 : 2 = 2 m, außen: R = 2 + 1 = 3 m\nA = (9 − 4) · π = 5 · π ≈ 15,71 m²"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie berechnet man die Fläche eines Kreissektors (Radius r, Winkel α)?",
+      "optionen": [
+        "A = r² · π · α : 360°",
+        "A = r² · π : α",
+        "A = 2 · r · π · α : 360°",
+        "A = r² · π · 360° : α"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Sektor ist der Teil α/360° vom ganzen Kreis: A = r² · π · α : 360°"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie berechnet man die Länge des Kreisbogens b eines Sektors?",
+      "optionen": [
+        "b = 2 · r · π · α : 360°",
+        "b = r² · π · α : 360°",
+        "b = r · α",
+        "b = 2 · r · π : α"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Bogen ist der Teil α/360° vom ganzen Umfang: b = 2 · r · π · α : 360° = d · π · α : 360°"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Ein Viertelkreis ist ein Kreissektor mit welchem Winkel?",
+      "optionen": [
+        "90°",
+        "45°",
+        "180°",
+        "25°"
+      ],
+      "richtig": 0,
+      "erklaerung": "360° : 4 = 90°. Ein Halbkreis hat 180°."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Berechne die Fläche eines Viertelkreises mit r = 6 cm.",
+      "wert": 28.27,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "A = 6² · π · 90 : 360 = 36 · π : 4 ≈ 28,27 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreissektor hat r = 10 cm und α = 72°. Berechne die Fläche.",
+      "wert": 62.83,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "A = 10² · π · 72 : 360 = 100 · π : 5 ≈ 62,83 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreissektor hat r = 10 cm und α = 72°. Wie lang ist der Kreisbogen b?",
+      "wert": 12.57,
+      "einheit": "cm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "b = 2 · 10 · π · 72 : 360 = 20 · π : 5 ≈ 12,57 cm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreissektor hat r = 5 cm und α = 120°. Wie groß ist sein ganzer Umfang (Bogen + 2 Radien)?",
+      "wert": 20.47,
+      "einheit": "cm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "b = 2 · 5 · π · 120 : 360 ≈ 10,47 cm\nu = b + 2 · r ≈ 10,47 + 10 = 20,47 cm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Eine Pizza mit 30 cm Durchmesser wird in 8 gleiche Stücke geschnitten. Wie groß ist ein Stück?",
+      "wert": 88.36,
+      "einheit": "cm²",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "α = 360° : 8 = 45°, r = 15 cm\nA = 15² · π · 45 : 360 = 225 · π : 8 ≈ 88,36 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreissektor mit r = 8 cm hat die Fläche 50 cm². Wie groß ist der Winkel α?",
+      "wert": 89.5,
+      "einheit": "°",
+      "hinweis": "Auf 1 Kommastelle runden.",
+      "erklaerung": "A = r² · π · α : 360  → α = A · 360 : (r² · π)\nα = 50 · 360 : (64 · π) ≈ 89,5°"
+    }
+  ]
+}

@@ -32,6 +32,42 @@
               "name": "Mathematik",
               "tests": [
                 {
+                  "id": "2026-12-11-formeln",
+                  "datum": "2026-12-11",
+                  "titel": "Kreis, Zylinder, Kegel – 0. Formelzettel",
+                  "seite": "quiz/nms-sieghartskirchen/4/mathematik/kreis-formeln.html"
+                },
+                {
+                  "id": "2026-12-11-kreis",
+                  "datum": "2026-12-11",
+                  "titel": "Kreis – 1. Umfang und Fläche",
+                  "datei": "quiz/nms-sieghartskirchen/4/mathematik/kreis-grundlagen.json"
+                },
+                {
+                  "id": "2026-12-11-umkehraufgaben",
+                  "datum": "2026-12-11",
+                  "titel": "Kreis – 2. Umkehraufgaben",
+                  "datei": "quiz/nms-sieghartskirchen/4/mathematik/kreis-umkehraufgaben.json"
+                },
+                {
+                  "id": "2026-12-11-kreisring-kreissektor",
+                  "datum": "2026-12-11",
+                  "titel": "Kreis – 3. Kreisring und Kreissektor",
+                  "datei": "quiz/nms-sieghartskirchen/4/mathematik/kreisring-kreissektor.json"
+                },
+                {
+                  "id": "2026-12-11-zylinder-kegel",
+                  "datum": "2026-12-11",
+                  "titel": "Kreis – 4. Zylinder und Kegel",
+                  "datei": "quiz/nms-sieghartskirchen/4/mathematik/zylinder-kegel.json"
+                },
+                {
+                  "id": "2026-12-11-profis",
+                  "datum": "2026-12-11",
+                  "titel": "Kreis – 5. Für Profis: Textaufgaben",
+                  "datei": "quiz/nms-sieghartskirchen/4/mathematik/kreis-profis.json"
+                },
+                {
                   "id": "2026-12-halbkreise-erklaerung",
                   "datum": "2026-12",
                   "titel": "Halbkreise am Dreieck – 0. Erklärung zum Ausprobieren",

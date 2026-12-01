@@ -1,0 +1,146 @@
+{
+  "titel": "Kreis – Umkehraufgaben",
+  "fragen": [
+    {
+      "typ": "auswahl",
+      "frage": "Der Umfang u ist gegeben. Wie berechnet man den Durchmesser?",
+      "optionen": [
+        "d = u : π",
+        "d = u · π",
+        "d = π : u",
+        "d = u : 2"
+      ],
+      "richtig": 0,
+      "erklaerung": "u = d · π  | : π\nd = u : π"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Der Umfang u ist gegeben. Wie berechnet man den Radius?",
+      "optionen": [
+        "r = u : (2 · π)",
+        "r = u : π",
+        "r = u · 2 : π",
+        "r = 2 · π : u"
+      ],
+      "richtig": 0,
+      "erklaerung": "u = 2 · r · π  | : (2 · π)\nr = u : (2 · π). Oder: zuerst d = u : π, dann r = d : 2."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis hat den Umfang u = 9 m. Berechne den Durchmesser.",
+      "wert": 2.86,
+      "einheit": "m",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "d = u : π = 9 : π ≈ 2,86 m"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis hat den Umfang u = 12 cm. Berechne den Radius.",
+      "wert": 1.91,
+      "einheit": "cm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "r = u : (2 · π) = 12 : (2 · π) = 6 : π ≈ 1,91 cm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis hat den Umfang u = 2 m. Berechne den Radius.",
+      "wert": 0.32,
+      "einheit": "m",
+      "hinweis": "Auf 2 Kommastellen runden. Mach die Probe: Ist der Radius kleiner als der Umfang?",
+      "toleranz": 0.01,
+      "erklaerung": "r = u : (2 · π) = 2 : (2 · π) = 1 : π ≈ 0,32 m\nVorsicht Falle: 2 : (2 · π) ist 1 : π und nicht π! Der Radius muss viel kleiner als der Umfang sein."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis hat den Umfang u = 171 mm. Berechne den Durchmesser.",
+      "wert": 54.43,
+      "einheit": "mm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "d = 171 : π ≈ 54,43 mm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis hat den Umfang u = 162 dm. Berechne den Radius.",
+      "wert": 25.78,
+      "einheit": "dm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "r = 162 : (2 · π) = 81 : π ≈ 25,78 dm"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Die Fläche A ist gegeben. Wie berechnet man den Radius?",
+      "optionen": [
+        "r = √(A : π)",
+        "r = A : π",
+        "r = A : (2 · π)",
+        "r = √A · π"
+      ],
+      "richtig": 0,
+      "erklaerung": "A = r² · π  | : π\nA : π = r²  | √\nr = √(A : π)"
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Bei einer Umkehraufgabe mit der Fläche muss man am Ende die Wurzel ziehen.",
+      "richtig": true,
+      "erklaerung": "Weil in A = r² · π der Radius zum Quadrat vorkommt, bekommt man aus A : π erst r². Dann √ ziehen."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis hat die Fläche A = 254 mm². Berechne den Radius.",
+      "wert": 8.99,
+      "einheit": "mm",
+      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
+      "erklaerung": "r² = 254 : π ≈ 80,85\nr = √80,85 ≈ 8,99 mm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis hat die Fläche A = 908 mm². Berechne den Durchmesser.",
+      "wert": 34.0,
+      "einheit": "mm",
+      "hinweis": "Zuerst r, dann d. Auf 2 Kommastellen runden.",
+      "erklaerung": "r = √(908 : π) ≈ 17,00 mm\nd = 2 · r ≈ 34,00 mm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis hat die Fläche 144 cm². Berechne den Umfang.",
+      "wert": 42.54,
+      "einheit": "cm",
+      "hinweis": "Zuerst r, dann u. Auf 2 Kommastellen runden.",
+      "erklaerung": "r = √(144 : π) ≈ 6,77 cm\nu = 2 · r · π ≈ 42,54 cm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Österreich hat ungefähr 83 879 km². Wie groß wäre der Radius eines Kreises mit dieser Fläche?",
+      "wert": 163.4,
+      "einheit": "km",
+      "hinweis": "Auf 1 Kommastelle runden.",
+      "erklaerung": "r² = 83 879 : π ≈ 26 699,5 km²\nr = √26 699,5 ≈ 163,4 km"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Quadrat hat den Umfang 320 cm. Wie groß ist seine Fläche?",
+      "wert": 6400.0,
+      "einheit": "cm²",
+      "erklaerung": "a = 320 : 4 = 80 cm\nA = 80 · 80 = 6400 cm²"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Kreis hat den Umfang 320 cm. Wie groß ist seine Fläche?",
+      "wert": 8148.73,
+      "einheit": "cm²",
+      "hinweis": "Zuerst d, dann r, dann A. Auf 2 Kommastellen runden.",
+      "erklaerung": "d = 320 : π ≈ 101,86 cm\nr = d : 2 ≈ 50,93 cm\nA = r² · π ≈ 8 148,73 cm²"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Quadrat und Kreis haben den gleichen Umfang. Welche Figur hat die größere Fläche?",
+      "optionen": [
+        "Der Kreis",
+        "Das Quadrat",
+        "Beide sind gleich groß"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bei gleichem Umfang hat der Kreis immer die größere Fläche (320 cm Umfang: Kreis ≈ 8 148,73 cm², Quadrat 6400 cm²)."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kreis Formelzettel</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../../../assets/style.css">
+  <style>
+    .grid { display: grid; gap: 16px; }
+    @media (min-width: 760px) { main.wide { max-width: 980px; } .grid { grid-template-columns: 1fr 1fr; } }
+    .card h2 { font-size: 1.2rem; margin: 0 0 8px; }
+    .card svg { display: block; width: 100%; max-width: 220px; margin: 0 auto 8px; background: #fff; border-radius: 10px; }
+    .f { font-size: 1.1rem; font-weight: 600; margin: 6px 0; font-variant-numeric: tabular-nums; }
+    .merke { background: var(--accent-soft); border-radius: 12px; padding: 14px 16px; margin: 16px 0; }
+    .merke strong { color: var(--accent); }
+    ul.fallen li { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../../../../#/" class="logo">📚 Lernen</a>
+    <nav id="crumbs">
+      <a href="../../../../#/">Start</a><span class="sep">›</span>
+      <a href="../../../../#/nms-sieghartskirchen">NMS Sieghartskirchen</a><span class="sep">›</span>
+      <a href="../../../../#/nms-sieghartskirchen/4">4. Klasse</a><span class="sep">›</span>
+      <a href="../../../../#/nms-sieghartskirchen/4/mathematik">Mathematik</a><span class="sep">›</span>
+      <span>Formelzettel</span>
+    </nav>
+  </header>
+  <main class="wide">
+    <h1>Kreis, Zylinder, Kegel – alle Formeln</h1>
+    <p class="muted">Lernzielkontrolle am 11. Dezember: Kreis (A, u), Umkehraufgaben, Kreisring, Kreissektor, Zylinder, Kegel.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Kreis</h2>
+        <svg viewBox="0 0 200 140" font-family="system-ui, sans-serif" font-size="14">
+          <circle cx="100" cy="70" r="55" fill="#4f6bed" fill-opacity=".15" stroke="#4f6bed" stroke-width="2"/>
+          <line x1="45" y1="70" x2="155" y2="70" stroke="#1d2433" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <line x1="100" y1="70" x2="139" y2="31" stroke="#e08a00" stroke-width="2.5"/>
+          <circle cx="100" cy="70" r="3" fill="#1d2433"/>
+          <text x="126" y="44" fill="#e08a00" font-weight="700">r</text>
+          <text x="70" y="88" fill="#1d2433" font-weight="700">d</text>
+        </svg>
+        <p class="f">d = 2 · r &nbsp;&nbsp; r = d : 2</p>
+        <p class="f">u = d · π = 2 · r · π</p>
+        <p class="f">A = r² · π</p>
+        <p class="muted">π ≈ 3,14 (besser: π-Taste am Taschenrechner)</p>
+      </div>
+
+      <div class="card">
+        <h2>Umkehraufgaben</h2>
+        <p>Formel hinschreiben, dann umformen (auf beiden Seiten dasselbe tun):</p>
+        <p class="f">u gegeben: d = u : π</p>
+        <p class="f">u gegeben: r = u : (2 · π)</p>
+        <p class="f">A gegeben: r = √(A : π)</p>
+        <p class="muted">Beispiel: A = 254 mm² → 254 : π ≈ 80,85 → √80,85 ≈ 8,99 mm</p>
+      </div>
+
+      <div class="card">
+        <h2>Kreisring</h2>
+        <svg viewBox="0 0 200 140" font-family="system-ui, sans-serif" font-size="14">
+          <circle cx="100" cy="70" r="58" fill="#1f9d55" fill-opacity=".25" stroke="#1f9d55" stroke-width="2"/>
+          <circle cx="100" cy="70" r="30" fill="#fff" stroke="#1f9d55" stroke-width="2"/>
+          <line x1="100" y1="70" x2="158" y2="70" stroke="#1d2433" stroke-width="2"/>
+          <line x1="100" y1="70" x2="79" y2="49" stroke="#e08a00" stroke-width="2.5"/>
+          <text x="140" y="64" fill="#1d2433" font-weight="700">R</text>
+          <text x="80" y="66" fill="#e08a00" font-weight="700">r</text>
+        </svg>
+        <p class="f">A = (R² − r²) · π</p>
+        <p class="muted">Großer Kreis minus Loch. Erst quadrieren, dann abziehen – nicht (R − r)²!</p>
+      </div>
+
+      <div class="card">
+        <h2>Kreissektor</h2>
+        <svg viewBox="0 0 200 140" font-family="system-ui, sans-serif" font-size="14">
+          <circle cx="100" cy="80" r="55" fill="none" stroke="#ccd" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <path d="M100,80 L155,80 A55,55 0 0,0 72.5,32.4 Z" fill="#e08a00" fill-opacity=".25" stroke="#e08a00" stroke-width="2"/>
+          <path d="M118,80 A18,18 0 0,0 91,64.4" fill="none" stroke="#1d2433" stroke-width="1.5"/>
+          <text x="112" y="72" fill="#1d2433" font-weight="700">α</text>
+          <text x="125" y="96" fill="#1d2433" font-weight="700">r</text>
+          <text x="140" y="38" fill="#e08a00" font-weight="700">b</text>
+        </svg>
+        <p class="f">A = r² · π · α : 360°</p>
+        <p class="f">b = 2 · r · π · α : 360°</p>
+        <p class="muted">Umfang des Sektors: u = b + 2 · r. Halbkreis: α = 180°, Viertelkreis: α = 90°.</p>
+      </div>
+
+      <div class="card">
+        <h2>Zylinder</h2>
+        <svg viewBox="0 0 200 140" font-family="system-ui, sans-serif" font-size="14">
+          <path d="M60,30 L60,110 A40,12 0 0,0 140,110 L140,30" fill="#4f6bed" fill-opacity=".15" stroke="#4f6bed" stroke-width="2"/>
+          <ellipse cx="100" cy="30" rx="40" ry="12" fill="#4f6bed" fill-opacity=".25" stroke="#4f6bed" stroke-width="2"/>
+          <path d="M60,110 A40,12 0 0,1 140,110" fill="none" stroke="#4f6bed" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <line x1="100" y1="110" x2="140" y2="110" stroke="#e08a00" stroke-width="2.5"/>
+          <line x1="150" y1="30" x2="150" y2="110" stroke="#1d2433" stroke-width="1.5"/>
+          <text x="116" y="104" fill="#e08a00" font-weight="700">r</text>
+          <text x="156" y="75" fill="#1d2433" font-weight="700">h</text>
+        </svg>
+        <p class="f">V = r² · π · h</p>
+        <p class="f">M = 2 · r · π · h &nbsp;(= u · h)</p>
+        <p class="f">O = 2 · r² · π + M</p>
+        <p class="muted">1 Liter = 1 dm³ = 1000 cm³</p>
+      </div>
+
+      <div class="card">
+        <h2>Kegel</h2>
+        <svg viewBox="0 0 200 140" font-family="system-ui, sans-serif" font-size="14">
+          <path d="M100,18 L60,112 A40,12 0 0,0 140,112 Z" fill="#1f9d55" fill-opacity=".2" stroke="#1f9d55" stroke-width="2"/>
+          <path d="M60,112 A40,12 0 0,1 140,112" fill="none" stroke="#1f9d55" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <line x1="100" y1="18" x2="100" y2="112" stroke="#1d2433" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <line x1="100" y1="112" x2="140" y2="112" stroke="#e08a00" stroke-width="2.5"/>
+          <text x="88" y="72" fill="#1d2433" font-weight="700">h</text>
+          <text x="117" y="106" fill="#e08a00" font-weight="700">r</text>
+          <text x="126" y="62" fill="#1f9d55" font-weight="700">s</text>
+        </svg>
+        <p class="f">V = r² · π · h : 3</p>
+        <p class="f">s² = r² + h² &nbsp;(Pythagoras)</p>
+        <p class="f">M = r · π · s &nbsp;&nbsp; O = r² · π + M</p>
+      </div>
+    </div>
+
+    <div class="merke"><strong>Typische Fehler:</strong>
+      <ul class="fallen">
+        <li>Durchmesser statt Radius in A = r² · π eingesetzt → zuerst r = d : 2.</li>
+        <li>r = u : (2 · π): Bei u = 2 m ist r = 2 : (2 · π) = 1 : π ≈ 0,32 m – nicht π!</li>
+        <li>Bei A gegeben die Wurzel vergessen (r² ist noch nicht r).</li>
+        <li>Einheiten: Umfang in cm, Fläche in cm², Volumen in cm³.</li>
+        <li>Probe machen: Ergebnis wieder in die Formel einsetzen – kommt der gegebene Wert heraus?</li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>
