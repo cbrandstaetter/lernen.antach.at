@@ -34,7 +34,7 @@
                 {
                   "id": "2026-12-11-formeln",
                   "datum": "2026-12-11",
-                  "titel": "Kreis, Zylinder, Kegel – 0. Formelzettel",
+                  "titel": "Kreis und Zylinder – 0. Formelzettel",
                   "seite": "quiz/nms-sieghartskirchen/4/mathematik/kreis-formeln.html"
                 },
                 {
@@ -56,10 +56,10 @@
                   "datei": "quiz/nms-sieghartskirchen/4/mathematik/kreisring-kreissektor.json"
                 },
                 {
-                  "id": "2026-12-11-zylinder-kegel",
+                  "id": "2026-12-11-zylinder",
                   "datum": "2026-12-11",
-                  "titel": "Kreis – 4. Zylinder und Kegel",
-                  "datei": "quiz/nms-sieghartskirchen/4/mathematik/zylinder-kegel.json"
+                  "titel": "Kreis – 4. Zylinder",
+                  "datei": "quiz/nms-sieghartskirchen/4/mathematik/zylinder.json"
                 },
                 {
                   "id": "2026-12-11-profis",

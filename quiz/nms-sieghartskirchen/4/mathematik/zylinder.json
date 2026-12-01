@@ -1,5 +1,5 @@
 {
-  "titel": "Zylinder und Kegel",
+  "titel": "Zylinder",
   "fragen": [
     {
       "typ": "auswahl",
@@ -85,77 +85,52 @@
       "erklaerung": "V = r² · π · h  → h = V : (r² · π)\nh = 1000 : (25 · π) ≈ 12,73 cm"
     },
     {
-      "typ": "auswahl",
-      "frage": "Wie berechnet man das Volumen eines Kegels?",
-      "optionen": [
-        "V = r² · π · h : 3",
-        "V = r² · π · h",
-        "V = r · π · s",
-        "V = r² · π · h : 2"
-      ],
-      "richtig": 0,
-      "erklaerung": "Ein Kegel ist ein Drittel eines Zylinders mit gleicher Grundfläche und Höhe: V = G · h : 3"
-    },
-    {
-      "typ": "wahrfalsch",
-      "frage": "Ein Kegel hat genau ein Drittel des Volumens eines Zylinders mit gleicher Grundfläche und gleicher Höhe.",
-      "richtig": true,
-      "erklaerung": "Darum steht in der Kegel-Formel „: 3“."
-    },
-    {
-      "typ": "auswahl",
-      "frage": "Beim Kegel ist h die Höhe und s die Mantellinie (schräge Seite). Wie hängen r, h und s zusammen?",
-      "optionen": [
-        "s² = r² + h²",
-        "s = r + h",
-        "h² = r² + s²",
-        "s = 2 · r"
-      ],
-      "richtig": 0,
-      "erklaerung": "Radius, Höhe und Mantellinie bilden ein rechtwinkeliges Dreieck. s ist die Hypotenuse (Pythagoras)."
-    },
-    {
       "typ": "zahl",
-      "frage": "Ein Kegel hat r = 3 cm und h = 4 cm. Wie lang ist die Mantellinie s?",
-      "wert": 5,
-      "einheit": "cm",
-      "erklaerung": "s² = 3² + 4² = 9 + 16 = 25\ns = √25 = 5 cm"
-    },
-    {
-      "typ": "zahl",
-      "frage": "Ein Kegel hat r = 3 cm und h = 4 cm. Berechne das Volumen.",
-      "wert": 37.7,
-      "einheit": "cm³",
-      "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
-      "erklaerung": "V = 3² · π · 4 : 3 = 12 · π ≈ 37,70 cm³"
-    },
-    {
-      "typ": "auswahl",
-      "frage": "Wie berechnet man den Mantel eines Kegels?",
-      "optionen": [
-        "M = r · π · s",
-        "M = 2 · r · π · h",
-        "M = r² · π",
-        "M = r · π · h"
-      ],
-      "richtig": 0,
-      "erklaerung": "Kegelmantel: M = r · π · s (mit der Mantellinie s, nicht mit der Höhe h!)"
-    },
-    {
-      "typ": "zahl",
-      "frage": "Ein Kegel hat r = 3 cm und s = 5 cm. Berechne die Oberfläche (Grundfläche + Mantel).",
-      "wert": 75.4,
+      "frage": "Eine Dose hat 8 cm Durchmesser und ist 12 cm hoch. Wie groß ist das Etikett rundherum (der Mantel)?",
+      "wert": 301.59,
       "einheit": "cm²",
       "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
-      "erklaerung": "G = 3² · π ≈ 28,27 cm²\nM = 3 · π · 5 ≈ 47,12 cm²\nO = G + M ≈ 75,40 cm²"
+      "erklaerung": "r = 4 cm\nM = 2 · 4 · π · 12 = 96 · π ≈ 301,59 cm²"
     },
     {
       "typ": "zahl",
-      "frage": "Eine Eistüte (Kegel) hat oben 5 cm Durchmesser und ist 12 cm tief. Wie viel cm³ passen hinein?",
-      "wert": 78.54,
-      "einheit": "cm³",
+      "frage": "Ein Zylinder hat das Volumen 500 cm³ und ist 10 cm hoch. Wie groß ist sein Radius?",
+      "wert": 3.99,
+      "einheit": "cm",
+      "hinweis": "Wurzel nicht vergessen! Auf 2 Kommastellen runden.",
+      "erklaerung": "V = r² · π · h  → r² = V : (π · h)\nr² = 500 : (10 · π) ≈ 15,92\nr = √15,92 ≈ 3,99 cm"
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein Zylinder mit r = 5 cm hat einen Mantel von 200 cm². Wie hoch ist er?",
+      "wert": 6.37,
+      "einheit": "cm",
       "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
-      "erklaerung": "r = 2,5 cm\nV = 2,5² · π · 12 : 3 = 6,25 · π · 4 ≈ 78,54 cm³"
+      "erklaerung": "M = 2 · r · π · h  → h = M : (2 · r · π)\nh = 200 : (10 · π) ≈ 6,37 cm"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Verdoppelt man beim Zylinder den Radius (die Höhe bleibt gleich), dann wird das Volumen …",
+      "optionen": [
+        "4-mal so groß",
+        "2-mal so groß",
+        "8-mal so groß",
+        "gleich groß"
+      ],
+      "richtig": 0,
+      "erklaerung": "V = r² · π · h: doppelter Radius → 2² = 4-faches Volumen."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Verdoppelt man beim Zylinder die Höhe (der Radius bleibt gleich), dann wird das Volumen …",
+      "optionen": [
+        "2-mal so groß",
+        "4-mal so groß",
+        "8-mal so groß",
+        "gleich groß"
+      ],
+      "richtig": 0,
+      "erklaerung": "V = r² · π · h: Die Höhe kommt nicht zum Quadrat vor, also doppelte Höhe → doppeltes Volumen."
     }
   ]
 }

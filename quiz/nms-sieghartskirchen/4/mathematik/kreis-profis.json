@@ -1,5 +1,5 @@
 {
-  "titel": "Kreis, Zylinder und Kegel – Profi-Textaufgaben",
+  "titel": "Kreis und Zylinder – Profi-Textaufgaben",
   "fragen": [
     {
       "typ": "zahl",
@@ -111,11 +111,11 @@
     },
     {
       "typ": "zahl",
-      "frage": "Ein kegelförmiger Sandhaufen hat unten 3 m Durchmesser und ist 1,2 m hoch. Wie viel m³ Sand sind es?",
-      "wert": 2.83,
-      "einheit": "m³",
+      "frage": "Eine Litfaßsäule (Zylinder) hat 1,2 m Durchmesser und ist 3 m hoch. Wie viel m² Plakatfläche hat sie rundherum?",
+      "wert": 11.31,
+      "einheit": "m²",
       "hinweis": "Auf 2 Kommastellen runden. π ≈ 3,14 ist ok.",
-      "erklaerung": "r = 1,5 m\nV = 1,5² · π · 1,2 : 3 ≈ 2,83 m³"
+      "erklaerung": "r = 0,6 m\nM = 2 · 0,6 · π · 3 = 3,6 · π ≈ 11,31 m²"
     },
     {
       "typ": "auswahl",
