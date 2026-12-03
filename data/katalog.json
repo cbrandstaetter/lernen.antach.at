@@ -28,6 +28,30 @@
               ]
             },
             {
+              "id": "biologie",
+              "name": "Biologie und Umweltbildung",
+              "tests": [
+                {
+                  "id": "2026-12-10-landwirtschaft",
+                  "datum": "2026-12-10",
+                  "titel": "Landwirtschaft – 1. Getreide und Kartoffel",
+                  "datei": "quiz/nms-sieghartskirchen/4/biologie/landwirtschaft.json"
+                },
+                {
+                  "id": "2026-12-10-nutztiere",
+                  "datum": "2026-12-10",
+                  "titel": "Nutztiere – 2. Rind, Schwein, Huhn",
+                  "datei": "quiz/nms-sieghartskirchen/4/biologie/nutztiere.json"
+                },
+                {
+                  "id": "2026-12-10-mensch",
+                  "datum": "2026-12-10",
+                  "titel": "Mensch – 3. Entwicklung und aufrechter Gang",
+                  "datei": "quiz/nms-sieghartskirchen/4/biologie/entwicklung-des-menschen.json"
+                }
+              ]
+            },
+            {
               "id": "mathematik",
               "name": "Mathematik",
               "tests": [

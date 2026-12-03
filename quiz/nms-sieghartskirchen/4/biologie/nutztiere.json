@@ -1,0 +1,256 @@
+{
+  "titel": "Nutztiere – Rind, Schwein, Huhn",
+  "fragen": [
+    {
+      "typ": "auswahl",
+      "frage": "Von welchem Wildtier stammt das Hausrind ab?",
+      "optionen": ["vom Auerochsen (Ur)", "vom Wisent", "vom Wasserbüffel", "vom Yak"],
+      "richtig": 0
+    },
+    {
+      "typ": "mehrfach",
+      "frage": "Was brauchen Rinder für eine artgerechte Haltung? (Mehrere Antworten richtig)",
+      "optionen": [
+        "Kontakt zu Artgenossen (Herde) und genug Platz",
+        "viel Wasser (bis zu 100 Liter am Tag)",
+        "eine trockene, saubere Liegefläche zum Wiederkäuen",
+        "einen trittsicheren Boden",
+        "möglichst wenig Lärm",
+        "dauerhaftes Anbinden, damit sie ruhig bleiben"
+      ],
+      "richtig": [0, 1, 2, 3, 4],
+      "erklaerung": "Rinder sind Herdentiere mit Rangordnung. Sie legen sich zum Wiederkäuen hin, trinken viel und hören empfindlicher als wir."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Bei welcher Haltungsform bleiben die Kälber bei der Mutter und trinken bei ihr – die Kuh wird nicht gemolken?",
+      "optionen": ["Mutterkuhhaltung", "Laufstall", "Anbindehaltung", "Massentierhaltung"],
+      "richtig": 0,
+      "erklaerung": "Mutterkuhhaltung dient der Fleischproduktion. Die Kälber werden von der Mutter gesäugt."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Haltungsform hat getrennte Bereiche zum Fressen, Liegen und Melken, und die Kühe können sich frei bewegen?",
+      "optionen": ["Laufstall", "ganzjährige Anbindehaltung", "Käfighaltung", "Mutterkuhhaltung"],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Bei welcher Haltungsform stehen die Kühe das ganze Jahr an einem Platz im Stall angebunden?",
+      "optionen": ["ganzjährige Anbindehaltung", "Laufstall", "Freilandhaltung", "Mutterkuhhaltung"],
+      "richtig": 0,
+      "erklaerung": "Die Bewegungsfreiheit ist extrem eingeschränkt. Sie erleichtert nur dem Bauern die Arbeit. In der Bio-Landwirtschaft ist sie verboten."
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Ganzjährige Anbindehaltung ist in der Bio-Landwirtschaft verboten.",
+      "richtig": true
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Die Kühe sind den Sommer über im Freien oder auf der Alm und kommen nur zum Melken in den Stall. Wie heißt diese Haltungsform?",
+      "optionen": ["Freilandhaltung (Weide-/Almhaltung)", "Anbindehaltung", "Massentierhaltung", "Bodenhaltung"],
+      "richtig": 0,
+      "erklaerung": "Almauftrieb im Juni, Almabtrieb im September. Die weidenden Rinder verhindern auch, dass die Almen zuwachsen (verbuschen)."
+    },
+    {
+      "typ": "mehrfach",
+      "frage": "Was ist typisch für Massentierhaltung? (Mehrere Antworten richtig)",
+      "optionen": [
+        "viele Tiere auf engstem Raum für schnellen, hohen Ertrag",
+        "Spaltenböden und vollautomatische Fütterung",
+        "Verletzungen durch Gedränge und ungünstigen Boden",
+        "viel Bewegungsfreiheit und Zugang ins Freie",
+        "Kälber bleiben bei der Mutter"
+      ],
+      "richtig": [0, 1, 2],
+      "erklaerung": "Oft werden auch Medikamente eingesetzt, um Krankheiten bei so vielen Tieren auf engem Raum vorzubeugen."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Rinderrasse ist eine typische Milchrasse mit sehr hoher Milchleistung (bis zu 13 000 Liter im Jahr)?",
+      "optionen": ["Holstein", "Angus", "Limousin", "Hochlandrind"],
+      "richtig": 0,
+      "erklaerung": "Milchrassen: Holstein, Braunvieh. Fleischrassen: Angus, Limousin, Hochlandrind. Fleckvieh ist ein Zweinutzungsrind (Milch und Fleisch)."
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Eine Kuh gibt nur Milch, nachdem sie ein Kalb geboren hat.",
+      "richtig": true,
+      "erklaerung": "Nach der Geburt gibt die Kuh ca. 300 Tage Milch (Laktation). Damit sie wieder Milch gibt, muss sie wieder ein Kalb bekommen (meist durch künstliche Besamung)."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Von welchem Wildtier stammt das Hausschwein ab?",
+      "optionen": ["vom Wildschwein", "vom Warzenschwein", "vom Nilpferd", "vom Pekari"],
+      "richtig": 0,
+      "erklaerung": "Darum haben Hausschweine dieselben natürlichen Bedürfnisse wie Wildschweine."
+    },
+    {
+      "typ": "mehrfach",
+      "frage": "Im Bild der Schweinemast (enger Stall, Spaltenboden) werden viele natürliche Bedürfnisse nicht gestillt. Welche? (Mehrere Antworten richtig)",
+      "optionen": [
+        "Wühlen mit dem Rüssel in der Erde",
+        "Suhlen im Schlamm (Abkühlung und Hautpflege)",
+        "genug Bewegung und Auslauf ins Freie",
+        "Ruhen auf weicher Einstreu (Stroh)",
+        "Beschäftigung, z. B. mit Stroh, Heu oder Holz",
+        "regelmäßig gefüttert werden"
+      ],
+      "richtig": [0, 1, 2, 3, 4],
+      "erklaerung": "Wildschweine wühlen, suhlen, leben in der Rotte (Gruppe), legen Liege- und Kotplatz getrennt an und bewegen sich viel. Gefüttert werden Mastschweine schon – aber das ist kein Ersatz für die anderen Bedürfnisse."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Warum suhlen sich Schweine im Schlamm?",
+      "optionen": [
+        "Sie können kaum schwitzen – der Schlamm kühlt und schützt die Haut vor Sonne und Ungeziefer.",
+        "Weil sie schmutzig sein wollen.",
+        "Um sich vor anderen Schweinen zu verstecken.",
+        "Um dort Nahrung zu finden."
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "mehrfach",
+      "frage": "Wie fühlen sich Schweine in der engen Schweinemast vermutlich? Was kann man an ihnen beobachten? (Mehrere Antworten richtig)",
+      "optionen": [
+        "Sie haben Stress.",
+        "Sie langweilen sich und beißen sich manchmal gegenseitig (z. B. in die Schwänze).",
+        "Sie können sich leichter verletzen und werden öfter krank.",
+        "Sie können sich jederzeit abkühlen und ausruhen, wo sie wollen."
+      ],
+      "richtig": [0, 1, 2],
+      "erklaerung": "Bewegungsmangel, Gestank, enger Raum und Spaltenboden bedeuten Stress. Fleisch von gestressten Tieren ist blass, weich und wässrig."
+    },
+    {
+      "typ": "mehrfach",
+      "frage": "Was gehört zu einer artgerechten Schweinehaltung? (Mehrere Antworten richtig)",
+      "optionen": [
+        "Gruppenhaltung (Kontakt zu Artgenossen)",
+        "Laufstall mit Auslauf",
+        "mit Stroh eingestreute Liegeplätze",
+        "Möglichkeit zum Suhlen",
+        "Vollspaltenboden ohne Liegebereich"
+      ],
+      "richtig": [0, 1, 2, 3],
+      "erklaerung": "Seit 2023 dürfen in Österreich keine neuen Ställe mit Vollspaltenböden mehr gebaut werden."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wozu dient die Abferkelbucht mit dem Gitter rund um die Sau?",
+      "optionen": [
+        "Die Sau soll ihre Ferkel nicht versehentlich erdrücken.",
+        "Die Sau soll nicht davonlaufen.",
+        "Die Ferkel sollen nicht trinken können.",
+        "Damit die Sau schneller zunimmt."
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Von welchem Wildvogel stammt das Haushuhn ab?",
+      "optionen": ["vom Bankivahuhn aus Südostasien", "vom Fasan", "vom Auerhuhn", "vom Truthuhn"],
+      "richtig": 0
+    },
+    {
+      "typ": "mehrfach",
+      "frage": "Welche Verhaltensweisen sind für Hühner natürlich? (Mehrere Antworten richtig)",
+      "optionen": [
+        "Scharren am Boden",
+        "Baden im Sand",
+        "Ruhen auf Erhöhungen (Stangen, Bäume)",
+        "eine Rangordnung ausbilden (Hackordnung)",
+        "Suhlen im Schlamm"
+      ],
+      "richtig": [0, 1, 2, 3]
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Haltungsform: Die Hühner leben in großen Hallen (oft über 6 000 Tiere, ca. 9 Hennen pro m²) mit Nestern und Sitzstangen, kommen aber nicht ins Freie.",
+      "optionen": ["Bodenhaltung", "Freilandhaltung", "Bio-Freilandhaltung", "Käfighaltung"],
+      "richtig": 0,
+      "erklaerung": "Im engen Raum haben die Tiere Stress und können Verhaltensstörungen zeigen."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Haltungsform: Die Hühner haben einen Stall mit Sitzstangen und Legenestern und dürfen tagsüber ins Freie. Jedes Huhn hat draußen 4 m² Platz.",
+      "optionen": ["Freilandhaltung", "Bodenhaltung", "Käfighaltung", "Massentierhaltung"],
+      "richtig": 0
+    },
+    {
+      "typ": "mehrfach",
+      "frage": "Was gilt zusätzlich bei der biologischen Freilandhaltung? (Mehrere Antworten richtig)",
+      "optionen": [
+        "nur Futter aus biologischem Anbau",
+        "keine Antibiotika zur Vorbeugung",
+        "höchstens 3 000 Tiere pro Stall",
+        "Scharrflächen im Stall, es gibt auch Hähne",
+        "die Hühner dürfen nie ins Freie"
+      ],
+      "richtig": [0, 1, 2, 3]
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Haltungsform für Legehennen ist in Österreich verboten?",
+      "optionen": ["Käfighaltung", "Bodenhaltung", "Freilandhaltung", "Bio-Freilandhaltung"],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Auf einem Ei steht „0-AT-…“. Was bedeutet die erste Ziffer 0?",
+      "optionen": ["Biohaltung", "Freilandhaltung", "Bodenhaltung", "Käfighaltung"],
+      "richtig": 0,
+      "erklaerung": "Ei-Code, erste Ziffer = Haltungsform: 0 = Bio, 1 = Freiland, 2 = Boden, 3 = Käfig."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Was bedeutet die Ziffer 2 am Anfang des Ei-Codes?",
+      "optionen": ["Bodenhaltung", "Freilandhaltung", "Biohaltung", "Käfighaltung"],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Was bedeutet die Ziffer 1 am Anfang des Ei-Codes?",
+      "optionen": ["Freilandhaltung", "Bodenhaltung", "Biohaltung", "Käfighaltung"],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Was bedeutet die Ziffer 3 am Anfang des Ei-Codes?",
+      "optionen": ["Käfighaltung", "Bodenhaltung", "Freilandhaltung", "Biohaltung"],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Ei-Code „1-AT-1234567“: Wofür steht „AT“?",
+      "optionen": ["Herkunftsland Österreich", "Haltungsform", "Ablaufdatum", "Gewichtsklasse"],
+      "richtig": 0,
+      "erklaerung": "Nach der Haltungsform kommt das Herkunftsland (AT = Österreich, DE = Deutschland, IT = Italien, NL = Niederlande), dann die Nummer des Betriebs (LFBIS-Nummer)."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Ei-Code „1-AT-1234567“: Was bedeutet die lange Nummer am Ende?",
+      "optionen": [
+        "die landwirtschaftliche Betriebsnummer (LFBIS-Nummer) des Bauernhofs",
+        "die Nummer des Huhns",
+        "das Legedatum",
+        "den Preis"
+      ],
+      "richtig": 0,
+      "erklaerung": "Über die Betriebsnummer kann man im Internet (Eierdatenbank) nachschauen, von welchem Hof das Ei stammt."
+    },
+    {
+      "typ": "text",
+      "frage": "Schreibe den Anfang des Ei-Codes für ein Ei aus Bio-Haltung in Österreich (Ziffer-Land, z. B. „9-XY“).",
+      "antworten": ["0-AT", "0 AT", "0AT"],
+      "erklaerung": "0 = Bio, AT = Österreich → 0-AT-…"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie viele Eier legt ein Huhn ungefähr in einem Jahr?",
+      "optionen": ["280 bis 310", "50 bis 80", "100 bis 150", "500 bis 600"],
+      "richtig": 0
+    }
+  ]
+}

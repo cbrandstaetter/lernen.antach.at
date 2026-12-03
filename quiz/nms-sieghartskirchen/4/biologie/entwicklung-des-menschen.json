@@ -1,0 +1,180 @@
+{
+  "titel": "Entwicklung des Menschen und aufrechter Gang",
+  "fragen": [
+    {
+      "typ": "auswahl",
+      "frage": "Zu welcher Ordnung der Säugetiere gehört der Mensch?",
+      "optionen": ["Primaten", "Raubtiere", "Nagetiere", "Paarhufer"],
+      "richtig": 0,
+      "erklaerung": "Primaten: Halbaffen, Affen, Menschenaffen und Menschen. Gemeinsam: nach vorne gerichtete Augen, großes Gehirn, Fingernägel."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welcher Menschenaffe ist mit dem Menschen am nächsten verwandt (ähnlichste DNA)?",
+      "optionen": ["Schimpanse", "Gorilla", "Orang-Utan", "Gibbon"],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Warum stimmt der Satz „Der Mensch stammt vom Affen ab“ so nicht?",
+      "optionen": [
+        "Mensch und heutige Affen haben gemeinsame Vorfahren – sie haben sich in zwei Richtungen entwickelt.",
+        "Weil der Mensch gar nicht mit Affen verwandt ist.",
+        "Weil die Affen vom Menschen abstammen.",
+        "Weil der Mensch kein Säugetier ist."
+      ],
+      "richtig": 0,
+      "erklaerung": "Im Stammbaum gibt es einen Zweig zu Schimpansen und anderen Affen und einen Zweig zum heutigen Menschen. Beide gehen auf gemeinsame Vorfahren zurück."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Auf welchem Kontinent begann die Entwicklung des Menschen?",
+      "optionen": ["Afrika", "Asien", "Europa", "Amerika"],
+      "richtig": 0,
+      "erklaerung": "Die wichtigsten Fundorte früher Vorfahren liegen in Ostafrika (z. B. Olduvai-Schlucht in Tansania)."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Was geschah vor ca. 7 Millionen Jahren in Ostafrika, das den aufrechten Gang förderte?",
+      "optionen": [
+        "Das Klima änderte sich: Aus dichtem Dschungel wurde offene Savanne (Grasland).",
+        "Es kam eine Eiszeit.",
+        "Ein Meer überflutete das Land.",
+        "Es wuchsen besonders hohe Bäume."
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "mehrfach",
+      "frage": "Welche Vorteile hatte der aufrechte Gang in der Savanne? (Mehrere Antworten richtig)",
+      "optionen": [
+        "Die Hände waren frei – zum Tragen, Nahrung sammeln und Werkzeuge benutzen.",
+        "Man konnte über das hohe Gras blicken und Wasser, Beute und Gefahren früher erkennen.",
+        "Der Körper heizte sich weniger auf, weil die Sonne eine kleinere Fläche traf.",
+        "Man konnte im Wasser waten.",
+        "Man konnte schneller auf Bäume klettern."
+      ],
+      "richtig": [0, 1, 2, 3],
+      "erklaerung": "Merke: freie Hände, besserer Überblick, weniger Hitze, Waten im Wasser. Zum Klettern sind lange Arme und Greiffüße besser – die hat der Mensch dafür verloren."
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Ein Vorteil des aufrechten Ganges ist, dass die Hände frei werden – z. B. um Werkzeuge zu gebrauchen.",
+      "richtig": true
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie heißt das berühmte, ca. 3,2 Millionen Jahre alte Skelett aus Äthiopien (Australopithecus afarensis)?",
+      "optionen": ["Lucy", "Ötzi", "Venus", "Laetoli"],
+      "richtig": 0,
+      "erklaerung": "Lucy konnte schon aufrecht gehen, mit ihren langen Armen aber auch noch gut klettern. Ihr Gehirn war etwa so groß wie das eines Schimpansen."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Was beweisen die ca. 3,6 Millionen Jahre alten Fußabdrücke von Laetoli (Tansania)?",
+      "optionen": [
+        "dass frühe Vorfahren des Menschen schon aufrecht gingen",
+        "dass es damals schon Schuhe gab",
+        "dass Menschen und Dinosaurier gleichzeitig lebten",
+        "dass frühe Menschen auf allen Vieren gingen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Spuren wurden in Vulkanasche bewahrt – sie zeigen Abdrücke von nur zwei Füßen, keine Handabdrücke."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Menschenart nennt man „geschickter Mensch“, weil man bei ihr einfache Steinwerkzeuge fand?",
+      "optionen": ["Homo habilis", "Homo erectus", "Homo sapiens", "Homo neanderthalensis"],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Menschenart heißt „aufgerichteter Mensch“, nutzte schon das Feuer und lebte am längsten (vor 2 Mio. bis 50 000 Jahren)?",
+      "optionen": ["Homo erectus", "Homo habilis", "Homo rudolfensis", "Homo sapiens"],
+      "richtig": 0,
+      "erklaerung": "Bei Homo erectus wurden die Arme kürzer und die Beine länger. Er wanderte aus Afrika aus."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Frühmenschen überlebten als erste eine Kaltzeit in Europa, waren stämmig gebaut und hatten ein sehr großes Gehirn?",
+      "optionen": ["Neandertaler", "Homo habilis", "Australopithecus", "Homo rudolfensis"],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie heißt der heutige Mensch wissenschaftlich?",
+      "optionen": ["Homo sapiens („weiser Mensch“)", "Homo erectus", "Homo habilis", "Australopithecus"],
+      "richtig": 0,
+      "erklaerung": "Homo sapiens gibt es seit ca. 300 000 Jahren. Er hat sich von Afrika aus über alle Kontinente verbreitet und ist die einzige heute lebende Menschenart."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Was ist die richtige Reihenfolge (von alt nach jung)?",
+      "optionen": [
+        "Australopithecus → Homo habilis → Homo erectus → Homo sapiens",
+        "Homo sapiens → Homo erectus → Homo habilis → Australopithecus",
+        "Homo erectus → Australopithecus → Homo sapiens → Homo habilis",
+        "Homo habilis → Homo sapiens → Australopithecus → Homo erectus"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Vor etwa 10 000 Jahren wurden die Menschen sesshaft, hielten Haustiere und betrieben Ackerbau.",
+      "richtig": true
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Form hat die Wirbelsäule des Menschen?",
+      "optionen": [
+        "doppelt S-förmig – sie federt Stöße beim Gehen ab",
+        "einfach gekrümmt (C-förmig)",
+        "ganz gerade",
+        "wie ein Kreis"
+      ],
+      "richtig": 0,
+      "erklaerung": "Menschenaffen haben eine einfach gekrümmte Wirbelsäule, die zum Gehen auf allen Vieren passt."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Form hat das Becken des Menschen und wozu dient das?",
+      "optionen": [
+        "schüsselförmig – es stützt und trägt die inneren Organe beim aufrechten Gehen",
+        "schaufelförmig – gut zum Klettern",
+        "ganz flach – zum schnellen Laufen",
+        "röhrenförmig – zum Schwimmen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Menschenaffen haben ein schaufelförmiges Becken, das besser zum Klettern passt."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie sind Arme und Beine beim Menschen im Vergleich zum Menschenaffen?",
+      "optionen": [
+        "Mensch: Beine länger als Arme (große Schritte) – Menschenaffe: Arme länger (weit greifen beim Klettern)",
+        "Mensch: Arme länger als Beine – Menschenaffe: Beine länger",
+        "Bei beiden sind Arme und Beine gleich lang",
+        "Der Mensch hat kürzere Beine als der Menschenaffe"
+      ],
+      "richtig": 0
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Was bedeutet „opponierbarer Daumen“?",
+      "optionen": [
+        "Der Daumen kann den anderen Fingern gegenübergestellt werden – das ermöglicht den Pinzettengriff.",
+        "Der Daumen ist besonders lang.",
+        "Der Daumen ist mit dem Zeigefinger verwachsen.",
+        "Der Daumen kann nicht bewegt werden."
+      ],
+      "richtig": 0,
+      "erklaerung": "Mit dem Pinzettengriff kann der Mensch präzise greifen und Werkzeuge benutzen."
+    },
+    {
+      "typ": "wahrfalsch",
+      "frage": "Beim Menschen ist auch die große Zehe opponierbar, sodass er mit den Füßen greifen kann.",
+      "richtig": false,
+      "erklaerung": "Das ist beim Menschenaffen so (Greiffuß, praktisch für das Leben auf Bäumen). Beim Menschen ist der Fuß ein Standfuß zum Gehen."
+    }
+  ]
+}
