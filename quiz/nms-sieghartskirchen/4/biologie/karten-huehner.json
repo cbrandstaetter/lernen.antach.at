@@ -1,0 +1,140 @@
+{
+  "titel": "Hühnerhaltung – Haltungsformen und Ei-Code (S. 144/37a)",
+  "quelle": "Arbeitsblätter „Haltungsformen von Legehennen“ und „Knackst du den Geheimcode?“, MEHRfach Biologie 4, Teil 2, S. 144, Aufgabe 37 a",
+  "lernzettel": [
+    {
+      "ueberschrift": "Haltungsformen von Legehennen in Österreich",
+      "punkte": [
+        "Freilandhaltung / Biologische Haltung: aus Tierschutzsicht die beste Haltungsform. Mehr Platz und Auslauf ins Freie auf eine Weide. Bei der biologischen Haltung nur Bio-Futter.",
+        "Bodenhaltung „tierschutzgeprüft“: Die Hühner haben immer einen Außenscharrraum – wie eine überdachte Veranda.",
+        "Bodenhaltung: Die Hühner leben immer in einer Halle und können nicht ins Freie. Kein Außenscharrraum. Es gibt Sitzstangen, Nester und Einstreu zum Scharren."
+      ]
+    },
+    {
+      "ueberschrift": "Verbot der Käfighaltung",
+      "punkte": [
+        "Käfighaltung ist in der EU seit 2012 für Legehennen verboten.",
+        "In „ausgestalteten Käfigen“ hat ein Huhn nur etwas mehr Platz als eine DIN-A4-Seite. In Österreich waren sie noch bis 2020 erlaubt.",
+        "Fertigprodukte (Kuchen, Kekse, Eierlikör, Nudeln) und Restaurants verwenden oft billige Käfigeier aus dem Ausland."
+      ]
+    },
+    {
+      "ueberschrift": "Der Ei-Code (Geheimcode), z. B. 2 AT 1234567",
+      "punkte": [
+        "1. Ziffer = Haltungsform: 0 = Biohaltung, 1 = Freilandhaltung, 2 = Bodenhaltung, 3 = Käfighaltung",
+        "Buchstaben = Herkunftsland: AT = Österreich, DE = Deutschland, IT = Italien, NL = Holland",
+        "Lange Nummer = Betriebsnummer (LFBIS-Nummer, Betriebscode): von welchem Bauernhof das Ei kommt",
+        "MHD = Mindesthaltbarkeitsdatum (optionale Angabe)"
+      ]
+    },
+    {
+      "ueberschrift": "Was können Bauern tun? Was können wir tun?",
+      "punkte": [
+        "Bauern: Schnäbel nicht kürzen, Außenscharrräume und Weiden anbieten, langsamer wachsende Tiere mästen, mehr Platz im Stall geben.",
+        "Wir: auf die Kennzahl am Ei achten; nicht nur auf den Preis schauen – „Bio“ und „Tierschutzgeprüft“ bedeuten bessere Haltung; im Restaurant nachfragen; bei Fertigprodukten auf Bio- oder Freilandeier achten."
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "frage": "Welche Haltungsform ist aus Tierschutzsicht die beste?",
+      "antwort": "Freilandhaltung bzw. biologische Haltung."
+    },
+    {
+      "frage": "Was haben die Hennen in der Freilandhaltung?",
+      "antwort": "Mehr Platz und einen Auslauf ins Freie auf eine Weide."
+    },
+    {
+      "frage": "Was ist bei der biologischen Haltung zusätzlich anders?",
+      "antwort": "Die Hühner fressen nur Bio-Futter."
+    },
+    {
+      "frage": "Wie leben Hühner in der Bodenhaltung?",
+      "antwort": [
+        "Immer in einer Halle, sie können nicht ins Freie.",
+        "Kein Außenscharrraum.",
+        "Es gibt Sitzstangen, Nester und Einstreu zum Scharren."
+      ]
+    },
+    {
+      "frage": "Was ist bei der Bodenhaltung „tierschutzgeprüft“ besser?",
+      "antwort": "Die Hühner haben immer einen Außenscharrraum – wie eine überdachte Veranda."
+    },
+    {
+      "frage": "Seit wann ist die Käfighaltung für Legehennen in der EU verboten?",
+      "antwort": "Seit 2012."
+    },
+    {
+      "frage": "Wie viel Platz hat ein Huhn in einem „ausgestalteten Käfig“?",
+      "antwort": "Nur etwas mehr als eine DIN-A4-Seite."
+    },
+    {
+      "frage": "Wo stecken oft noch Käfigeier drin?",
+      "antwort": "In Fertigprodukten (Kuchen, Kekse, Eierlikör, Nudeln) und in Restaurants – oft billige Eier aus dem Ausland."
+    },
+    {
+      "frage": "Ei-Code: Was bedeutet die erste Ziffer 0?",
+      "antwort": "Biohaltung"
+    },
+    {
+      "frage": "Ei-Code: Was bedeutet die erste Ziffer 1?",
+      "antwort": "Freilandhaltung"
+    },
+    {
+      "frage": "Ei-Code: Was bedeutet die erste Ziffer 2?",
+      "antwort": "Bodenhaltung"
+    },
+    {
+      "frage": "Ei-Code: Was bedeutet die erste Ziffer 3?",
+      "antwort": "Käfighaltung"
+    },
+    {
+      "frage": "Sag alle vier Ziffern des Ei-Codes auf – von 0 bis 3.",
+      "antwort": ["0 = Biohaltung", "1 = Freilandhaltung", "2 = Bodenhaltung", "3 = Käfighaltung"],
+      "tipp": "Je kleiner die Zahl, desto besser geht es dem Huhn."
+    },
+    {
+      "frage": "Was bedeuten die Buchstaben im Ei-Code, z. B. AT?",
+      "antwort": ["Das Herkunftsland.", "AT = Österreich, DE = Deutschland, IT = Italien, NL = Holland"]
+    },
+    {
+      "frage": "Was bedeutet die lange Nummer im Ei-Code?",
+      "antwort": "Die Betriebsnummer (LFBIS-Nummer) – von welchem Bauernhof das Ei kommt."
+    },
+    {
+      "frage": "Was bedeutet MHD auf dem Ei?",
+      "antwort": "Mindesthaltbarkeitsdatum"
+    },
+    {
+      "frage": "Auf dem Ei steht „2 AT 1234567, MHD 10.12.2014“. Was weißt du über dieses Ei?",
+      "antwort": [
+        "2 = Bodenhaltung",
+        "AT = aus Österreich",
+        "1234567 = Betriebsnummer des Bauernhofs",
+        "MHD 10.12.2014 = Mindesthaltbarkeitsdatum"
+      ]
+    },
+    {
+      "frage": "Ei A: „1 AT 733194“, Ei B: „0 AT 893199“. Welches Ei stammt aus biologischer Haltung?",
+      "antwort": "Ei B – es beginnt mit 0. (Ei A mit 1 ist aus Freilandhaltung.)"
+    },
+    {
+      "frage": "Was kann der Bauer oder die Bäuerin für die Hühner tun?",
+      "antwort": [
+        "Die Schnäbel nicht kürzen",
+        "Außenscharrräume und Weiden anbieten",
+        "Tiere mästen, die etwas langsamer wachsen",
+        "Den Tieren mehr Platz im Stall geben"
+      ]
+    },
+    {
+      "frage": "Was kannst du mit deinen Eltern für Hühner tun?",
+      "antwort": [
+        "Bei Eiern auf die Kennzahl achten",
+        "Nicht nur auf den Preis achten – „Bio“ und „Tierschutzgeprüft“ bedeuten bessere Haltung",
+        "Im Restaurant nachfragen, woher Eier und Fleisch kommen",
+        "Bei Fertigprodukten auf Bio- oder Freilandeier achten"
+      ]
+    }
+  ]
+}

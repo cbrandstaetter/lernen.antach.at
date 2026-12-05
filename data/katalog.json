@@ -32,22 +32,46 @@
               "name": "Biologie und Umweltbildung",
               "tests": [
                 {
-                  "id": "2026-12-10-landwirtschaft",
+                  "id": "2026-12-10-getreide",
                   "datum": "2026-12-10",
-                  "titel": "Landwirtschaft – 1. Getreide und Kartoffel",
-                  "datei": "quiz/nms-sieghartskirchen/4/biologie/landwirtschaft.json"
+                  "titel": "1. Getreide – Blütenstand und Verwendung",
+                  "datei": "quiz/nms-sieghartskirchen/4/biologie/karten-getreide.json",
+                  "karten": true
                 },
                 {
-                  "id": "2026-12-10-nutztiere",
+                  "id": "2026-12-10-kartoffel",
                   "datum": "2026-12-10",
-                  "titel": "Nutztiere – 2. Rind, Schwein, Huhn",
-                  "datei": "quiz/nms-sieghartskirchen/4/biologie/nutztiere.json"
+                  "titel": "2. Kartoffel (Erdapfel)",
+                  "datei": "quiz/nms-sieghartskirchen/4/biologie/karten-kartoffel.json",
+                  "karten": true
+                },
+                {
+                  "id": "2026-12-10-rinder",
+                  "datum": "2026-12-10",
+                  "titel": "3. Rinderhaltung – Milchkühe",
+                  "datei": "quiz/nms-sieghartskirchen/4/biologie/karten-rinder.json",
+                  "karten": true
+                },
+                {
+                  "id": "2026-12-10-schwein",
+                  "datum": "2026-12-10",
+                  "titel": "4. Schwein – Wer fühlt sich hier sauwohl?",
+                  "datei": "quiz/nms-sieghartskirchen/4/biologie/karten-schwein.json",
+                  "karten": true
+                },
+                {
+                  "id": "2026-12-10-huehner",
+                  "datum": "2026-12-10",
+                  "titel": "5. Hühnerhaltung und Ei-Code",
+                  "datei": "quiz/nms-sieghartskirchen/4/biologie/karten-huehner.json",
+                  "karten": true
                 },
                 {
                   "id": "2026-12-10-mensch",
                   "datum": "2026-12-10",
-                  "titel": "Mensch – 3. Entwicklung und aufrechter Gang",
-                  "datei": "quiz/nms-sieghartskirchen/4/biologie/entwicklung-des-menschen.json"
+                  "titel": "6. Entwicklung des Menschen und aufrechter Gang",
+                  "datei": "quiz/nms-sieghartskirchen/4/biologie/karten-mensch.json",
+                  "karten": true
                 }
               ]
             },

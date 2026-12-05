@@ -44,6 +44,11 @@ quiz/<schule>/<klasse>/<gegenstand>/<datum>.json   Fragen eines Tests
 - Erklär-Seite statt Quiz: Katalog-Eintrag mit `"seite": "quiz/…/seite.html"` statt `"datei"`
   (eigene HTML-Datei, z. B. interaktive Zeichnung).
 
+- Lernkarten zum Vorlesen (ein Erwachsener fragt ab, das Kind antwortet): Katalog-Eintrag mit `"karten": true`,
+  Datei mit `"lernzettel"` (Abschnitte mit `ueberschrift` und `punkte`) und `"karten"`
+  (`frage`, `antwort` als Text oder Liste, optional `tipp`). Ablauf: Antwort zeigen → „Gewusst“/„Noch üben“,
+  am Ende die Noch-üben-Karten wiederholen; der Lernzettel zeigt den Stoff auf einen Blick.
+
 - `richtig` zählt ab 0. Antwortoptionen werden gemischt (`"mischen": false` pro Frage schaltet das ab).
 - `text`: Vergleich ohne Groß/Klein und Leerzeichen; `"exakt": true` prüft Groß/Kleinschreibung (Rechtschreibung üben).
 - Optional pro Frage: `"erklaerung": "…"` (wird nach dem Prüfen gezeigt), `"bild": "quiz/…/bild.png"`.

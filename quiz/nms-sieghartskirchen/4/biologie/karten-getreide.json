@@ -1,0 +1,111 @@
+{
+  "titel": "Getreide – Blütenstand und Verwendung",
+  "quelle": "Merkstoff „Getreide“ aus der Mappe, ergänzt aus MEHRfach Biologie 4 (S. 48–51)",
+  "lernzettel": [
+    {
+      "ueberschrift": "Allgemein",
+      "punkte": [
+        "Getreide ist ein Grundnahrungsmittel.",
+        "Getreidearten sind Süßgräser. Sie werden vom Wind bestäubt.",
+        "Es gibt drei Blütenstände: Ähre, Rispe, Kolben."
+      ]
+    },
+    {
+      "ueberschrift": "Blütenstände",
+      "punkte": [
+        "Ähre: Weizen, Roggen, Gerste – die Körner sitzen direkt (ohne Stiel) an der Mitte.",
+        "Rispe: Hafer – die Körner hängen an verzweigten, dünnen Stielen.",
+        "Mais: oben Rispe (männliche Blüten), weiter unten Kolben (weibliche Blüten)."
+      ]
+    },
+    {
+      "ueberschrift": "Die Getreidearten",
+      "punkte": [
+        "Weizen: Ähre – Brot, Kuchen, weißes Mehl, Nudeln.",
+        "Roggen: Ähre – dunkles Mehl, Vollkornbrot; ca. 80 Körner pro Ähre.",
+        "Hafer: Rispe – Haferflocken (Müsli, Haferbrei), eiweißreich (proteinreich), Pferdefutter.",
+        "Gerste: Ähre mit langen Grannen – Bier (Malz).",
+        "Mais (Kukuruz): Rispe und Kolben – Silage (Tierfutter), Popcorn, Cornflakes."
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "frage": "Warum ist Getreide so wichtig für uns Menschen?",
+      "antwort": "Getreide ist ein Grundnahrungsmittel."
+    },
+    {
+      "frage": "Welche drei Blütenstände gibt es beim Getreide?",
+      "antwort": ["Ähre", "Rispe", "Kolben"]
+    },
+    {
+      "frage": "Was ist der Unterschied zwischen einer Ähre und einer Rispe?",
+      "antwort": [
+        "Ähre: Die Körner sitzen direkt, ohne Stiel, an der Mitte.",
+        "Rispe: Die Körner hängen an verzweigten, dünnen Stielen."
+      ]
+    },
+    {
+      "frage": "Welche Getreidearten haben eine Ähre?",
+      "antwort": ["Weizen", "Roggen", "Gerste"],
+      "tipp": "Es sind drei – zwei davon braucht man für Brot."
+    },
+    {
+      "frage": "Welches Getreide hat eine Rispe?",
+      "antwort": "Hafer",
+      "tipp": "Daraus macht man Flocken fürs Müsli."
+    },
+    {
+      "frage": "Welche Blütenstände hat der Mais?",
+      "antwort": ["oben eine Rispe (männliche Blüten)", "weiter unten den Kolben (weibliche Blüten)"]
+    },
+    {
+      "frage": "Wie sagt man in Österreich noch zum Mais?",
+      "antwort": "Kukuruz"
+    },
+    {
+      "frage": "Weizen: Welcher Blütenstand – und was macht man daraus?",
+      "antwort": ["Ähre", "Brot, Kuchen, weißes Mehl, Nudeln"]
+    },
+    {
+      "frage": "Roggen: Welcher Blütenstand – und was macht man daraus?",
+      "antwort": ["Ähre (ca. 80 Körner)", "dunkles Mehl, Vollkornbrot"]
+    },
+    {
+      "frage": "Hafer: Welcher Blütenstand – und was macht man daraus?",
+      "antwort": ["Rispe", "Haferflocken (Müsli, Haferbrei)", "Pferdefutter", "Hafer ist eiweißreich (proteinreich)."]
+    },
+    {
+      "frage": "Gerste: Welcher Blütenstand – und was macht man daraus?",
+      "antwort": ["Ähre mit langen Grannen", "Bier (aus Malz)"]
+    },
+    {
+      "frage": "Mais: Welcher Blütenstand – und was macht man daraus?",
+      "antwort": ["Rispe und Kolben", "Silage (Tierfutter), Popcorn, Cornflakes"]
+    },
+    {
+      "frage": "Woran erkennt man die Gerste?",
+      "antwort": "An den langen Grannen (lange Borsten an der Ähre)."
+    },
+    {
+      "frage": "Aus welchem Getreide macht man Bier?",
+      "antwort": "Aus Gerste – genauer aus dem Malz der Gerste."
+    },
+    {
+      "frage": "Aus welchem Getreide macht man helles Mehl und Nudeln?",
+      "antwort": "Weizen"
+    },
+    {
+      "frage": "Aus welchem Getreide macht man dunkles Vollkornbrot?",
+      "antwort": "Roggen"
+    },
+    {
+      "frage": "Was ist Silage und aus welchem Getreide wird sie oft gemacht?",
+      "antwort": "Silage ist haltbar gemachtes Tierfutter – oft aus Mais."
+    },
+    {
+      "frage": "Welches Getreide frisst ein Pferd gerne?",
+      "antwort": "Hafer"
+    }
+  ]
+}

@@ -77,3 +77,21 @@ input.answer:focus { outline: none; border-color: var(--accent); }
 .review div { padding: 10px 12px; border-radius: 10px; font-size: .95rem; }
 .review .ok { background: var(--ok-soft); }
 .review .bad { background: var(--bad-soft); }
+
+/* Lernkarten (Vorlesen/Abfragen) */
+.question.karte { font-size: 1.45rem; line-height: 1.4; }
+.antwort {
+  margin-top: 14px; padding: 12px 16px; border-radius: 12px;
+  background: var(--accent-soft); border-left: 4px solid var(--accent); font-size: 1.1rem;
+}
+.antwort p, .antwort ul, .review ul, .zettel ul, .zettel p { margin: 0; }
+.antwort ul, .review ul, .zettel ul { padding-left: 1.2em; }
+.antwort li, .zettel li { margin: 2px 0; }
+.tipp { margin-top: 4px; color: var(--muted); }
+.tipp summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+.btn.ok { background: var(--ok); }
+.btn.bad { background: var(--bad); }
+.check { display: flex; gap: 8px; align-items: center; margin-top: 8px; }
+.check input { width: 20px; height: 20px; }
+.zettel { margin-bottom: 12px; }
+.zettel h2 { font-size: 1.2rem; margin: 0 0 8px; }

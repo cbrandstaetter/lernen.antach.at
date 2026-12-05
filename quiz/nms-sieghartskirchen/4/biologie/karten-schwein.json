@@ -1,0 +1,101 @@
+{
+  "titel": "Schwein – Wer fühlt sich hier sauwohl? (S. 139/30)",
+  "quelle": "MEHRfach Biologie 4, Teil 2, S. 139, Aufgabe 30 a und b, ergänzt aus Teil 1, S. 59–60",
+  "lernzettel": [
+    {
+      "ueberschrift": "30 a) Freilandhaltung (Bild links: Sau mit Ferkeln auf der Wiese)",
+      "punkte": [
+        "Das ist artgerecht.",
+        "Hier fühlen sich die Schweine wohl.",
+        "Hier schmeckt das Fleisch besser.",
+        "Hier reift (wächst) das Fleisch nicht so schnell.",
+        "Die Produkte sind teurer."
+      ]
+    },
+    {
+      "ueberschrift": "30 a) Schweinemast (Bild rechts: enger Stall mit Gittern)",
+      "punkte": [
+        "Das ist nicht artgerecht.",
+        "Hier fühlen sich die Schweine nicht wohl.",
+        "Hier schmeckt das Fleisch nicht so gut.",
+        "Hier reift (wächst) das Fleisch schneller.",
+        "Die Produkte sind nicht so teuer (billiger)."
+      ]
+    },
+    {
+      "ueberschrift": "30 b) Was Schweine brauchen – und in der Mast nicht bekommen",
+      "punkte": [
+        "Erde zum Suhlen und Wühlen",
+        "Gras und Freilauf (Auslauf ins Freie)",
+        "Einstreu: Stroh und Heu",
+        "Kontakt zu anderen Schweinen",
+        "einen Ruheplatz",
+        "genügend Platz"
+      ]
+    },
+    {
+      "ueberschrift": "Gut zu wissen",
+      "punkte": [
+        "Hausschweine stammen vom Wildschwein ab und haben dieselben Bedürfnisse.",
+        "Schweine suhlen sich, weil sie kaum schwitzen können: Der Schlamm kühlt und schützt die Haut.",
+        "Seit 2023 dürfen in Österreich keine neuen Ställe mit Vollspaltenboden mehr gebaut werden."
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "frage": "Bild links: Schweine mit Ferkeln auf der Wiese. Wie fühlen sie sich? Sag fünf Sätze!",
+      "antwort": [
+        "Das ist artgerecht.",
+        "Hier fühlen sich die Schweine wohl.",
+        "Hier schmeckt das Fleisch besser.",
+        "Hier reift das Fleisch nicht so schnell.",
+        "Die Produkte sind teurer."
+      ],
+      "tipp": "Denk an: artgerecht? wohlfühlen? Geschmack? wie schnell? Preis?"
+    },
+    {
+      "frage": "Bild rechts: Schweinemast im engen Stall. Wie fühlen sie sich? Sag fünf Sätze!",
+      "antwort": [
+        "Das ist nicht artgerecht.",
+        "Hier fühlen sich die Schweine nicht wohl.",
+        "Hier schmeckt das Fleisch nicht so gut.",
+        "Hier reift das Fleisch schneller.",
+        "Die Produkte sind nicht so teuer."
+      ],
+      "tipp": "Dieselben fünf Punkte wie bei der Wiese – nur umgekehrt."
+    },
+    {
+      "frage": "Ist die Freilandhaltung oder die Schweinemast artgerecht?",
+      "antwort": "Die Freilandhaltung ist artgerecht, die Schweinemast nicht."
+    },
+    {
+      "frage": "Wo schmeckt das Fleisch besser, und warum ist es dort teurer?",
+      "antwort": "In der Freilandhaltung. Die Schweine wachsen langsamer und brauchen mehr Platz – deshalb sind die Produkte teurer."
+    },
+    {
+      "frage": "Welche natürlichen Bedürfnisse der Schweine werden in der Schweinemast nicht gestillt?",
+      "antwort": [
+        "Erde zum Suhlen",
+        "Gras und Freilauf",
+        "Einstreu (Stroh und Heu)",
+        "Kontakt zu anderen Schweinen",
+        "ein Ruheplatz",
+        "genügend Platz"
+      ],
+      "tipp": "Es sind sechs Dinge: Erde, Gras, Stroh, Freunde, Ruhe, Platz."
+    },
+    {
+      "frage": "Wozu brauchen Schweine Erde bzw. Schlamm?",
+      "antwort": "Zum Suhlen (und Wühlen). Schweine können kaum schwitzen – der Schlamm kühlt und schützt die Haut."
+    },
+    {
+      "frage": "Was ist Einstreu, und wozu brauchen Schweine sie?",
+      "antwort": "Stroh und Heu am Boden – zum weichen Liegen und zum Beschäftigen (Wühlen)."
+    },
+    {
+      "frage": "Von welchem Tier stammt das Hausschwein ab?",
+      "antwort": "Vom Wildschwein – deshalb hat es dieselben Bedürfnisse."
+    }
+  ]
+}

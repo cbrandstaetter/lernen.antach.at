@@ -1,0 +1,108 @@
+{
+  "titel": "Rinderhaltung – Milchkühe leben sehr unterschiedlich",
+  "quelle": "Arbeitsblatt „Milchkühe leben sehr unterschiedlich“, ergänzt aus MEHRfach Biologie 4 (S. 56–58)",
+  "lernzettel": [
+    {
+      "ueberschrift": "Anbindehaltung",
+      "punkte": [
+        "Die Kühe sind am Hals mit einem Gurt oder einer Kette angebunden.",
+        "Sie können sich kaum bewegen (aufstehen, abliegen, sich kratzen).",
+        "Vorne begrenzt der Barnsockel, hinten die Kotstufe (oder ein Gitterrost).",
+        "Kontakt (z. B. gegenseitiges Belecken) nur zu den Nachbarkühen, nicht zur ganzen Herde.",
+        "Teile im Stall: 1 Anbindung, 2 Futtertisch, 3 Stand- und Liegefläche, 4 Kotstufe.",
+        "Dauernde Anbindehaltung (ohne Auslauf ins Freie): nur mehr in Ausnahmefällen erlaubt → nicht tiergerecht!",
+        "Anbindehaltung mit Auslauf/Weide/Alm: mindestens 90 Tage im Jahr im Freien → deutlich besser als ohne Auslauf."
+      ]
+    },
+    {
+      "ueberschrift": "Laufstall mit Auslauf/Weide/Alm",
+      "punkte": [
+        "Die Kühe können sich frei bewegen.",
+        "Der Stall muss groß genug sein, damit rangniedrige Tiere den ranghohen ausweichen können – sonst gibt es Streit und Verletzungen.",
+        "Liegeboxenstall: Fressbereich, Lauf-/Fressgang, Liegeplatz (Liegeboxen).",
+        "Strohsystem (Zweiflächenbucht): Fressbereich, Lauf-/Fressgang, Liegebereich mit Stroh.",
+        "Am besten: großer Laufstall mit viel Platz zum Liegen, weichem Stroh als Einstreu und Auslauf ins Freie → tiergerecht!"
+      ]
+    },
+    {
+      "ueberschrift": "Was Rinder brauchen",
+      "punkte": [
+        "Rinder sind Herdentiere: Kontakt zu Artgenossen und genug Platz.",
+        "Viel Wasser, eine trockene, weiche Liegefläche zum Wiederkäuen, trittsicheren Boden, wenig Lärm.",
+        "Rinder sind Wiederkäuer: Sie machen aus Gras Lebensmittel (Milch, Milchprodukte, Fleisch)."
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "frage": "Wie sind die Kühe in der Anbindehaltung angebunden?",
+      "antwort": "Am Hals, mit einem Gurt oder einer Kette."
+    },
+    {
+      "frage": "Was ist für die Kühe in der Anbindehaltung schwierig?",
+      "antwort": [
+        "Sie können sich kaum bewegen (aufstehen, abliegen, sich kratzen).",
+        "Kontakt nur zu den Nachbarkühen, nicht zur ganzen Herde."
+      ]
+    },
+    {
+      "frage": "Nenne die vier Teile im Anbindestall.",
+      "antwort": ["1 Anbindung", "2 Futtertisch", "3 Stand- und Liegefläche", "4 Kotstufe"],
+      "tipp": "Wo ist die Kuh festgemacht, wo frisst sie, wo steht und liegt sie, wo fällt der Mist hin?"
+    },
+    {
+      "frage": "Ist dauernde Anbindehaltung (ohne Auslauf ins Freie) tiergerecht?",
+      "antwort": "Nein – nicht tiergerecht! Sie ist nur mehr in Ausnahmefällen erlaubt."
+    },
+    {
+      "frage": "Was ist bei der Anbindehaltung mit Auslauf besser?",
+      "antwort": "Die Kühe kommen an mindestens 90 Tagen im Jahr ins Freie (Auslauf, Weide oder Alm) → deutlich besser als ohne Auslauf."
+    },
+    {
+      "frage": "An wie vielen Tagen im Jahr müssen angebundene Kühe mindestens ins Freie, damit es „mit Auslauf“ heißt?",
+      "antwort": "An mindestens 90 Tagen."
+    },
+    {
+      "frage": "Was ist das Besondere am Laufstall?",
+      "antwort": "Die Kühe können sich frei bewegen."
+    },
+    {
+      "frage": "Warum muss ein Laufstall groß genug sein?",
+      "antwort": "Damit rangniedrige Kühe den ranghohen ausweichen können – sonst gibt es Streit und Verletzungen."
+    },
+    {
+      "frage": "Welche Bereiche hat ein Liegeboxenstall?",
+      "antwort": ["Fressbereich", "Lauf-/Fressgang", "Liegeplatz (Liegeboxen)"]
+    },
+    {
+      "frage": "Welche Bereiche hat das Strohsystem (Zweiflächenbucht)?",
+      "antwort": ["Fressbereich", "Lauf-/Fressgang", "Liegebereich mit Stroh"]
+    },
+    {
+      "frage": "Welche Haltung ist für Milchkühe am besten?",
+      "antwort": "Ein großer Laufstall mit viel Platz zum Liegen, weichem Stroh als Einstreu und Auslauf ins Freie (Weide/Alm) → tiergerecht!"
+    },
+    {
+      "frage": "Ordne zu: tiergerecht – deutlich besser – nicht tiergerecht.",
+      "antwort": [
+        "Nicht tiergerecht: dauernde Anbindehaltung ohne Auslauf",
+        "Deutlich besser: Anbindehaltung mit Auslauf/Weide/Alm",
+        "Tiergerecht: großer Laufstall mit Stroh und Auslauf"
+      ]
+    },
+    {
+      "frage": "Was brauchen Rinder, damit es ihnen gut geht?",
+      "antwort": [
+        "Kontakt zu anderen Rindern (Herdentiere) und genug Platz",
+        "viel Wasser",
+        "eine trockene, weiche Liegefläche zum Wiederkäuen",
+        "trittsicheren Boden",
+        "wenig Lärm"
+      ]
+    },
+    {
+      "frage": "Was können Rinder als Wiederkäuer Besonderes?",
+      "antwort": "Sie machen aus Gras Lebensmittel: Milch, Milchprodukte und Fleisch."
+    }
+  ]
+}

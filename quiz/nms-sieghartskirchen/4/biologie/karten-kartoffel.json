@@ -1,0 +1,109 @@
+{
+  "titel": "Die Kartoffel (der Erdapfel)",
+  "quelle": "Arbeitsblatt „Die Kartoffel (Der Erdapfel)“, ergänzt aus MEHRfach Biologie 4 (S. 47)",
+  "lernzettel": [
+    {
+      "ueberschrift": "1) Verwendung",
+      "punkte": ["Pommes, Bratkartoffeln, Kartoffelbrei (Püree), Chips, Rösti, Kartoffelpuffer"]
+    },
+    {
+      "ueberschrift": "2) Geschichte",
+      "punkte": [
+        "Die Kartoffel kommt ursprünglich aus Südamerika.",
+        "In Europa wollten die Bauern sie zuerst nicht anpflanzen – manche Menschen hatten sich vergiftet (sie aßen die giftigen grünen Teile).",
+        "Legende: Der Preußenkönig Friedrich ließ die Kartoffelfelder von Soldaten bewachen. Die Menschen dachten, die Pflanzen müssen besonders wertvoll sein, und stahlen sie. So wurde die Kartoffel verbreitet."
+      ]
+    },
+    {
+      "ueberschrift": "3) Wachstum",
+      "punkte": [
+        "Die Kartoffel ist eine Knolle (eine Verdickung des Stängels, also kein Wurzelteil).",
+        "Aus den Vertiefungen der Schale (den Augen) wachsen Triebe.",
+        "Diese bilden unterirdische Ausläufer oder Stängel und Blätter.",
+        "An den Ausläufern wachsen neue Knollen."
+      ]
+    },
+    {
+      "ueberschrift": "4) Nährstoffe",
+      "punkte": [
+        "Erdäpfel bestehen zum Großteil aus Wasser.",
+        "Außerdem: Kohlenhydrate (Stärke), Eiweiß, Ballaststoffe, Vitamine (viel Vitamin C) und Mineralstoffe."
+      ]
+    },
+    {
+      "ueberschrift": "5) Giftstoffe",
+      "punkte": [
+        "Die grünen Teile der Kartoffel enthalten das Gift Solanin.",
+        "Nur die unterirdisch wachsenden Knollen sind essbar.",
+        "Keine grünen Stellen oder Triebe (Keime) essen!"
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "frage": "Wie sagt man in Österreich noch zur Kartoffel?",
+      "antwort": "Erdapfel"
+    },
+    {
+      "frage": "Nenne mindestens drei Speisen, die man aus Kartoffeln macht.",
+      "antwort": ["Pommes", "Bratkartoffeln", "Kartoffelbrei (Püree)", "Chips", "Rösti", "Kartoffelpuffer"]
+    },
+    {
+      "frage": "Woher kommt die Kartoffel ursprünglich?",
+      "antwort": "Aus Südamerika."
+    },
+    {
+      "frage": "Warum wollten die Bauern in Europa die Kartoffel zuerst nicht anpflanzen?",
+      "antwort": "Weil sich Menschen damit schwer vergiftet hatten (sie hatten die giftigen grünen Teile gegessen)."
+    },
+    {
+      "frage": "Welchen Trick wandte der Preußenkönig Friedrich an, damit sich die Kartoffel verbreitet?",
+      "antwort": [
+        "Er ließ die Kartoffelfelder rund um die Uhr von Soldaten bewachen.",
+        "Die Menschen dachten, die Pflanzen sind besonders wertvoll – und stahlen sie.",
+        "So wurde die Kartoffel verbreitet."
+      ],
+      "tipp": "Wer hat die Felder bewacht – und was haben die Leute dann gemacht?"
+    },
+    {
+      "frage": "Was ist die Kartoffel biologisch gesehen?",
+      "antwort": "Eine Knolle – eine Verdickung des Stängels."
+    },
+    {
+      "frage": "Wie heißen die Vertiefungen in der Kartoffelschale, und was wächst daraus?",
+      "antwort": ["Augen", "Aus ihnen wachsen Triebe."]
+    },
+    {
+      "frage": "Was bilden die Triebe, die aus den Augen wachsen?",
+      "antwort": ["unterirdische Ausläufer (daran wachsen neue Knollen)", "oder Stängel und Blätter"]
+    },
+    {
+      "frage": "Woraus besteht ein Erdapfel zum Großteil?",
+      "antwort": "Aus Wasser."
+    },
+    {
+      "frage": "Welche Nährstoffe enthält die Kartoffel außer Wasser?",
+      "antwort": ["Kohlenhydrate (Stärke)", "Eiweiß", "Ballaststoffe", "Vitamine (viel Vitamin C)", "Mineralstoffe"],
+      "tipp": "Es sind fünf – einer davon macht satt und heißt auch Stärke."
+    },
+    {
+      "frage": "Wie heißt das Gift in der Kartoffelpflanze?",
+      "antwort": "Solanin"
+    },
+    {
+      "frage": "Welche Teile der Kartoffel sind giftig, und welche darf man essen?",
+      "antwort": [
+        "Giftig: alle grünen Teile (Blätter, Stängel, Beeren, grüne Stellen, Triebe).",
+        "Essbar: nur die unterirdisch wachsenden Knollen."
+      ]
+    },
+    {
+      "frage": "Worauf musst du achten, wenn du Kartoffeln isst?",
+      "antwort": "Keine grünen Stellen oder Triebe (Keime) essen – die wegschneiden!"
+    },
+    {
+      "frage": "Warum soll man Kartoffeln dunkel lagern?",
+      "antwort": "Im Licht werden sie grün und bilden das Gift Solanin."
+    }
+  ]
+}

@@ -83,11 +83,13 @@
     const test = tId && fach.tests.find(t => testId(t) === tId);
     const tests = fach.tests.slice().sort((a, b) => b.datum.localeCompare(a.datum));
     // Einträge mit "seite" sind Erklär-Seiten (eigene HTML-Datei) statt Quiz.
+    // "karten": true = Lernkarten zum Vorlesen/Abfragen statt Quiz.
+    const art = t => t.seite ? 'Erklärung' : t.karten ? 'Lernkarten' : 'Übung';
     if (!test) return showList(fach.name, bc, tests.map(t => ({
       href: t.seite || `${path.join('/')}/${testId(t)}`, title: t.titel,
       sub: nurMonat(t.datum)
-        ? `${t.seite ? 'Erklärung' : 'Übung'} · ${datumDE(t.datum)}`
-        : `${t.seite ? 'Erklärung zum Test' : 'Test'} am ${datumDE(t.datum)}`
+        ? `${art(t)} · ${datumDE(t.datum)}`
+        : `${t.seite || t.karten ? art(t) + ' zum Test' : 'Test'} am ${datumDE(t.datum)}`
     })));
     if (test.seite) { location.href = test.seite; return; }
     bc.push({ name: test.id ? `${datumDE(test.datum)} · ${test.titel}` : datumDE(test.datum), href: '' });
@@ -110,7 +112,103 @@
       app.innerHTML = `<p>Fragen konnten nicht geladen werden (${esc(test.datei)}).</p>`;
       return;
     }
+    if (quiz.karten) return kartenStart(quiz);
     run(quiz, test, quiz.fragen);
+  }
+
+  // ---------- Lernkarten: ein Erwachsener liest vor, das Kind antwortet ----------
+  // Datei: { titel, quelle, lernzettel: [{ueberschrift, punkte: []}], karten: [{frage, antwort, tipp}] }
+  // "antwort" ist ein Text oder eine Liste von Stichworten.
+  const antwortHtml = a => Array.isArray(a)
+    ? `<ul>${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`
+    : `<p>${esc(a)}</p>`;
+
+  function kartenStart(quiz) {
+    window.scrollTo(0, 0);
+    app.innerHTML = `
+      <h1>${esc(quiz.titel)}</h1>
+      <div class="card">
+        <p><strong>So geht's:</strong> Frage vorlesen, Ihr Kind antworten lassen, dann „Antwort zeigen“
+          und vergleichen. Danach „Gewusst“ oder „Noch üben“ tippen – die Karten zum Üben kommen am Ende noch einmal.</p>
+        ${quiz.quelle ? `<p class="muted">Grundlage: ${esc(quiz.quelle)}</p>` : ''}
+        <label class="check"><input type="checkbox" id="mix"> Reihenfolge mischen</label>
+        <div class="actions">
+          <button class="btn" id="abfragen">Abfragen (${quiz.karten.length} Karten)</button>
+          ${quiz.lernzettel ? '<button class="btn secondary" id="zettel">Lernzettel ansehen</button>' : ''}
+        </div>
+      </div>`;
+    app.querySelector('#abfragen').onclick = () =>
+      kartenRun(quiz, app.querySelector('#mix').checked ? shuffle(quiz.karten) : quiz.karten.slice());
+    const z = app.querySelector('#zettel');
+    if (z) z.onclick = () => lernzettel(quiz);
+  }
+
+  function lernzettel(quiz) {
+    window.scrollTo(0, 0);
+    app.innerHTML = `
+      <h1>${esc(quiz.titel)}</h1>
+      <div class="actions" style="margin:0 0 16px">
+        <button class="btn" id="abfragen">Abfragen</button>
+        <button class="btn secondary" id="zurueck">Zurück</button>
+      </div>
+      ${quiz.lernzettel.map(a => `
+        <section class="card zettel">
+          <h2>${esc(a.ueberschrift)}</h2>
+          ${antwortHtml(a.punkte)}
+        </section>`).join('')}`;
+    app.querySelector('#abfragen').onclick = () => kartenRun(quiz, quiz.karten.slice());
+    app.querySelector('#zurueck').onclick = () => kartenStart(quiz);
+  }
+
+  function kartenRun(quiz, karten) {
+    const noch = [];
+    let gewusst = 0, i = 0;
+    const show = () => {
+      window.scrollTo(0, 0);
+      if (i >= karten.length) return ende();
+      const k = karten[i];
+      app.innerHTML = `
+        <div class="progress"><div style="width:${(i / karten.length) * 100}%"></div></div>
+        <div class="card">
+          <div class="qnum">Karte ${i + 1} von ${karten.length}</div>
+          <div class="question karte">${esc(k.frage)}</div>
+          ${k.tipp ? `<details class="tipp"><summary>Hilfe geben</summary>${esc(k.tipp)}</details>` : ''}
+          <div id="antwort" class="antwort" hidden>${antwortHtml(k.antwort)}</div>
+          <div class="actions" id="act">
+            <button class="btn" id="zeigen">Antwort zeigen</button>
+          </div>
+        </div>`;
+      app.querySelector('#zeigen').onclick = () => {
+        app.querySelector('#antwort').hidden = false;
+        app.querySelector('#act').innerHTML = `
+          <button class="btn ok" id="ja">✓ Gewusst</button>
+          <button class="btn bad" id="nein">✗ Noch üben</button>`;
+        app.querySelector('#ja').onclick = () => { gewusst++; i++; show(); };
+        app.querySelector('#nein').onclick = () => { noch.push(k); i++; show(); };
+      };
+    };
+    const ende = () => {
+      app.innerHTML = `
+        <div class="progress"><div style="width:100%"></div></div>
+        <div class="card center">
+          <h1>${esc(quiz.titel)}</h1>
+          <div class="score">${gewusst} / ${karten.length}</div>
+          <p>${noch.length ? `${plural(noch.length, 'Karte', 'Karten')} noch üben.` : 'Alles gewusst! 🎉'}</p>
+          <div class="actions" style="justify-content:center">
+            ${noch.length ? '<button class="btn" id="noch">Noch-üben-Karten wiederholen</button>' : ''}
+            <button class="btn secondary" id="alle">Alle nochmal</button>
+            ${quiz.lernzettel ? '<button class="btn secondary" id="zettel">Lernzettel</button>' : ''}
+          </div>
+          ${noch.length ? `<div class="review" style="text-align:left">${noch.map(k =>
+            `<div class="bad"><strong>${esc(k.frage)}</strong>${antwortHtml(k.antwort)}</div>`).join('')}</div>` : ''}
+        </div>`;
+      const n = app.querySelector('#noch');
+      if (n) n.onclick = () => kartenRun(quiz, noch);
+      app.querySelector('#alle').onclick = () => kartenRun(quiz, quiz.karten.slice());
+      const z = app.querySelector('#zettel');
+      if (z) z.onclick = () => lernzettel(quiz);
+    };
+    show();
   }
 
   function run(quiz, test, fragen) {

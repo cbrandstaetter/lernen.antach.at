@@ -1,0 +1,120 @@
+{
+  "titel": "Entwicklung des Menschen und Vorteile des aufrechten Ganges",
+  "quelle": "Merkstoff „Vorfahren des heutigen Menschen“ und „Vorteile des aufrechten Gangs“ aus der Mappe, ergänzt aus MEHRfach Biologie 4 (S. 8–13)",
+  "lernzettel": [
+    {
+      "ueberschrift": "Vorfahren des heutigen Menschen (von alt nach jung)",
+      "punkte": [
+        "Australopithecus („Südaffe“) – bekanntester Fund: Lucy. Stellt kein Werkzeug her, jagt nicht, lebt (auch) auf Bäumen.",
+        "Homo habilis („geschickter Mensch“) – jagt keine Tiere, stellt einfache Werkzeuge aus Steinen her.",
+        "Homo erectus („aufgerichteter Mensch“) – fast aufrechter Gang, stellt Waffen und Werkzeuge her, kennt das Feuer.",
+        "Neandertaler – Schutz in Höhlen, kann Feuer machen, Höhlenmalerei, Kleidung (Tierfelle).",
+        "Homo sapiens („weiser Mensch“) – das bin ICH: Werkzeuge, Schmuck, Figuren und Höhlenmalerei (Kunst), Bestattungsrituale, sesshaft, domestizierte Tiere und betrieb Ackerbau, Sprache."
+      ]
+    },
+    {
+      "ueberschrift": "Vorteile des aufrechten Gangs",
+      "punkte": [
+        "Besserer Überblick (über das hohe Gras der Savanne – Gefahren früher sehen).",
+        "Freie Hände: Nahrung kann transportiert werden; ein Einzelner kann mehrere Dinge tragen.",
+        "Nahrung kann an einen sicheren Ort gebracht und dort gegessen werden.",
+        "Die Hände sind frei zum Anfertigen von Werkzeugen und zur Verteidigung."
+      ]
+    },
+    {
+      "ueberschrift": "Gut zu wissen",
+      "punkte": [
+        "Die Entwicklung des Menschen begann in Afrika: Aus Dschungel wurde Savanne (Grasland).",
+        "Mensch und Affe haben gemeinsame Vorfahren – der Mensch stammt nicht vom heutigen Affen ab.",
+        "Der Mensch hat eine doppelt S-förmige Wirbelsäule, ein schüsselförmiges Becken, längere Beine als Arme und einen Daumen, den er den anderen Fingern gegenüberstellen kann."
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "frage": "Zähle die Vorfahren des Menschen der Reihe nach auf – vom ältesten bis zu uns.",
+      "antwort": ["Australopithecus", "Homo habilis", "Homo erectus", "Neandertaler", "Homo sapiens"],
+      "tipp": "Es beginnt mit dem „Südaffen“ und endet mit „ICH“."
+    },
+    {
+      "frage": "Was bedeutet „Australopithecus“, und wie heißt der berühmteste Fund?",
+      "antwort": ["„Südaffe“", "Lucy"]
+    },
+    {
+      "frage": "Was konnte der Australopithecus – und was noch nicht?",
+      "antwort": ["Stellt kein Werkzeug her", "Jagt nicht", "Lebt (auch) auf Bäumen"]
+    },
+    {
+      "frage": "Was bedeutet „Homo habilis“?",
+      "antwort": "Geschickter Mensch"
+    },
+    {
+      "frage": "Was kennzeichnet den Homo habilis?",
+      "antwort": ["Jagt keine Tiere", "Stellt einfache Werkzeuge aus Steinen her"]
+    },
+    {
+      "frage": "Was kennzeichnet den Homo erectus?",
+      "antwort": ["Fast aufrechter Gang", "Stellt Waffen und Werkzeuge her", "Kennt das Feuer"],
+      "tipp": "„Erectus“ heißt aufgerichtet."
+    },
+    {
+      "frage": "Was kennzeichnet den Neandertaler?",
+      "antwort": ["Schutz in Höhlen", "Kann Feuer machen", "Höhlenmalerei", "Kleidung"]
+    },
+    {
+      "frage": "Wie heißt der heutige Mensch, und was bedeutet der Name?",
+      "antwort": "Homo sapiens – „weiser Mensch“."
+    },
+    {
+      "frage": "Was kennzeichnet den Homo sapiens (also uns)?",
+      "antwort": [
+        "Werkzeuge, Schmuck, Figuren und Höhlenmalerei (Kunst)",
+        "Bestattungsrituale",
+        "sesshaft",
+        "zähmt (domestiziert) Tiere und betreibt Ackerbau",
+        "Sprache"
+      ],
+      "tipp": "Fünf Punkte: Kunst, Tote bestatten, an einem Ort wohnen, Tiere und Felder, sprechen."
+    },
+    {
+      "frage": "Wer kannte als Erster das Feuer – und wer konnte es dann selbst machen?",
+      "antwort": ["Homo erectus kannte das Feuer.", "Der Neandertaler konnte Feuer machen."]
+    },
+    {
+      "frage": "Welcher Vorfahre hat als Erster Werkzeuge hergestellt?",
+      "antwort": "Homo habilis (einfache Werkzeuge aus Steinen)."
+    },
+    {
+      "frage": "Nenne die Vorteile des aufrechten Gangs.",
+      "antwort": [
+        "Besserer Überblick",
+        "Freie Hände: Nahrung kann transportiert werden",
+        "Ein Einzelner kann mehrere Dinge tragen",
+        "Nahrung kann an einen sicheren Ort gebracht und dort gegessen werden",
+        "Hände frei zum Anfertigen von Werkzeugen und zur Verteidigung"
+      ],
+      "tipp": "Zwei große Gruppen: Was sieht man besser? Was kann man mit den Händen machen?"
+    },
+    {
+      "frage": "Wozu kann man die freien Hände nutzen, wenn man aufrecht geht?",
+      "antwort": [
+        "Nahrung transportieren (auch mehrere Dinge auf einmal)",
+        "Nahrung an einen sicheren Ort bringen",
+        "Werkzeuge anfertigen",
+        "sich verteidigen"
+      ]
+    },
+    {
+      "frage": "Warum ist der bessere Überblick ein Vorteil?",
+      "antwort": "Man sieht über das hohe Gras der Savanne und erkennt Gefahren, Wasser und Beute früher."
+    },
+    {
+      "frage": "Auf welchem Kontinent begann die Entwicklung des Menschen?",
+      "antwort": "In Afrika."
+    },
+    {
+      "frage": "Stimmt der Satz „Der Mensch stammt vom Affen ab“?",
+      "antwort": "Nicht ganz: Mensch und heutige Affen haben gemeinsame Vorfahren und haben sich in zwei Richtungen entwickelt."
+    }
+  ]
+}
