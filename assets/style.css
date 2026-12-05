@@ -94,4 +94,7 @@ input.answer:focus { outline: none; border-color: var(--accent); }
 .check { display: flex; gap: 8px; align-items: center; margin-top: 8px; }
 .check input { width: 20px; height: 20px; }
 .zettel { margin-bottom: 12px; }
-.zettel h2 { font-size: 1.2rem; margin: 0 0 8px; }
+.zettel h2 { font-size: 1.1rem; margin: 0 0 8px; white-space: pre-line; }
+.zettel img { display: block; max-width: 100%; max-height: 240px; background: #fff; padding: 6px; border-radius: 8px; margin-bottom: 8px; }
+.erkl { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--border); font-size: .95rem; white-space: pre-line; }
+.tipp ul { margin: 6px 0 0; padding-left: 1.2em; color: var(--text); }

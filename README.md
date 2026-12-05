@@ -44,7 +44,9 @@ quiz/<schule>/<klasse>/<gegenstand>/<datum>.json   Fragen eines Tests
 - Erklär-Seite statt Quiz: Katalog-Eintrag mit `"seite": "quiz/…/seite.html"` statt `"datei"`
   (eigene HTML-Datei, z. B. interaktive Zeichnung).
 
-- Lernkarten zum Vorlesen (ein Erwachsener fragt ab, das Kind antwortet): Katalog-Eintrag mit `"karten": true`,
+- Lernkarten zum Vorlesen (ein Erwachsener fragt ab, das Kind antwortet) sind der Standard: Jedes Quiz öffnet
+  zuerst als Lernkarten (richtige Antwort und `erklaerung` zum Aufdecken, Auswahl-Optionen und `hinweis` nur bei
+  Bedarf), „Selbst lösen (Quiz)“ startet das Quiz. Reine Lernkarten-Sets: Katalog-Eintrag mit `"karten": true`,
   Datei mit `"lernzettel"` (Abschnitte mit `ueberschrift` und `punkte`) und `"karten"`
   (`frage`, `antwort` als Text oder Liste, optional `tipp`). Ablauf: Antwort zeigen → „Gewusst“/„Noch üben“,
   am Ende die Noch-üben-Karten wiederholen; der Lernzettel zeigt den Stoff auf einen Blick.
