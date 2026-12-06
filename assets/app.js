@@ -40,7 +40,7 @@
   function tiles(items) {
     if (!items.length) return '<p class="muted">Noch nichts vorhanden.</p>';
     return `<div class="grid">${items.map(i => `
-      <a class="tile" href="${i.href}">
+      <a class="tile" href="${i.href}"${/^https?:/.test(i.href) ? ' target="_blank" rel="noopener"' : ''}>
         <div class="title">${esc(i.title)}</div>
         ${i.sub ? `<div class="sub">${esc(i.sub)}</div>` : ''}
       </a>`).join('')}</div>`;
@@ -153,7 +153,7 @@
     // Einträge mit "seite" sind Erklär-Seiten (eigene HTML-Datei) statt Quiz.
     // "karten": true = reine Lernkarten-Datei; jedes andere Quiz kann auch als Lernkarten abgefragt werden.
     // "pool": [dateien] + "anzahl": n = Probeprüfung mit n zufälligen Fragen aus mehreren Quizzen.
-    const art = t => t.seite ? 'Erklärung' : t.karten ? 'Lernkarten' : t.pool ? 'Probeprüfung' : 'Lernkarten + Quiz';
+    const art = t => t.seite ? (/^https?:/.test(t.seite) ? 'Externer Link ↗' : 'Erklärung') : t.karten ? 'Lernkarten' : t.pool ? 'Probeprüfung' : 'Lernkarten + Quiz';
     const wann = t => !t.datum ? '' : ` · ${nurMonat(t.datum) ? datumDE(t.datum) : 'Test am ' + datumDE(t.datum)}`;
     if (!test) return showList(fach.name, bc, tests.map(t => ({
       href: t.seite || `${path.join('/')}/${testId(t)}`, title: t.titel, sub: art(t) + wann(t)

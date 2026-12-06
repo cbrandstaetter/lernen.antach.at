@@ -42,7 +42,8 @@ quiz/<schule>/<klasse>/<gegenstand>/<datum>.json   Fragen eines Tests
 
 - `zahl`: Komma oder Punkt erlaubt; ohne `toleranz` gilt 1 % Abweichung (Rundung, π ≈ 3,14).
 - Erklär-Seite statt Quiz: Katalog-Eintrag mit `"seite": "quiz/…/seite.html"` statt `"datei"`
-  (eigene HTML-Datei, z. B. interaktive Zeichnung).
+  (eigene HTML-Datei, z. B. interaktive Zeichnung). Eine externe Adresse (`https://…`) erscheint als
+  „Externer Link ↗“ und öffnet in einem neuen Tab.
 
 - Lernkarten zum Vorlesen (ein Erwachsener fragt ab, das Kind antwortet) sind der Standard: Jedes Quiz öffnet
   zuerst als Lernkarten (richtige Antwort und `erklaerung` zum Aufdecken, Auswahl-Optionen und `hinweis` nur bei
