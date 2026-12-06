@@ -1,1 +1,3 @@
 .claude/settings.local.json
+# Klartext des kennwortgeschützten Bereichs (verschlüsselt in data/privat.enc)
+privat/

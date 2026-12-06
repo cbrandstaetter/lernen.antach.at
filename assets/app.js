@@ -46,6 +46,69 @@
       </a>`).join('')}</div>`;
   }
 
+  // ---------- Geschützter Bereich ----------
+  // Katalog-Eintrag { id, name, geschuetzt: "data/privat.enc" } ohne "klassen". Die Datei enthält
+  // { schule: {klassen: […]}, dateien: {pfad: quizJSON} }, AES-GCM-verschlüsselt mit einem per
+  // PBKDF2-SHA256 aus dem Kennwort abgeleiteten Schlüssel (erzeugt mit tools/privat.mjs).
+  // Der Schlüssel (nicht das Kennwort) bleibt bis zum Schließen des Tabs in sessionStorage.
+  const privatDateien = {};
+  const SKEY = 'lernen-schluessel';
+  const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  const ssGet = () => { try { return sessionStorage.getItem(SKEY); } catch (e) { return null; } };
+  const ssSet = v => { try { v ? sessionStorage.setItem(SKEY, v) : sessionStorage.removeItem(SKEY); } catch (e) { /* egal */ } };
+
+  async function entschluesseln(schule, kennwort, gespeichert) {
+    const enc = await (await fetch(schule.geschuetzt, { cache: 'no-cache' })).json();
+    let key;
+    if (gespeichert) {
+      key = await crypto.subtle.importKey('raw', b64(gespeichert), 'AES-GCM', false, ['decrypt']);
+    } else {
+      const basis = await crypto.subtle.importKey('raw', new TextEncoder().encode(kennwort), 'PBKDF2', false, ['deriveKey']);
+      key = await crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: b64(enc.salt), iterations: enc.iter },
+        basis, { name: 'AES-GCM', length: 256 }, true, ['decrypt']);
+    }
+    const klar = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(enc.iv) }, key, b64(enc.daten));
+    const inhalt = JSON.parse(new TextDecoder().decode(klar));
+    if (!gespeichert) {
+      const roh = new Uint8Array(await crypto.subtle.exportKey('raw', key));
+      ssSet(btoa(String.fromCharCode(...roh)));
+    }
+    Object.assign(schule, inhalt.schule, { id: schule.id, geschuetzt: schule.geschuetzt });
+    Object.assign(privatDateien, inhalt.dateien);
+  }
+
+  async function entsperren(schule, bc) {
+    const gespeichert = ssGet();
+    if (gespeichert) {
+      try { await entschluesseln(schule, null, gespeichert); return true; } catch (e) { ssSet(null); }
+    }
+    setCrumbs(bc);
+    app.innerHTML = `
+      <h1>🔒 ${esc(schule.name)}</h1>
+      <form class="card" id="login">
+        <p>Dieser Bereich ist kennwortgeschützt.</p>
+        <input class="answer" type="password" id="pw" autocomplete="current-password" placeholder="Kennwort" required>
+        <div id="fb"></div>
+        <div class="actions"><button class="btn" type="submit">Öffnen</button></div>
+      </form>`;
+    const pw = app.querySelector('#pw');
+    pw.focus();
+    app.querySelector('#login').onsubmit = async e => {
+      e.preventDefault();
+      const btn = app.querySelector('button');
+      btn.disabled = true; btn.textContent = 'Prüfe …';
+      try {
+        await entschluesseln(schule, pw.value);
+        route();
+      } catch (err) {
+        app.querySelector('#fb').innerHTML = '<div class="feedback bad"><strong>Kennwort falsch.</strong></div>';
+        btn.disabled = false; btn.textContent = 'Öffnen';
+        pw.select();
+      }
+    };
+    return false;
+  }
+
   // ---------- Routing: #/schule/klasse/fach/test ----------
   async function route() {
     if (!katalog) {
@@ -61,15 +124,19 @@
     const bc = [{ name: 'Start', href: '#/' }];
 
     const schule = sId && katalog.schulen.find(s => s.id === sId);
-    if (!schule) return showList('Schule wählen', bc, katalog.schulen.map(s => ({
-      href: `#/${s.id}`, title: s.name, sub: plural(s.klassen.length, 'Klasse', 'Klassen')
+    if (!schule) return showList('Bereich wählen', bc, katalog.schulen.map(s => ({
+      href: `#/${s.id}`, title: s.name,
+      sub: s.klassen ? plural(s.klassen.length, 'Klasse', 'Klassen') : '🔒 Kennwort nötig'
     })));
     path.push(schule.id); bc.push({ name: schule.name, href: path.join('/') });
+    if (!schule.klassen && schule.geschuetzt && !(await entsperren(schule, bc))) return;
+    const sperren = schule.geschuetzt
+      ? '<p><button class="btn secondary" id="sperren">🔒 Bereich wieder sperren</button></p>' : '';
 
     const klasse = kId && schule.klassen.find(k => k.id === kId);
     if (!klasse) return showList(schule.name, bc, schule.klassen.map(k => ({
       href: `${path.join('/')}/${k.id}`, title: k.name, sub: k.schuljahr || ''
-    })));
+    })), sperren);
     path.push(klasse.id); bc.push({ name: klasse.name, href: path.join('/') });
 
     const fach = fId && klasse.faecher.find(f => f.id === fId);
@@ -81,38 +148,52 @@
     // Mehrere Quizze pro Testdatum möglich: optionales "id" unterscheidet sie in der URL.
     const testId = t => t.id || t.datum;
     const test = tId && fach.tests.find(t => testId(t) === tId);
-    const tests = fach.tests.slice().sort((a, b) => b.datum.localeCompare(a.datum));
+    // Ohne "datum" (z. B. Weiterbildung ohne Termin) bleibt die Reihenfolge aus dem Katalog.
+    const tests = fach.tests.slice().sort((a, b) => (b.datum || '').localeCompare(a.datum || ''));
     // Einträge mit "seite" sind Erklär-Seiten (eigene HTML-Datei) statt Quiz.
     // "karten": true = reine Lernkarten-Datei; jedes andere Quiz kann auch als Lernkarten abgefragt werden.
+    // "pool": [dateien] + "anzahl": n = Probeprüfung mit n zufälligen Fragen aus mehreren Quizzen.
+    const art = t => t.seite ? 'Erklärung' : t.karten ? 'Lernkarten' : t.pool ? 'Probeprüfung' : 'Lernkarten + Quiz';
+    const wann = t => !t.datum ? '' : ` · ${nurMonat(t.datum) ? datumDE(t.datum) : 'Test am ' + datumDE(t.datum)}`;
     if (!test) return showList(fach.name, bc, tests.map(t => ({
-      href: t.seite || `${path.join('/')}/${testId(t)}`, title: t.titel,
-      sub: `${t.seite ? 'Erklärung' : t.karten ? 'Lernkarten' : 'Lernkarten + Quiz'} · ${nurMonat(t.datum)
-        ? datumDE(t.datum) : 'Test am ' + datumDE(t.datum)}`
-    })));
+      href: t.seite || `${path.join('/')}/${testId(t)}`, title: t.titel, sub: art(t) + wann(t)
+    })), sperren);
     if (test.seite) { location.href = test.seite; return; }
-    bc.push({ name: test.id ? `${datumDE(test.datum)} · ${test.titel}` : datumDE(test.datum), href: '' });
+    bc.push({ name: !test.datum ? test.titel : test.id ? `${datumDE(test.datum)} · ${test.titel}` : datumDE(test.datum), href: '' });
     setCrumbs(bc);
     startQuiz(test);
   }
 
-  function showList(title, bc, items) {
+  function showList(title, bc, items, extra = '') {
     setCrumbs(bc);
-    app.innerHTML = `<h1>${esc(title)}</h1>${tiles(items)}`;
+    app.innerHTML = `<h1>${esc(title)}</h1>${tiles(items)}${extra}`;
+    const s = app.querySelector('#sperren');
+    if (s) s.onclick = () => { ssSet(null); location.hash = '#/'; location.reload(); };
   }
 
   // ---------- Start: Lernkarten (Standard) oder Quiz ----------
+  const laden = async datei => privatDateien[datei]
+    || await (await fetch(datei, { cache: 'no-cache' })).json();
+
   async function startQuiz(test) {
     app.innerHTML = '<p class="muted">Lade Fragen …</p>';
     let quiz;
+    const dateien = test.pool || [test.datei];
     try {
-      quiz = await (await fetch(test.datei, { cache: 'no-cache' })).json();
+      const alle = await Promise.all(dateien.map(laden));
+      quiz = test.pool
+        ? { titel: test.titel, fragen: shuffle(alle.flatMap(q => q.fragen || [])).slice(0, test.anzahl || 40) }
+        : alle[0];
     } catch (e) {
-      app.innerHTML = `<p>Fragen konnten nicht geladen werden (${esc(test.datei)}).</p>`;
+      app.innerHTML = `<p>Fragen konnten nicht geladen werden (${esc(dateien.join(', '))}).</p>`;
       return;
     }
-    if (quiz.karten) return kartenStart(quiz);
+    // Probeprüfung: direkt als Quiz, mit Bestehensgrenze
+    if (test.pool) return run({ ...quiz, grenze: test.grenze }, test, quiz.fragen);
+    if (quiz.karten) return kartenStart({ ...quiz, anleitung: quiz.anleitung || test.anleitung });
     kartenStart({
       titel: quiz.titel || test.titel,
+      anleitung: quiz.anleitung || test.anleitung,
       karten: quiz.fragen.map(alsKarte),
       quiz: () => run(quiz, test, quiz.fragen)
     });
@@ -154,8 +235,8 @@
     app.innerHTML = `
       <h1>${esc(quiz.titel)}</h1>
       <div class="card">
-        <p><strong>So geht's:</strong> Frage vorlesen, Ihr Kind antworten lassen, dann „Antwort zeigen“
-          und vergleichen. Danach „Gewusst“ oder „Noch üben“ tippen – die Karten zum Üben kommen am Ende noch einmal.</p>
+        <p><strong>So geht's:</strong> ${quiz.anleitung ? esc(quiz.anleitung) : `Frage vorlesen, Ihr Kind antworten lassen, dann „Antwort zeigen“
+          und vergleichen. Danach „Gewusst“ oder „Noch üben“ tippen – die Karten zum Üben kommen am Ende noch einmal.`}</p>
         ${quiz.quelle ? `<p class="muted">Grundlage: ${esc(quiz.quelle)}</p>` : ''}
         <label class="check"><input type="checkbox" id="mix"> Reihenfolge mischen</label>
         <div class="actions">
@@ -364,7 +445,9 @@
       const richtig = results.filter(r => r.ok).length;
       const pct = Math.round((richtig / results.length) * 100);
       const falsch = results.filter(r => !r.ok).map(r => r.q);
-      const msg = pct === 100 ? 'Perfekt! 🎉' : pct >= 80 ? 'Super gemacht! 👍' : pct >= 50 ? 'Gut, weiter üben! 💪' : 'Noch einmal probieren! 🙂';
+      const msg = quiz.grenze
+        ? (pct >= quiz.grenze ? `Bestanden (${pct} %, Grenze ${quiz.grenze} %) ✅` : `Nicht bestanden (${pct} %, Grenze ${quiz.grenze} %)`)
+        : pct === 100 ? 'Perfekt! 🎉' : pct >= 80 ? 'Super gemacht! 👍' : pct >= 50 ? 'Gut, weiter üben! 💪' : 'Noch einmal probieren! 🙂';
       app.innerHTML = `
         <div class="progress"><div style="width:100%"></div></div>
         <div class="card center">

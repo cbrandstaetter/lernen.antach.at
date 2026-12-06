@@ -138,6 +138,11 @@
           ]
         }
       ]
+    },
+    {
+      "id": "privat",
+      "name": "Privat",
+      "geschuetzt": "data/privat.enc"
     }
   ]
 }

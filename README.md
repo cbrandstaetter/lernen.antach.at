@@ -56,6 +56,27 @@ quiz/<schule>/<klasse>/<gegenstand>/<datum>.json   Fragen eines Tests
 - Optional pro Frage: `"erklaerung": "…"` (wird nach dem Prüfen gezeigt), `"bild": "quiz/…/bild.png"`.
 - `"mischen": false` auf Quiz-Ebene behält die Reihenfolge der Fragen bei.
 
+## Kennwortgeschützter Bereich („Privat“)
+
+Im öffentlichen Katalog steht nur `{ "id": "privat", "name": "Privat", "geschuetzt": "data/privat.enc" }`.
+Alles andere (Katalog-Teil, Quizze, Lernkarten) liegt verschlüsselt in `data/privat.enc` und wird erst im Browser
+mit dem Kennwort entschlüsselt (PBKDF2-SHA256 mit 600 000 Runden → AES-256-GCM, WebCrypto). Der abgeleitete
+Schlüssel bleibt bis zum Schließen des Tabs in `sessionStorage`; „Bereich wieder sperren“ löscht ihn.
+
+- Klartext liegt in `privat/` (steht in `.gitignore`, wird **nie** committet):
+  `privat/katalog.json` (`{ "klassen": [ … ] }`) und die Quiz-Dateien, z. B. `privat/itil/praktiken.json`.
+- Nach jeder Änderung neu verschlüsseln und `data/privat.enc` committen:
+  ```
+  node tools/privat.mjs verschluesseln
+  ```
+- Auf einem anderen Rechner `privat/` aus der verschlüsselten Datei wiederherstellen:
+  ```
+  node tools/privat.mjs entschluesseln
+  ```
+- `data/privat.enc` ist öffentlich abrufbar und kann offline durchprobiert werden: eine lange Passphrase verwenden.
+- Zusätzlich möglich: Tests ohne `datum`, `"anleitung"` (eigener „So geht's“-Text statt Vorlesen fürs Kind) und
+  Probeprüfungen mit `"pool": [dateien], "anzahl": 40, "grenze": 65` (zufällige Fragen aus mehreren Quizzen).
+
 ## Lokal testen
 
 ```
