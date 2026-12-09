@@ -116,6 +116,12 @@
                   "datei": "quiz/nms-sieghartskirchen/4/mathematik/kreis-profis.json"
                 },
                 {
+                  "id": "2026-12-11-rechenblaetter",
+                  "datum": "2026-12-11",
+                  "titel": "Kreis und Zylinder – 6. Rechenblätter zum Ausdrucken",
+                  "seite": "quiz/nms-sieghartskirchen/4/mathematik/rechenblaetter-kreis-zylinder.html"
+                },
+                {
                   "id": "2026-12-halbkreise-erklaerung",
                   "datum": "2026-12",
                   "titel": "Halbkreise am Dreieck – 0. Erklärung zum Ausprobieren",

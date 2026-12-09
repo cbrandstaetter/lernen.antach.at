@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rechenblätter Kreis und Zylinder</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../../../../assets/style.css">
+  <style>
+    main.wide { max-width: 900px; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0 20px; }
+    .toolbar label { display: flex; gap: 8px; align-items: center; cursor: pointer; }
+    .blatt, .loes { background: #fff; color: #1d2433; border-radius: 12px; padding: 22px 26px; margin: 0 0 24px; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+    .kopfzeile { display: flex; justify-content: space-between; gap: 16px; font-size: .9rem; color: #555; border-bottom: 1px solid #ccc; padding-bottom: 6px; margin-bottom: 10px; }
+    .kopfzeile span { white-space: nowrap; }
+    .blatt h2, .loes h2 { margin: 4px 0 2px; font-size: 1.35rem; color: #1d2433; }
+    .buch { font-size: .85rem; color: #666; margin: 0 0 10px; }
+    .formeln { border: 1.5px solid #4f6bed; border-radius: 8px; padding: 6px 12px; margin: 8px 0 14px; font-size: .95rem; background: #f1f4ff; }
+    .formeln b { color: #4f6bed; }
+    .aufgabe { margin: 14px 0 6px; break-inside: avoid; page-break-inside: avoid; }
+    .aufgabe .nr { display: inline-block; min-width: 1.6em; height: 1.6em; line-height: 1.6em; text-align: center; border-radius: 50%; background: #4f6bed; color: #fff; font-weight: 700; margin-right: 6px; }
+    .aufgabe p { margin: 4px 0; }
+    .teile { margin: 4px 0 4px 2.2em; padding: 0; list-style: none; }
+    .teile li { margin: 2px 0; }
+    table.rt { border-collapse: collapse; margin: 6px 0 6px 2.2em; font-variant-numeric: tabular-nums; }
+    table.rt th, table.rt td { border: 1px solid #888; padding: 4px 8px; min-width: 5.2em; height: 1.9em; text-align: center; }
+    table.rt th { background: #e8ecfb; }
+    table.rt td.g { font-weight: 600; }
+    table.rt td.l { color: #1a7f37; }
+    .platz { margin: 6px 0 4px 2.2em; border: 1px solid #b9c2d8; border-radius: 4px;
+      background-image: linear-gradient(#dfe4f0 1px, transparent 1px), linear-gradient(90deg, #dfe4f0 1px, transparent 1px);
+      background-size: 5mm 5mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .knopf-blatt { float: right; font-size: .85rem; padding: 4px 10px; }
+    .loes ol { padding-left: 1.4em; }
+    .loes li { margin: 5px 0; }
+    .loes .z { display: block; margin-left: .6em; }
+    .loes h3 { margin: 14px 0 4px; font-size: 1.05rem; color: #4f6bed; }
+    .tipp-hinweis { font-size: .9rem; }
+    svg.fig { float: right; width: 110px; margin: 0 0 4px 12px; }
+    body.ohne-loesung .loes { display: none; }
+    @media print {
+      @page { size: A4; margin: 12mm 13mm; }
+      header, main > h1, .toolbar, .intro, .knopf-blatt, footer { display: none !important; }
+      body { background: #fff !important; font-size: 10.5pt; }
+      main.wide { max-width: none; padding: 0; margin: 0; }
+      .blatt, .loes { box-shadow: none; border-radius: 0; padding: 0; margin: 0; break-after: page; page-break-after: always; }
+      .loes:last-of-type { break-after: auto; page-break-after: auto; }
+      body.nur .blatt:not(.aktiv), body.nur .loes:not(.aktiv) { display: none; }
+    }
+  </style>
+</head>
+<body class="ohne-loesung">
+  <header>
+    <a href="../../../../#/" class="logo">📚 Lernen</a>
+    <nav id="crumbs">
+      <a href="../../../../#/">Start</a><span class="sep">›</span>
+      <a href="../../../../#/nms-sieghartskirchen">NMS Sieghartskirchen</a><span class="sep">›</span>
+      <a href="../../../../#/nms-sieghartskirchen/4">4. Klasse</a><span class="sep">›</span>
+      <a href="../../../../#/nms-sieghartskirchen/4/mathematik">Mathematik</a><span class="sep">›</span>
+      <span>Rechenblätter</span>
+    </nav>
+  </header>
+  <main class="wide">
+    <h1>Rechenblätter: Kreis und Zylinder</h1>
+    <div class="intro">
+      <p class="muted">Zum Ausdrucken für die Lernzielkontrolle am 11. Dezember: 5 Blätter, jedes mit Formeln und Karo-Platz zum Rechnen. Die Aufgaben passen zu <b>Genial! Mathematik 4</b>, Kapitel 6 (Kreis) und 7.2 (Drehzylinder).</p>
+      <p class="tipp-hinweis">Tipp: Taschenrechner mit π-Taste verwenden und auf zwei Dezimalstellen runden. Kleine Abweichungen in der letzten Stelle sind okay. Die Lösungen haben immer den Rechenweg dabei, damit man beim Kontrollieren sieht, wo ein Fehler passiert ist.</p>
+    </div>
+    <div class="toolbar">
+      <button class="btn" id="drucken">🖨️ Alle Blätter drucken</button>
+      <label><input type="checkbox" id="mitLoesung"> Lösungen anzeigen und mitdrucken</label>
+    </div>
+    <div id="inhalt"></div>
+  </main>
+
+  <script>
+  const PI = Math.PI;
+  const z = (x, d = 2) => x.toLocaleString('de-AT', { minimumFractionDigits: d, maximumFractionDigits: d });
+  const g = x => x.toLocaleString('de-AT', { maximumFractionDigits: 4 });
+
+  // ---------- Zeilen-Bausteine (rechnen die Lösung selbst) ----------
+  const kreis = (lbl, v, e) => {
+    const r = v.r ?? v.d / 2, d = 2 * r, u = d * PI, A = r * r * PI;
+    return { lbl, geg: [v.r != null ? `${g(r)} ${e}` : '', v.d != null ? `${g(d)} ${e}` : '', '', ''],
+      los: [`${g(r)} ${e}`, `${g(d)} ${e}`, `${z(u)} ${e}`, `${z(A)} ${e}²`],
+      weg: (v.r != null ? `d = 2 · ${g(r)} = ${g(d)} ${e}` : `r = ${g(d)} : 2 = ${g(r)} ${e}`) +
+        `<span class="z">u = d · π = ${g(d)} · π ≈ ${z(u)} ${e}</span><span class="z">A = r² · π = ${g(r)}² · π = ${g(r * r)} · π ≈ ${z(A)} ${e}²</span>` };
+  };
+  const ausU = (lbl, u, e) => {
+    const d = u / PI, r = d / 2;
+    return { lbl, geg: [`${g(u)} ${e}`, '', ''], los: [`${g(u)} ${e}`, `${z(d)} ${e}`, `${z(r)} ${e}`],
+      weg: `d = u : π = ${g(u)} : π ≈ ${z(d)} ${e}<span class="z">r = d : 2 ≈ ${z(r)} ${e}</span>` };
+  };
+  const ausA = (lbl, A, e) => {
+    const q = A / PI, r = Math.sqrt(q), d = 2 * r;
+    return { lbl, geg: [`${g(A)} ${e}²`, '', ''], los: [`${g(A)} ${e}²`, `${z(r)} ${e}`, `${z(d)} ${e}`],
+      weg: `r² = A : π = ${g(A)} : π ≈ ${z(q)}<span class="z">r = √${z(q)} ≈ ${z(r)} ${e}</span><span class="z">d = 2 · r ≈ ${z(d)} ${e}</span>` };
+  };
+  const ring = (lbl, R, r, e) => {
+    const A = (R * R - r * r) * PI, u = 2 * (R + r) * PI;
+    return { lbl, geg: [`${g(R)} ${e}`, `${g(r)} ${e}`, '', ''], los: [`${g(R)} ${e}`, `${g(r)} ${e}`, `${z(A)} ${e}²`, `${z(u)} ${e}`],
+      weg: `A = (R² − r²) · π = (${g(R * R)} − ${g(r * r)}) · π = ${g(R * R - r * r)} · π ≈ ${z(A)} ${e}²` +
+        `<span class="z">u = 2 · R · π + 2 · r · π = 2 · ${g(R)} · π + 2 · ${g(r)} · π ≈ ${z(u)} ${e}</span>` };
+  };
+  const sektor = (lbl, r, a, e) => {
+    const A = r * r * PI * a / 360, b = 2 * r * PI * a / 360, u = b + 2 * r;
+    return { lbl, geg: [`${g(r)} ${e}`, `${a}°`, '', '', ''], los: [`${g(r)} ${e}`, `${a}°`, `${z(A)} ${e}²`, `${z(b)} ${e}`, `${z(u)} ${e}`],
+      weg: `A = r² · π · α : 360° = ${g(r * r)} · π · ${a} : 360 ≈ ${z(A)} ${e}²` +
+        `<span class="z">b = 2 · r · π · α : 360° = 2 · ${g(r)} · π · ${a} : 360 ≈ ${z(b)} ${e}</span>` +
+        `<span class="z">u = b + 2 · r ≈ ${z(b)} + ${g(2 * r)} = ${z(u)} ${e}</span>` };
+  };
+  const zyl = (lbl, v, h, e) => {
+    const r = v.r ?? v.d / 2, G = r * r * PI, V = G * h, M = 2 * r * PI * h, O = 2 * G + M;
+    const rd = v.r != null ? `r = ${g(r)} ${e}` : `d = ${g(v.d)} ${e}`;
+    return { lbl, geg: [rd, `${g(h)} ${e}`, '', '', ''], los: [rd, `${g(h)} ${e}`, `${z(V)} ${e}³`, `${z(M)} ${e}²`, `${z(O)} ${e}²`],
+      weg: (v.d != null ? `r = ${g(v.d)} : 2 = ${g(r)} ${e}<span class="z">` : '<span>') + `G = r² · π = ${g(r * r)} · π ≈ ${z(G)} ${e}²</span>` +
+        `<span class="z">V = G · h = ${g(r * r)} · π · ${g(h)} ≈ ${z(V)} ${e}³</span>` +
+        `<span class="z">M = 2 · r · π · h = 2 · ${g(r)} · π · ${g(h)} ≈ ${z(M)} ${e}²</span>` +
+        `<span class="z">O = 2 · G + M ≈ ${z(2 * G)} + ${z(M)} ≈ ${z(O)} ${e}²</span>` };
+  };
+
+  // ---------- kleine Skizzen ----------
+  const FIG = {
+    kreis: `<svg class="fig" viewBox="0 0 110 100"><circle cx="55" cy="50" r="40" fill="#e8ecfb" stroke="#4f6bed" stroke-width="2"/><line x1="55" y1="50" x2="95" y2="50" stroke="#1d2433" stroke-width="1.5"/><circle cx="55" cy="50" r="2.5"/><text x="70" y="45" font-size="13">r</text></svg>`,
+    ring: `<svg class="fig" viewBox="0 0 110 100"><circle cx="55" cy="50" r="42" fill="#e8ecfb" stroke="#4f6bed" stroke-width="2"/><circle cx="55" cy="50" r="22" fill="#fff" stroke="#4f6bed" stroke-width="2"/><line x1="55" y1="50" x2="97" y2="50" stroke="#1d2433"/><line x1="55" y1="50" x2="55" y2="28" stroke="#1d2433"/><text x="80" y="46" font-size="12">R</text><text x="58" y="40" font-size="12">r</text></svg>`,
+    sektor: `<svg class="fig" viewBox="0 0 110 100"><path d="M20 80 L95 80 A75 75 0 0 0 57.5 15 Z" fill="#e8ecfb" stroke="#4f6bed" stroke-width="2"/><path d="M38 80 A18 18 0 0 0 29 64.4" fill="none" stroke="#1d2433"/><text x="40" y="72" font-size="12">α</text><text x="55" y="94" font-size="12">r</text><text x="84" y="40" font-size="12">b</text></svg>`,
+    zyl: `<svg class="fig" viewBox="0 0 110 110"><ellipse cx="55" cy="90" rx="35" ry="10" fill="#e8ecfb" stroke="#4f6bed" stroke-width="2"/><rect x="20" y="20" width="70" height="70" fill="#e8ecfb" stroke="none"/><line x1="20" y1="20" x2="20" y2="90" stroke="#4f6bed" stroke-width="2"/><line x1="90" y1="20" x2="90" y2="90" stroke="#4f6bed" stroke-width="2"/><ellipse cx="55" cy="20" rx="35" ry="10" fill="#dfe5fb" stroke="#4f6bed" stroke-width="2"/><line x1="55" y1="20" x2="90" y2="20" stroke="#1d2433"/><text x="68" y="16" font-size="12">r</text><line x1="100" y1="20" x2="100" y2="90" stroke="#1d2433" stroke-dasharray="3 2"/><text x="103" y="60" font-size="12">h</text></svg>`
+  };
+
+  // ---------- die Blätter ----------
+  const BLAETTER = [
+    {
+      titel: 'Blatt 1: Kreis – Umfang und Flächeninhalt',
+      buch: 'Passt zu Schulbuch S. 134–141 und Übungsteil S. 68–71.',
+      formeln: `<b>d</b> = 2 · r &nbsp;·&nbsp; <b>u</b> = d · π = 2 · r · π &nbsp;·&nbsp; <b>A</b> = r² · π &nbsp;&nbsp; (Achtung: bei A immer den <b>Radius</b> nehmen!)`,
+      fig: 'kreis',
+      aufgaben: [
+        { text: 'Ergänze die Tabelle! Runde auf zwei Dezimalstellen.',
+          kopf: ['', 'r', 'd', 'u', 'A'],
+          zeilen: [kreis('a', { r: 4 }, 'cm'), kreis('b', { r: 7.5 }, 'cm'), kreis('c', { d: 12 }, 'm'),
+                   kreis('d', { d: 9 }, 'dm'), kreis('e', { r: 2.3 }, 'm'), kreis('f', { d: 50 }, 'mm')],
+          platz: 55 },
+        (() => { const u = 66 * PI, n = 100000 / u; return {
+          text: 'Ein Fahrradreifen hat einen Durchmesser von 66 cm.',
+          teile: ['a) Wie weit rollt das Rad bei einer Umdrehung? (in cm und in m)', 'b) Wie oft dreht sich das Rad auf einer Strecke von 1 km?'],
+          platz: 35,
+          los: [`a) u = d · π = 66 · π ≈ ${z(u)} cm ≈ ${z(u / 100)} m`,
+                `b) 1 km = 100 000 cm → 100 000 : ${z(u)} ≈ ${z(n, 1)} → etwa <b>${Math.round(n)} Umdrehungen</b>`] }; })(),
+        (() => { const A = 0.36 * PI, u = 1.2 * PI; return {
+          text: 'Ein runder Tisch hat einen Durchmesser von 1,2 m.',
+          teile: ['a) Wie groß ist die Tischplatte?', 'b) Rund um die Kante soll ein Schutzband geklebt werden. Wie lang muss es sein?'],
+          platz: 45,
+          los: [`a) r = 1,2 : 2 = 0,6 m → A = 0,6² · π = 0,36 · π ≈ ${z(A)} m²`, `b) u = d · π = 1,2 · π ≈ ${z(u)} m`] }; })(),
+        (() => { const Q = 100, K = 25 * PI, R = Q - K; return {
+          text: 'Aus einem quadratischen Stück Karton (a = 10 cm) wird ein möglichst großer Kreis ausgeschnitten.',
+          teile: ['a) Wie groß ist der Radius des Kreises?', 'b) Berechne die Fläche des Quadrats und des Kreises.', 'c) Wie viel Karton bleibt übrig? Wie viel Prozent sind das?'],
+          platz: 55,
+          los: [`a) d = a = 10 cm → r = 5 cm`, `b) A(Quadrat) = 10 · 10 = 100 cm²; A(Kreis) = 5² · π = 25 · π ≈ ${z(K)} cm²`,
+                `c) Rest = 100 − ${z(K)} ≈ ${z(R)} cm² → das sind ${z(R)} % (weil das Quadrat genau 100 cm² hat)`] }; })()
+      ]
+    },
+    {
+      titel: 'Blatt 2: Umkehraufgaben beim Kreis',
+      buch: 'Passt zu Schulbuch S. 135 und S. 139 („Formel umformen“) und Übungsteil S. 68–71.',
+      formeln: `u gegeben: <b>d</b> = u : π, &nbsp; <b>r</b> = u : (2 · π) &nbsp;·&nbsp; A gegeben: <b>r</b> = √(A : π) &nbsp;&nbsp; (erst durch π teilen, dann die Wurzel!)`,
+      fig: 'kreis',
+      aufgaben: [
+        { text: 'Der Umfang ist gegeben. Berechne Durchmesser und Radius!',
+          kopf: ['', 'u', 'd', 'r'],
+          zeilen: [ausU('a', 37.7, 'cm'), ausU('b', 50, 'm'), ausU('c', 2, 'm'), ausU('d', 125.66, 'mm')],
+          platz: 35 },
+        { text: 'Der Flächeninhalt ist gegeben. Berechne Radius und Durchmesser!',
+          kopf: ['', 'A', 'r', 'd'],
+          zeilen: [ausA('a', 78.54, 'cm'), ausA('b', 254, 'mm'), ausA('c', 200, 'm'), ausA('d', 12.57, 'dm')],
+          platz: 40 },
+        (() => { const d = 2.2 / PI; return {
+          text: 'Ein Baumstamm hat einen Umfang von 2,2 m. Wie dick ist er (Durchmesser in cm)?',
+          platz: 20,
+          los: [`d = u : π = 2,2 : π ≈ ${z(d)} m ≈ ${z(d * 100, 0)} cm`] }; })(),
+        (() => { const q = 50 / PI, r = Math.sqrt(q), u = 2 * r * PI; return {
+          text: 'Ein kreisrunder Teich hat eine Fläche von 50 m².',
+          teile: ['a) Wie groß ist sein Radius?', 'b) Rund um den Teich kommt ein Zaun. Wie lang wird der Zaun?'],
+          platz: 30,
+          los: [`a) r² = 50 : π ≈ ${z(q)} → r = √${z(q)} ≈ ${z(r)} m`, `b) u = 2 · r · π ≈ 2 · ${z(r)} · π ≈ ${z(u)} m`] }; })(),
+        (() => { const r = 40 / (2 * PI), A = r * r * PI; return {
+          text: 'Ein Quadrat und ein Kreis haben beide einen Umfang von 40 cm. Welche Figur hat die größere Fläche?',
+          platz: 30,
+          los: [`Quadrat: a = 40 : 4 = 10 cm → A = 10 · 10 = 100 cm²`,
+                `Kreis: r = 40 : (2 · π) ≈ ${z(r)} cm → A = r² · π ≈ ${z(A)} cm²`,
+                `→ Der <b>Kreis</b> hat bei gleichem Umfang die größere Fläche.`] }; })()
+      ]
+    },
+    {
+      titel: 'Blatt 3: Kreisring und Kreissektor',
+      buch: 'Passt zu Schulbuch S. 132 (Begriffe) und S. 142–143 und Übungsteil S. 72–75.',
+      formeln: `Kreisring: <b>A</b> = (R² − r²) · π &nbsp;·&nbsp; Kreissektor: <b>A</b> = r² · π · α : 360°, &nbsp; <b>b</b> = 2 · r · π · α : 360°, &nbsp; <b>u</b> = b + 2 · r`,
+      fig: 'ring',
+      aufgaben: [
+        { text: 'Berechne den Flächeninhalt A des Kreisrings und den Umfang u (beide Kreislinien zusammen)! R ist der große, r der kleine Radius.',
+          kopf: ['', 'R', 'r', 'A', 'u'],
+          zeilen: [ring('a', 8, 5, 'cm'), ring('b', 12, 9, 'm'), ring('c', 2.5, 1.5, 'dm')],
+          platz: 35 },
+        (() => { const A = (36 - 0.75 * 0.75) * PI; return {
+          text: 'Eine CD hat außen einen Durchmesser von 12 cm. Das Loch in der Mitte hat einen Durchmesser von 1,5 cm. Wie groß ist die Fläche der CD?',
+          platz: 22,
+          los: [`R = 12 : 2 = 6 cm, r = 1,5 : 2 = 0,75 cm`, `A = (6² − 0,75²) · π = (36 − 0,5625) · π ≈ ${z(A)} cm²`] }; })(),
+        (() => { const A = (225 - 64) * PI, u = 30 * PI; return {
+          text: 'Ein Kreisverkehr hat in der Mitte eine runde Grasinsel mit 16 m Durchmesser. Die Fahrbahn rundherum ist 7 m breit.',
+          teile: ['a) Wie groß ist die Fläche der Fahrbahn?', 'b) Wie lang ist der äußere Rand der Fahrbahn?'],
+          platz: 30,
+          los: [`r = 16 : 2 = 8 m, R = 8 + 7 = 15 m`, `a) A = (15² − 8²) · π = (225 − 64) · π = 161 · π ≈ ${z(A)} m²`, `b) u = 2 · 15 · π ≈ ${z(u)} m`] }; })(),
+        { text: 'Kreissektor: Berechne Flächeninhalt A, Bogenlänge b und Umfang u!', fig: 'sektor',
+          kopf: ['', 'r', 'α', 'A', 'b', 'u'],
+          zeilen: [sektor('a', 6, 90, 'cm'), sektor('b', 10, 45, 'cm'), sektor('c', 4, 120, 'm'), sektor('d', 5, 180, 'dm')],
+          platz: 40 },
+        (() => { const A = 256 * PI / 8, b = 32 * PI / 8; return {
+          text: 'Eine Pizza (d = 32 cm) wird in 8 gleich große Stücke geschnitten.',
+          teile: ['a) Wie groß ist der Winkel α eines Stücks?', 'b) Wie groß ist die Fläche eines Stücks?', 'c) Wie lang ist der Rand (Bogen) eines Stücks?'],
+          platz: 30,
+          los: [`a) α = 360° : 8 = 45°`, `b) r = 16 cm → A = 16² · π · 45 : 360 = 256 · π : 8 ≈ ${z(A)} cm²`, `c) b = 2 · 16 · π · 45 : 360 = 32 · π : 8 ≈ ${z(b)} cm`] }; })(),
+        (() => { const b = 24 * PI / 3; return {
+          text: 'Der Minutenzeiger einer Uhr ist 12 cm lang. Welchen Weg legt seine Spitze in 20 Minuten zurück?',
+          platz: 22,
+          los: [`In 60 min: 360°, in 20 min: 360° : 3 = 120°`, `b = 2 · 12 · π · 120 : 360 = 24 · π : 3 ≈ ${z(b)} cm`] }; })()
+      ]
+    },
+    {
+      titel: 'Blatt 4: Der Zylinder',
+      buch: 'Passt zu Schulbuch S. 160–167 und Übungsteil S. 78–81.',
+      formeln: `<b>G</b> = r² · π &nbsp;·&nbsp; <b>V</b> = G · h = r² · π · h &nbsp;·&nbsp; <b>M</b> = 2 · r · π · h &nbsp;·&nbsp; <b>O</b> = 2 · G + M &nbsp;&nbsp; 1 l = 1 dm³ = 1000 cm³`,
+      fig: 'zyl',
+      aufgaben: [
+        { text: 'Berechne Volumen V, Mantel M und Oberfläche O!',
+          kopf: ['', 'r bzw. d', 'h', 'V', 'M', 'O'],
+          zeilen: [zyl('a', { r: 5 }, 10, 'cm'), zyl('b', { r: 3 }, 8, 'dm'), zyl('c', { d: 12 }, 4, 'cm'), zyl('d', { r: 1.5 }, 2, 'm')],
+          platz: 50 },
+        (() => { const V = 16 * PI * 11, M = 8 * PI * 11; return {
+          text: 'Eine Konservendose hat einen Radius von 4 cm und ist 11 cm hoch.',
+          teile: ['a) Wie viel passt hinein? (in cm³ und in ml)', 'b) Rundherum klebt ein Etikett. Wie groß ist es?'],
+          platz: 30,
+          los: [`a) V = 4² · π · 11 = 176 · π ≈ ${z(V)} cm³ ≈ ${z(V, 0)} ml`, `b) Das Etikett ist der Mantel: M = 2 · 4 · π · 11 = 88 · π ≈ ${z(M)} cm²`] }; })(),
+        (() => { const V = 900 * PI * 90; return {
+          text: 'Eine Regentonne hat einen Durchmesser von 60 cm und ist 90 cm hoch. Wie viele Liter Wasser passen hinein?',
+          platz: 22,
+          los: [`r = 30 cm → V = 30² · π · 90 = 81 000 · π ≈ ${z(V, 0)} cm³`, `1 l = 1000 cm³ → ${z(V, 0)} : 1000 ≈ <b>${z(V / 1000)} l</b> (also etwa ${Math.round(V / 1000)} Liter)`] }; })(),
+        (() => { const h1 = 1000 / (25 * PI), q = 500 / (10 * PI), r2 = Math.sqrt(q), h3 = 300 / (8 * PI), h4 = 2000 / (36 * PI); return {
+          text: 'Umkehraufgaben: Berechne die fehlende Größe!',
+          teile: ['a) V = 1000 cm³, r = 5 cm → h = ?', 'b) V = 500 cm³, h = 10 cm → r = ?', 'c) M = 300 cm², r = 4 cm → h = ?', 'd) Ein Krug mit r = 6 cm soll 2 Liter fassen. Wie hoch muss er mindestens sein?'],
+          platz: 45,
+          los: [`a) h = V : (r² · π) = 1000 : (25 · π) ≈ ${z(h1)} cm`,
+                `b) r² = V : (π · h) = 500 : (10 · π) ≈ ${z(q)} → r = √${z(q)} ≈ ${z(r2)} cm`,
+                `c) h = M : (2 · r · π) = 300 : (8 · π) ≈ ${z(h3)} cm`,
+                `d) 2 l = 2000 cm³ → h = 2000 : (36 · π) ≈ ${z(h4)} cm`] }; })(),
+        (() => { const M = 0.8 * PI * 4, V = 0.16 * PI * 4; return {
+          text: 'Eine runde Betonsäule ist 4 m hoch und hat einen Durchmesser von 0,8 m.',
+          teile: ['a) Die Säule wird rundherum gestrichen (nicht oben und unten). Wie viel m² sind das?', 'b) Wie viel m³ Beton stecken in der Säule?'],
+          platz: 28,
+          los: [`r = 0,4 m`, `a) M = 2 · 0,4 · π · 4 = 3,2 · π ≈ ${z(M)} m²`, `b) V = 0,4² · π · 4 = 0,64 · π ≈ ${z(V)} m³`] }; })(),
+        { text: 'Zum Nachdenken: Wie ändert sich das Volumen eines Zylinders, wenn …',
+          teile: ['a) … die Höhe doppelt so groß wird (Radius bleibt gleich)?', 'b) … der Radius doppelt so groß wird (Höhe bleibt gleich)?'],
+          platz: 15,
+          los: [`a) Das Volumen wird <b>doppelt</b> so groß (h kommt einmal vor).`, `b) Das Volumen wird <b>4-mal</b> so groß, weil r im Quadrat steht: (2 · r)² = 4 · r².`] }
+      ]
+    },
+    {
+      titel: 'Blatt 5: Probetest (alles gemischt)',
+      buch: 'Wie bei der Lernzielkontrolle: Zeit stoppen (ca. 40 Minuten) und erst danach mit den Lösungen vergleichen.',
+      formeln: `Kreis: u = 2 · r · π, A = r² · π &nbsp;·&nbsp; Ring: A = (R² − r²) · π &nbsp;·&nbsp; Sektor: A = r² · π · α : 360° &nbsp;·&nbsp; Zylinder: V = r² · π · h, O = 2 · r² · π + 2 · r · π · h`,
+      aufgaben: [
+        (() => { const u = 18 * PI, A = 81 * PI; return { text: 'Ein Kreis hat den Radius r = 9 cm. Berechne Umfang und Flächeninhalt!', platz: 17,
+          los: [`u = 2 · 9 · π = 18 · π ≈ ${z(u)} cm`, `A = 9² · π = 81 · π ≈ ${z(A)} cm²`] }; })(),
+        (() => { const r = 94.25 / (2 * PI); return { text: 'Ein Kreis hat den Umfang u = 94,25 cm. Wie groß sind Radius und Durchmesser?', platz: 15,
+          los: [`r = u : (2 · π) = 94,25 : (2 · π) ≈ ${z(r)} cm`, `d = 2 · r ≈ ${z(2 * r)} cm`] }; })(),
+        (() => { const q = 113.1 / PI, r = Math.sqrt(q); return { text: 'Ein Kreis hat den Flächeninhalt A = 113,1 m². Wie groß ist der Durchmesser?', platz: 15,
+          los: [`r² = 113,1 : π ≈ ${z(q)} → r = √${z(q)} ≈ ${z(r)} m`, `d = 2 · r ≈ ${z(2 * r)} m`] }; })(),
+        (() => { const A = 20 * PI; return { text: 'Ein Kreisring hat den äußeren Radius R = 6 cm und den inneren Radius r = 4 cm. Berechne seinen Flächeninhalt!', platz: 13,
+          los: [`A = (6² − 4²) · π = (36 − 16) · π = 20 · π ≈ ${z(A)} cm²`] }; })(),
+        (() => { const A = 81 * PI / 6, b = 18 * PI / 6; return { text: 'Ein Kreissektor hat r = 9 cm und α = 60°. Berechne Flächeninhalt und Bogenlänge!', platz: 15,
+          los: [`A = 9² · π · 60 : 360 = 81 · π : 6 ≈ ${z(A)} cm²`, `b = 2 · 9 · π · 60 : 360 = 18 · π : 6 ≈ ${z(b)} cm`] }; })(),
+        (() => { const V = 49 * PI * 15, M = 14 * PI * 15, G2 = 98 * PI; return { text: 'Ein Zylinder hat r = 7 cm und h = 15 cm. Berechne Volumen, Mantel und Oberfläche!', platz: 22,
+          los: [`V = 7² · π · 15 = 735 · π ≈ ${z(V)} cm³`, `M = 2 · 7 · π · 15 = 210 · π ≈ ${z(M)} cm²`, `O = 2 · 7² · π + M = ${z(G2)} + ${z(M)} ≈ ${z(G2 + M)} cm²`] }; })(),
+        (() => { const h = 400 / (16 * PI); return { text: 'In ein zylindrisches Glas (d = 8 cm) werden 0,4 Liter Saft gefüllt. Wie hoch steht der Saft?', platz: 17,
+          los: [`0,4 l = 400 cm³, r = 4 cm`, `h = V : (r² · π) = 400 : (16 · π) ≈ ${z(h)} cm`] }; })(),
+        (() => { const A = 25 * PI * 270 / 360; return { text: 'Ein Rasensprenger spritzt 5 m weit, dreht sich aber nur um 270°. Wie groß ist die Fläche, die nass wird?', platz: 15,
+          los: [`A = 5² · π · 270 : 360 = 25 · π · 0,75 ≈ ${z(A)} m²`] }; })()
+      ]
+    }
+  ];
+
+  // ---------- Ausgabe ----------
+  const kopf = n => `<div class="kopfzeile"><span>Kreis und Zylinder · Blatt ${n}</span><span>Name: ____________________</span><span>Datum: __________</span></div>`;
+  const tab = (a, loesung) => `<table class="rt"><tr>${a.kopf.map(k => `<th>${k}</th>`).join('')}</tr>` +
+    a.zeilen.map(z => `<tr><td><b>${z.lbl})</b></td>${(loesung ? z.los : z.geg).map((c, i) =>
+      `<td class="${z.geg[i] ? 'g' : loesung ? 'l' : ''}">${c}</td>`).join('')}</tr>`).join('') + '</table>';
+
+  let html = '';
+  BLAETTER.forEach((b, i) => {
+    const n = i + 1;
+    html += `<section class="blatt" data-n="${n}"><button class="btn knopf-blatt" data-n="${n}">🖨️ Nur Blatt ${n} drucken</button>${kopf(n)}
+      ${b.fig ? FIG[b.fig] : ''}<h2>${b.titel}</h2><p class="buch">${b.buch}</p><div class="formeln">${b.formeln}</div>` +
+      b.aufgaben.map((a, k) => `<div class="aufgabe">${a.fig ? FIG[a.fig] : ''}<p><span class="nr">${k + 1}</span>${a.text}</p>` +
+        (a.teile ? `<ul class="teile">${a.teile.map(t => `<li>${t}</li>`).join('')}</ul>` : '') +
+        (a.kopf ? tab(a, false) : '') + `<div class="platz" style="height:${a.platz}mm"></div></div>`).join('') + '</section>';
+  });
+  html += BLAETTER.map((b, i) => `<section class="loes" data-n="${i + 1}"><div class="kopfzeile"><span>Kreis und Zylinder · Lösungen</span></div><h2>Lösungen zu ${b.titel}</h2><ol>` +
+    b.aufgaben.map(a => `<li>` + (a.kopf ? tab(a, true) + a.zeilen.map(z => `<div><b>${z.lbl})</b> ${z.weg}</div>`).join('') : (a.los || []).map(l => `<div>${l}</div>`).join('')) + '</li>').join('') +
+    '</ol></section>').join('');
+  document.getElementById('inhalt').innerHTML = html;
+
+  const chk = document.getElementById('mitLoesung');
+  if (new URLSearchParams(location.search).has('loesungen')) { chk.checked = true; document.body.classList.remove('ohne-loesung'); }
+  chk.addEventListener('change', () => document.body.classList.toggle('ohne-loesung', !chk.checked));
+  document.getElementById('drucken').addEventListener('click', () => window.print());
+  document.querySelectorAll('.knopf-blatt').forEach(btn => btn.addEventListener('click', () => {
+    document.body.classList.add('nur');
+    document.querySelectorAll(`[data-n="${btn.dataset.n}"]`).forEach(el => el.classList.add('aktiv'));
+    window.print();
+  }));
+  window.addEventListener('afterprint', () => {
+    document.body.classList.remove('nur');
+    document.querySelectorAll('.aktiv').forEach(el => el.classList.remove('aktiv'));
+  });
+  </script>
+</body>
+</html>
