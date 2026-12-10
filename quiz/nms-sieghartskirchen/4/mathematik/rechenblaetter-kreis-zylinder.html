@@ -63,7 +63,7 @@
   <main class="wide">
     <h1>Rechenblätter: Kreis und Zylinder</h1>
     <div class="intro">
-      <p class="muted">Zum Ausdrucken für die Lernzielkontrolle am 11. Dezember: 5 Blätter, jedes mit Formeln und Karo-Platz zum Rechnen. Die Aufgaben passen zu <b>Genial! Mathematik 4</b>, Kapitel 6 (Kreis) und 7.2 (Drehzylinder).</p>
+      <p class="muted">Zum Ausdrucken für die Lernzielkontrolle am 11. Dezember: 6 Blätter, jedes mit Formeln und Karo-Platz zum Rechnen. Die Aufgaben passen zu <b>Genial! Mathematik 4</b>, Kapitel 6 (Kreis) und 7.2 (Drehzylinder).</p>
       <p class="tipp-hinweis">Tipp: Taschenrechner mit π-Taste verwenden und auf zwei Dezimalstellen runden. Kleine Abweichungen in der letzten Stelle sind okay. Die Lösungen haben immer den Rechenweg dabei, damit man beim Kontrollieren sieht, wo ein Fehler passiert ist.</p>
     </div>
     <div class="toolbar">
@@ -283,6 +283,68 @@
           los: [`0,4 l = 400 cm³, r = 4 cm`, `h = V : (r² · π) = 400 : (16 · π) ≈ ${z(h)} cm`] }; })(),
         (() => { const A = 25 * PI * 270 / 360; return { text: 'Ein Rasensprenger spritzt 5 m weit, dreht sich aber nur um 270°. Wie groß ist die Fläche, die nass wird?', platz: 15,
           los: [`A = 5² · π · 270 : 360 = 25 · π · 0,75 ≈ ${z(A)} m²`] }; })()
+      ]
+    },
+    {
+      titel: 'Blatt 6: Kreissektor wie im Heft (mit Umkehraufgaben)',
+      buch: 'Schreibweise wie im Schulübungsheft (Eintrag „Kreissektor“). Immer zuerst die Formel hinschreiben, dann umformen, π erst am Schluss mit der π-Taste.',
+      formeln: `<b>b</b> = r · π · α : 180 &nbsp;·&nbsp; <b>A</b> = r · b : 2 &nbsp;·&nbsp; <b>u</b> = 2 · r + b<br>umgeformt: &nbsp;<b>r</b> = b · 180 : (π · α) &nbsp;·&nbsp; <b>α</b> = b · 180 : (r · π) &nbsp;·&nbsp; <b>b</b> = 2 · A : r &nbsp;·&nbsp; <b>r</b> = 2 · A : b &nbsp;·&nbsp; <b>b</b> = u − 2 · r`,
+      fig: 'sektor',
+      aufgaben: [
+        { text: 'Berechne Bogenlänge b, Fläche A und Umfang u!',
+          kopf: ['', 'r', 'α', 'b', 'A', 'u'],
+          zeilen: [[6, 60, 'cm'], [15, 150, 'mm'], [2.4, 210, 'm']].map(([r, a, e], i) => {
+            const b = r * PI * a / 180, A = r * b / 2, u = 2 * r + b, l = 'abc'[i];
+            return { lbl: l, geg: [`${g(r)} ${e}`, `${a}°`, '', '', ''], los: [`${g(r)} ${e}`, `${a}°`, `${z(b)} ${e}`, `${z(A)} ${e}²`, `${z(u)} ${e}`],
+              weg: `b = ${g(r)} · π · ${a} : 180 ≈ ${z(b)} ${e}<span class="z">A = r · b : 2 = ${g(r)} · ${z(b)} : 2 ≈ ${z(A)} ${e}²</span><span class="z">u = 2 · ${g(r)} + ${z(b)} ≈ ${z(u)} ${e}</span>` }; }),
+          platz: 34 },
+        (() => { const r1 = 10 * 180 / (PI * 72), r2 = 6.5 * 180 / (PI * 135); return {
+          text: 'Gesucht ist der Radius r. Berechne danach auch A und u!',
+          teile: ['a) b = 10 cm, α = 72°', 'b) b = 6,5 m, α = 135°'],
+          platz: 34,
+          los: [`a) b = r · π · α : 180 &nbsp;| · 180 &nbsp;| : (π · α) → r = b · 180 : (π · α) = 10 · 180 : (π · 72) ≈ ${z(r1)} cm`,
+                `<span class="z">A = r · b : 2 ≈ ${z(r1)} · 10 : 2 ≈ ${z(r1 * 5)} cm²; &nbsp;u = 2 · r + b ≈ ${z(2 * r1 + 10)} cm</span>`,
+                `b) r = 6,5 · 180 : (π · 135) ≈ ${z(r2)} m`,
+                `<span class="z">A = r · b : 2 ≈ ${z(r2 * 6.5 / 2)} m²; &nbsp;u = 2 · r + b ≈ ${z(2 * r2 + 6.5)} m</span>`] }; })(),
+        (() => { const a1 = 12 * 180 / (8 * PI), a2 = 100 * 180 / (45 * PI); return {
+          text: 'Gesucht ist der Winkel α. Runde auf zwei Dezimalstellen!',
+          teile: ['a) r = 8 cm, b = 12 cm', 'b) r = 45 mm, b = 100 mm'],
+          platz: 24,
+          los: [`a) α = b · 180 : (r · π) = 12 · 180 : (8 · π) = 2160 : (8 · π) ≈ ${z(a1)}°`,
+                `b) α = 100 · 180 : (45 · π) = 18 000 : (45 · π) ≈ ${z(a2)}°`] }; })(),
+        (() => { const a = 7 * 180 / (5 * PI); return {
+          text: 'Ein Kreissektor hat r = 5 cm und den Umfang u = 17 cm. Berechne b, α und A!',
+          platz: 24,
+          los: [`u = 2 · r + b → b = u − 2 · r = 17 − 10 = 7 cm`, `α = 7 · 180 : (5 · π) ≈ ${z(a)}°`, `A = r · b : 2 = 5 · 7 : 2 = 17,5 cm²`] }; })(),
+        (() => { const a1 = 8 * 180 / (6 * PI), a2 = 12 * 180 / (5 * PI); return {
+          text: 'Die Fläche ist gegeben. Berechne die fehlende Größe, dann α und u!',
+          teile: ['a) A = 24 cm², b = 8 cm → r = ?', 'b) A = 30 m², r = 5 m → b = ?'],
+          platz: 32,
+          los: [`a) A = r · b : 2 &nbsp;| · 2 &nbsp;| : b → r = 2 · A : b = 48 : 8 = 6 cm`,
+                `<span class="z">α = 8 · 180 : (6 · π) ≈ ${z(a1)}°; &nbsp;u = 2 · 6 + 8 = 20 cm</span>`,
+                `b) b = 2 · A : r = 60 : 5 = 12 m`,
+                `<span class="z">α = 12 · 180 : (5 · π) ≈ ${z(a2)}°; &nbsp;u = 2 · 5 + 12 = 22 m</span>`] }; })(),
+        (() => { const b1 = 9 * PI * 150 / 180, A1 = 9 * b1 / 2, b2 = 6 * PI * 120 / 180; return {
+          text: 'Uhrzeiger: In 60 Minuten dreht sich der Minutenzeiger um 360°, also 6° pro Minute. Der Stundenzeiger dreht sich 30° pro Stunde.',
+          teile: ['a) Der Minutenzeiger ist 9 cm lang. Welchen Weg legt seine Spitze von 8:10 bis 8:35 zurück? Welche Fläche überstreicht er dabei?',
+                  'b) Der Stundenzeiger ist 6 cm lang. Welchen Weg legt seine Spitze von 12 Uhr bis 16 Uhr zurück?'],
+          platz: 32,
+          los: [`a) 25 Minuten · 6° = 150° → b = 9 · π · 150 : 180 ≈ ${z(b1)} cm`,
+                `<span class="z">A = r · b : 2 ≈ 9 · ${z(b1)} : 2 ≈ ${z(A1)} cm²</span>`,
+                `b) 4 Stunden · 30° = 120° → b = 6 · π · 120 : 180 ≈ ${z(b2)} cm`] }; })(),
+        (() => { const r1 = 2 / (2 * PI), r2 = 10 / (2 * PI); return {
+          text: 'Falle: Radius aus dem Umfang. Berechne r!',
+          teile: ['a) u = 2 m', 'b) u = 10 cm'],
+          platz: 18,
+          los: [`a) r = u : (2 · π) = 2 : (2 · π) = 1 : π ≈ ${z(r1)} m &nbsp;(nicht π! Die 2 kürzt sich weg, aber π bleibt unter dem Bruchstrich)`,
+                `b) r = 10 : (2 · π) = 5 : π ≈ ${z(r2)} cm`] }; })(),
+        (() => { const A = 100 * (4 - PI); return {
+          text: 'Falle: Formel mit x. Aus einem Quadrat mit der Seite 2x wird ein Kreis mit dem Radius x ausgeschnitten.',
+          teile: ['a) Stelle eine Formel für die Restfläche auf und hebe x² heraus.', 'b) Darf man 4x² − x² · π zu 3x² · π zusammenfassen? Begründe!', 'c) Berechne die Restfläche für x = 10 cm. Rechne mit der π-Taste und runde erst am Schluss!'],
+          platz: 26,
+          los: [`a) A = (2x)² − x² · π = 4x² − x² · π = x² · (4 − π)`,
+                `b) Nein! 4x² und x² · π sind verschiedene Glieder, man kann sie nicht zusammenfassen. Nur x² darf man herausheben.`,
+                `c) A = 10² · (4 − π) = 100 · 0,858… ≈ ${z(A)} cm² &nbsp;(mit 4 − π ≈ 0,9 gerundet käme 90 cm² heraus – falsch!)`] }; })()
       ]
     }
   ];
