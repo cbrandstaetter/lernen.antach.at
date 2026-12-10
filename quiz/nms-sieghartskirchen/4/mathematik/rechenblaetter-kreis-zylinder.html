@@ -27,9 +27,12 @@
     table.rt th { background: #e8ecfb; }
     table.rt td.g { font-weight: 600; }
     table.rt td.l { color: #1a7f37; }
+    table.rt.aussagen td:nth-child(2) { text-align: left; font-weight: 400; }
+    table.rt.aussagen td:nth-child(3), table.rt.aussagen td:nth-child(4) { min-width: 3.5em; font-weight: 700; }
     .platz { margin: 6px 0 4px 2.2em; border: 1px solid #b9c2d8; border-radius: 4px;
       background-image: linear-gradient(#dfe4f0 1px, transparent 1px), linear-gradient(90deg, #dfe4f0 1px, transparent 1px);
       background-size: 5mm 5mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .aufgabe .platz { clear: both; }
     .knopf-blatt { float: right; font-size: .85rem; padding: 4px 10px; }
     .loes ol { padding-left: 1.4em; }
     .loes li { margin: 5px 0; }
@@ -63,7 +66,7 @@
   <main class="wide">
     <h1>Rechenblätter: Kreis und Zylinder</h1>
     <div class="intro">
-      <p class="muted">Zum Ausdrucken für die Lernzielkontrolle am 11. Dezember: 6 Blätter, jedes mit Formeln und Karo-Platz zum Rechnen. Die Aufgaben passen zu <b>Genial! Mathematik 4</b>, Kapitel 6 (Kreis) und 7.2 (Drehzylinder).</p>
+      <p class="muted">Zum Ausdrucken für die Lernzielkontrolle am 11. Dezember: 7 Blätter, jedes mit Formeln und Karo-Platz zum Rechnen. Die Aufgaben passen zu <b>Genial! Mathematik 4</b>, Kapitel 6 (Kreis) und 7.2 (Drehzylinder).</p>
       <p class="tipp-hinweis">Tipp: Taschenrechner mit π-Taste verwenden und auf zwei Dezimalstellen runden. Kleine Abweichungen in der letzten Stelle sind okay. Die Lösungen haben immer den Rechenweg dabei, damit man beim Kontrollieren sieht, wo ein Fehler passiert ist.</p>
     </div>
     <div class="toolbar">
@@ -346,12 +349,100 @@
                 `b) Nein! 4x² und x² · π sind verschiedene Glieder, man kann sie nicht zusammenfassen. Nur x² darf man herausheben.`,
                 `c) A = 10² · (4 − π) = 100 · 0,858… ≈ ${z(A)} cm² &nbsp;(mit 4 − π ≈ 0,9 gerundet käme 90 cm² heraus – falsch!)`] }; })()
       ]
+    },
+    {
+      titel: 'Blatt 7: Aufgaben wie im Heft (Figuren, Formeln mit x, Vergleiche, Begriffe)',
+      buch: 'Passt zu Schulbuch S. 131–141 (Nr. 428, 429, 448–455) und Übungsteil S. 69 und 71. Eigene Zahlen, gleiche Aufgabenarten.',
+      formeln: `<b>u</b> = d · π = 2 · r · π &nbsp;·&nbsp; <b>A</b> = r² · π &nbsp;·&nbsp; Halbkreis: A = r² · π : 2 &nbsp;·&nbsp; Viertelkreis: A = r² · π : 4 &nbsp;·&nbsp; 1 m/s = 3,6 km/h<br>Bei Formeln mit x: erst die Formel aufstellen, x² herausheben, dann einsetzen – π erst am Schluss!`,
+      aufgaben: [
+        (() => { const A = 25 * (16 - PI); return {
+          fig: 'ecken',
+          text: 'Aus einem Quadrat mit der Seite 4x wird an jeder Ecke ein Viertelkreis mit dem Radius x ausgeschnitten.',
+          teile: ['a) Stelle eine Formel für die Restfläche auf und hebe x² heraus.', 'b) Berechne die Restfläche für x = 5 cm!'],
+          platz: 30,
+          los: [`a) 4 Viertelkreise sind zusammen 1 ganzer Kreis: A = (4x)² − x² · π = 16x² − x² · π = <b>x² · (16 − π)</b>`,
+                `b) A = 5² · (16 − π) = 25 · (16 − π) ≈ ${z(A)} cm²`] }; })(),
+        (() => { const A = 9 * (8 + PI), u = 3 * (8 + 2 * PI); return {
+          fig: 'stadion',
+          text: 'Die Figur besteht aus einem Rechteck (Länge 4x, Breite 2x) und zwei Halbkreisen an den kurzen Seiten.',
+          teile: ['a) Stelle Formeln für Fläche A und Umfang u auf.', 'b) Berechne A und u für x = 3 cm!'],
+          platz: 32,
+          los: [`a) Die zwei Halbkreise (r = x) sind zusammen 1 Kreis: A = 4x · 2x + x² · π = 8x² + x² · π = <b>x² · (8 + π)</b>`,
+                `<span class="z">u = 2 · 4x + 2 · x · π = <b>x · (8 + 2π)</b> &nbsp;(die Breite 2x gehört nicht zum Umfang!)</span>`,
+                `b) A = 9 · (8 + π) ≈ ${z(A)} cm²; &nbsp;u = 3 · (8 + 2π) ≈ ${z(u)} cm`] }; })(),
+        (() => { const r = 230 / (2 * PI), A = 85 * 2 * r + r * r * PI; return {
+          text: 'Eine Laufbahn ist innen 400 m lang. Sie besteht aus zwei geraden Stücken mit je 85 m und zwei Halbkreisen.',
+          teile: ['a) Wie groß ist der Radius der Halbkreise? Runde auf eine Dezimalstelle!', 'b) Wie groß ist die Rasenfläche innerhalb der Laufbahn?'],
+          platz: 32,
+          los: [`a) Für die Kurven bleiben 400 − 2 · 85 = 230 m. Zwei Halbkreise = 1 ganzer Kreis: r = 230 : (2 · π) ≈ ${z(r, 1)} m`,
+                `b) Rechteck: 85 · 2r ≈ 85 · ${z(2 * r)} ≈ ${z(85 * 2 * r)} m²; Kreis: r² · π ≈ ${z(r * r * PI)} m² → zusammen ≈ ${z(A, 0)} m²`] }; })(),
+        (() => { const h1 = 6.25 * PI / 2, h2 = 36 * PI / 2, h3 = 42.25 * PI / 2; return {
+          fig: 'moend',
+          text: 'Möndchen: Ein rechtwinkeliges Dreieck hat die Katheten a = 5 cm und b = 12 cm und die Hypotenuse c = 13 cm. Über a und b werden Halbkreise nach außen gezeichnet, über c ein Halbkreis, der durch C geht.',
+          teile: ['a) Berechne die Fläche des Dreiecks.', 'b) Berechne die Flächen der drei Halbkreise.', 'c) Berechne die Fläche der beiden Möndchen zusammen. Was fällt dir auf?'],
+          platz: 36,
+          los: [`a) A(Dreieck) = a · b : 2 = 5 · 12 : 2 = 30 cm²`,
+                `b) Halbkreis über a: r = 2,5 → 2,5² · π : 2 ≈ ${z(h1)} cm²; über b: r = 6 → 6² · π : 2 ≈ ${z(h2)} cm²; über c: r = 6,5 → 6,5² · π : 2 ≈ ${z(h3)} cm²`,
+                `c) Möndchen = Halbkreis a + Halbkreis b + Dreieck − Halbkreis c ≈ ${z(h1)} + ${z(h2)} + 30 − ${z(h3)} = <b>${z(h1 + h2 + 30 - h3)} cm²</b>`,
+                `<span class="z">Die Möndchen sind genau so groß wie das Dreieck! (Die Halbkreise über a und b sind zusammen so groß wie der über c – wie beim Pythagoras.)</span>`] }; })(),
+        (() => { const A6 = 36 * PI, a = Math.sqrt(A6), r = Math.sqrt(100 / PI); return {
+          text: 'Vergleiche und Verhältnisse:',
+          teile: ['a) Ein Kreis hat r = 3 cm, ein zweiter r = 9 cm. In welchem Verhältnis stehen die Umfänge, in welchem die Flächen?',
+                  'b) Wie muss sich der Radius ändern, damit die Fläche 16-mal so groß wird?',
+                  'c) Ein Quadrat soll gleich groß sein wie ein Kreis mit r = 6 cm. Wie lang ist die Seite?',
+                  'd) Ein Kreis soll gleich groß sein wie ein Quadrat mit a = 10 cm. Wie groß ist sein Radius?'],
+          platz: 38,
+          los: [`a) Der Radius ist 3-mal so groß → u₁ : u₂ = 1 : 3, aber A₁ : A₂ = 1 : 9 (3² = 9). Probe: 9π : 81π = 1 : 9`,
+                `b) 16 = 4² → der Radius muss 4-mal so groß werden.`,
+                `c) A(Kreis) = 6² · π ≈ ${z(A6)} cm² → a = √${z(A6)} ≈ ${z(a)} cm`,
+                `d) A = 100 cm² → r = √(100 : π) ≈ ${z(r)} cm`] }; })(),
+        (() => { const u = 8 * PI, w = 12 * u, ms = w / 60, kmh = ms * 3.6, ur = 0.6 * PI, n = 1500 / ur; return {
+          text: 'Geschwindigkeit:',
+          teile: ['a) Ein Karussell hat einen Radius von 4 m und macht 12 Umdrehungen pro Minute. Wie schnell (in m/s und km/h) fährt ein Sitz am Rand?',
+                  'b) Ein Autoreifen hat d = 60 cm. Wie oft dreht er sich pro Minute, wenn das Auto 90 km/h fährt? (90 km/h = 1500 m pro Minute)'],
+          platz: 34,
+          los: [`a) u = 2 · 4 · π ≈ ${z(u)} m pro Umdrehung → 12 · ${z(u)} ≈ ${z(w)} m pro Minute`,
+                `<span class="z">${z(w)} : 60 ≈ ${z(ms)} m/s → · 3,6 ≈ ${z(kmh)} km/h</span>`,
+                `b) u = 0,6 · π ≈ ${z(ur)} m → 1500 : ${z(ur)} ≈ ${z(n, 1)} → etwa ${Math.round(n)} Umdrehungen pro Minute`] }; })(),
+        (() => { const b = 2 * 12 * PI + 30, dmax = 35 / PI, z1 = 14 * PI; return {
+          text: 'Geht sich das aus? (Achte auf „mindestens“ und „höchstens“ beim Runden!)',
+          teile: ['a) Eine runde Dose (d = 12 cm) soll zweimal mit einem Geschenkband umwickelt werden, dazu kommen 30 cm für die Masche. Reicht ein Band mit 1 m Länge?',
+                  'b) Wie groß darf der Durchmesser der Dose höchstens sein, damit 1 m reicht?',
+                  'c) Um ein rundes Beet mit r = 7 m soll ein Zaun. Zaun gibt es nur in ganzen Metern. Wie viele Meter muss man mindestens kaufen?'],
+          platz: 34,
+          los: [`a) 2 · 12 · π + 30 ≈ ${z(b)} cm > 100 cm → <b>Nein</b>, es fehlen ca. ${z(b - 100, 1)} cm.`,
+                `b) Für das Wickeln bleiben 100 − 30 = 70 cm, das sind 2 Umfänge → u = 35 cm → d = 35 : π ≈ ${z(dmax)} cm (höchstens, also abrunden: 11,1 cm)`,
+                `c) u = 2 · 7 · π ≈ ${z(z1)} m → <b>44 m</b> kaufen (aufrunden, sonst ist der Zaun zu kurz)`] }; })(),
+        { text: 'Begriffe am Kreis: Kreuze an, ob die Aussage richtig oder falsch ist!',
+          kopf: ['', 'Aussage', 'richtig', 'falsch'],
+          zeilen: [
+            ['Eine Tangente berührt den Kreis in genau einem Punkt.', true, ''],
+            ['Tangente und Radius zum Berührungspunkt bilden einen rechten Winkel.', true, ''],
+            ['Eine Passante schneidet den Kreis in zwei Punkten.', false, 'Eine Passante hat keinen Punkt mit dem Kreis gemeinsam.'],
+            ['Eine Sekante schneidet den Kreis in zwei Punkten.', true, ''],
+            ['Der Durchmesser ist die längste Sehne.', true, ''],
+            ['Eine Sekante teilt den Kreis in zwei Kreissektoren.', false, 'Sie teilt ihn in zwei Kreissegmente (Kreisabschnitte). Ein Sektor wird von zwei Radien begrenzt.'],
+            ['Ein Kreissektor wird von zwei Radien und einem Kreisbogen begrenzt.', true, ''],
+            ['π ist genau 3,14.', false, 'π hat unendlich viele Nachkommastellen; 3,14 ist nur ein Näherungswert.'],
+            ['Verdoppelt man den Radius, verdoppelt sich die Fläche.', false, 'Die Fläche wird 4-mal so groß, weil r im Quadrat steht.']
+          ].map(([t, ok, w], i) => ({ lbl: 'abcdefghi'[i], geg: [t, '', ''], los: [t, ok ? '✓' : '', ok ? '' : '✓'],
+            weg: `${ok ? 'richtig' : '<b>falsch</b>'}${w ? ' – ' + w : ''}` })),
+          platz: 0 },
+        { text: 'Zeichne einen Kreis mit r = 3 cm. Zeichne ein und beschrifte: eine Sekante s mit ihrer Sehne, eine Tangente t mit dem Berührungspunkt T (rechter Winkel zum Radius!) und eine Passante p.',
+          platz: 60,
+          los: ['Kontrolle: s schneidet den Kreis in 2 Punkten, die Sehne ist das Stück dazwischen. t berührt in T, der Radius MT steht senkrecht auf t. p liegt ganz außerhalb des Kreises.'] }
+      ]
     }
   ];
+  Object.assign(FIG, {
+    ecken: `<svg class="fig" viewBox="0 0 110 110"><rect x="5" y="5" width="100" height="100" fill="#e8ecfb" stroke="#4f6bed" stroke-width="2"/><path d="M5 5 H30 A25 25 0 0 1 5 30 Z M105 5 V30 A25 25 0 0 1 80 5 Z M105 105 H80 A25 25 0 0 1 105 80 Z M5 105 V80 A25 25 0 0 1 30 105 Z" fill="#fff" stroke="#4f6bed" stroke-width="1.5"/><text x="48" y="100" font-size="11">4x</text><text x="9" y="20" font-size="10">x</text></svg>`,
+    stadion: `<svg class="fig" style="width:160px" viewBox="0 0 140 80"><path d="M40 20 H100 A20 20 0 0 1 100 60 H40 A20 20 0 0 1 40 20 Z" fill="#e8ecfb" stroke="#4f6bed" stroke-width="2"/><line x1="40" y1="20" x2="40" y2="60" stroke="#999" stroke-dasharray="3 2"/><line x1="100" y1="20" x2="100" y2="60" stroke="#999" stroke-dasharray="3 2"/><line x1="100" y1="40" x2="120" y2="40" stroke="#1d2433"/><text x="62" y="15" font-size="11">4x</text><text x="44" y="44" font-size="11">2x</text><text x="106" y="36" font-size="10">x</text></svg>`,
+    moend: `<svg class="fig" style="width:140px" viewBox="0 0 158 105"><path d="M10 95 A55.4 55.4 0 0 1 112.3 52.4 Z" fill="#f4b4b4" stroke="#c0392b"/><path d="M112.3 52.4 A23.1 23.1 0 0 1 130 95 Z" fill="#f4b4b4" stroke="#c0392b"/><path d="M10 95 A60 60 0 0 1 130 95 Z" fill="#fff" stroke="#4f6bed" stroke-width="1.5"/><path d="M10 95 L130 95 L112.3 52.4 Z" fill="#e8ecfb" stroke="#1d2433"/><text x="4" y="103" font-size="10">A</text><text x="128" y="103" font-size="10">B</text><text x="110" y="48" font-size="10">C</text><text x="68" y="103" font-size="10">c</text></svg>`
+  });
 
   // ---------- Ausgabe ----------
   const kopf = n => `<div class="kopfzeile"><span>Kreis und Zylinder · Blatt ${n}</span><span>Name: ____________________</span><span>Datum: __________</span></div>`;
-  const tab = (a, loesung) => `<table class="rt"><tr>${a.kopf.map(k => `<th>${k}</th>`).join('')}</tr>` +
+  const tab = (a, loesung) => `<table class="rt${a.kopf.includes('Aussage') ? ' aussagen' : ''}"><tr>${a.kopf.map(k => `<th>${k}</th>`).join('')}</tr>` +
     a.zeilen.map(z => `<tr><td><b>${z.lbl})</b></td>${(loesung ? z.los : z.geg).map((c, i) =>
       `<td class="${z.geg[i] ? 'g' : loesung ? 'l' : ''}">${c}</td>`).join('')}</tr>`).join('') + '</table>';
 
@@ -362,7 +453,7 @@
       ${b.fig ? FIG[b.fig] : ''}<h2>${b.titel}</h2><p class="buch">${b.buch}</p><div class="formeln">${b.formeln}</div>` +
       b.aufgaben.map((a, k) => `<div class="aufgabe">${a.fig ? FIG[a.fig] : ''}<p><span class="nr">${k + 1}</span>${a.text}</p>` +
         (a.teile ? `<ul class="teile">${a.teile.map(t => `<li>${t}</li>`).join('')}</ul>` : '') +
-        (a.kopf ? tab(a, false) : '') + `<div class="platz" style="height:${a.platz}mm"></div></div>`).join('') + '</section>';
+        (a.kopf ? tab(a, false) : '') + (a.platz ? `<div class="platz" style="height:${a.platz}mm"></div>` : '') + '</div>').join('') + '</section>';
   });
   html += BLAETTER.map((b, i) => `<section class="loes" data-n="${i + 1}"><div class="kopfzeile"><span>Kreis und Zylinder · Lösungen</span></div><h2>Lösungen zu ${b.titel}</h2><ol>` +
     b.aufgaben.map(a => `<li>` + (a.kopf ? tab(a, true) + a.zeilen.map(z => `<div><b>${z.lbl})</b> ${z.weg}</div>`).join('') : (a.los || []).map(l => `<div>${l}</div>`).join('')) + '</li>').join('') +
