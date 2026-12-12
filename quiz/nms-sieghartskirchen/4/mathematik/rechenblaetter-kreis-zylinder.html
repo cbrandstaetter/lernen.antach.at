@@ -52,6 +52,10 @@
       main.wide { max-width: none; padding: 0; margin: 0; }
       .blatt, .loes { box-shadow: none; border-radius: 0; padding: 0; margin: 0; break-after: page; page-break-after: always; }
       .loes:last-of-type { break-after: auto; page-break-after: auto; }
+      /* Doppelseitig: jedes Blatt und die Lösungen beginnen auf einem neuen Papierblatt (Vorderseite) */
+      /* Seitenhöhe A4 ohne Rand = 273 mm; jedes Blatt füllt eine gerade Seitenzahl */
+      .blatt { min-height: 545mm; }
+      .blatt[data-n="7"] { min-height: 1091mm; }
       body.nur .blatt:not(.aktiv), body.nur .loes:not(.aktiv) { display: none; }
     }
   </style>
