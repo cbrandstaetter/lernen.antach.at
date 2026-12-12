@@ -138,6 +138,18 @@
                   "datum": "2026-12",
                   "titel": "Halbkreise am Dreieck – 2. Für Profis",
                   "datei": "quiz/nms-sieghartskirchen/4/mathematik/halbkreise-profis.json"
+                },
+                {
+                  "id": "2026-12-18-lernplan",
+                  "datum": "2026-12-18",
+                  "titel": "2. Schularbeit – 0. Lernplan (Terme und Kreis)",
+                  "seite": "quiz/nms-sieghartskirchen/4/mathematik/lernplan-schularbeit-2.html"
+                },
+                {
+                  "id": "2026-12-18-rechenblaetter-terme",
+                  "datum": "2026-12-18",
+                  "titel": "2. Schularbeit – 1. Rechenblätter Terme und Probeschularbeit",
+                  "seite": "quiz/nms-sieghartskirchen/4/mathematik/rechenblaetter-terme.html"
                 }
               ]
             }
